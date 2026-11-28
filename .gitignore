@@ -70,3 +70,6 @@ MAPA_ICARAI/dados/visao_z1*.png
 MAPA_ICARAI/dados/perto_z1*.png
 MAPA_ICARAI/dados/rascunho.png
 MAPA_ICARAI/out/
+MAPA_TORRE/dados/ref_bing/
+MAPA_TORRE/dados/ref_bing*.png
+MAPA_TORRE/out/

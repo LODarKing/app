@@ -1,0 +1,2077 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (523999 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <bounds minlat="-3.3660000" minlon="-39.8240000" maxlat="-3.3575000" maxlon="-39.8140000"/>
+ <node id="4243060630" visible="true" version="3" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3653453" lon="-39.8251919"/>
+ <node id="4243060658" visible="true" version="1" changeset="40020880" timestamp="2016-06-14T16:16:02Z" user="augustorocha13" uid="3436814" lat="-3.3609108" lon="-39.8254714"/>
+ <node id="4243060659" visible="true" version="1" changeset="40020880" timestamp="2016-06-14T16:16:02Z" user="augustorocha13" uid="3436814" lat="-3.3609525" lon="-39.8241637"/>
+ <node id="4243060660" visible="true" version="1" changeset="40020880" timestamp="2016-06-14T16:16:02Z" user="augustorocha13" uid="3436814" lat="-3.3609692" lon="-39.8235140"/>
+ <node id="4243060661" visible="true" version="1" changeset="40020880" timestamp="2016-06-14T16:16:02Z" user="augustorocha13" uid="3436814" lat="-3.3610305" lon="-39.8231013"/>
+ <node id="4243060662" visible="true" version="1" changeset="40020880" timestamp="2016-06-14T16:16:02Z" user="augustorocha13" uid="3436814" lat="-3.3612448" lon="-39.8216374"/>
+ <node id="4244284837" visible="true" version="2" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3640673" lon="-39.8246342"/>
+ <node id="4244284838" visible="true" version="2" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3633936" lon="-39.8243792"/>
+ <node id="4244284839" visible="true" version="2" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623586" lon="-39.8239650"/>
+ <node id="4244284840" visible="true" version="1" changeset="40038259" timestamp="2016-06-15T13:03:19Z" user="augustorocha13" uid="3436814" lat="-3.3614087" lon="-39.8236015"/>
+ <node id="4244284841" visible="true" version="2" changeset="124752610" timestamp="2022-08-11T00:12:00Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609760" lon="-39.8234571"/>
+ <node id="4244284842" visible="true" version="1" changeset="40038259" timestamp="2016-06-15T13:03:19Z" user="augustorocha13" uid="3436814" lat="-3.3610212" lon="-39.8231642"/>
+ <node id="4244284843" visible="true" version="1" changeset="40038259" timestamp="2016-06-15T13:03:19Z" user="augustorocha13" uid="3436814" lat="-3.3611100" lon="-39.8231110"/>
+ <node id="4244284844" visible="true" version="1" changeset="40038259" timestamp="2016-06-15T13:03:19Z" user="augustorocha13" uid="3436814" lat="-3.3613963" lon="-39.8215065"/>
+ <node id="4610332180" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3612689" lon="-39.8214833"/>
+ <node id="4610332181" visible="true" version="2" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3620486" lon="-39.8215985"/>
+ <node id="4610332182" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3611080" lon="-39.8225717"/>
+ <node id="4610332183" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3588368" lon="-39.8218842"/>
+ <node id="4610332184" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3622087" lon="-39.7874418"/>
+ <node id="4610332188" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3622012" lon="-39.7871683"/>
+ <node id="4610333589" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3622655" lon="-39.7895340"/>
+ <node id="4610333590" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3621959" lon="-39.7899364"/>
+ <node id="4610333591" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3614381" lon="-39.7928975"/>
+ <node id="4610333592" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3612614" lon="-39.7936754"/>
+ <node id="4610333593" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3612989" lon="-39.7941045"/>
+ <node id="4610333594" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3618960" lon="-39.7981171"/>
+ <node id="4610333595" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3621263" lon="-39.7994582"/>
+ <node id="4610333596" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3621745" lon="-39.7999035"/>
+ <node id="4610333597" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3621316" lon="-39.8001663"/>
+ <node id="4610333598" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3618639" lon="-39.8009924"/>
+ <node id="4610333599" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3617942" lon="-39.8013465"/>
+ <node id="4610333600" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3616229" lon="-39.8042111"/>
+ <node id="4610333601" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3615533" lon="-39.8055147"/>
+ <node id="4610333602" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3615961" lon="-39.8058365"/>
+ <node id="4610333603" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3617621" lon="-39.8064105"/>
+ <node id="4610333604" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3617514" lon="-39.8068772"/>
+ <node id="4610333605" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3609749" lon="-39.8117588"/>
+ <node id="4610333606" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3609374" lon="-39.8137115"/>
+ <node id="4610333607" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3610017" lon="-39.8149399"/>
+ <node id="4610333608" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3612212" lon="-39.8173056"/>
+ <node id="4610333609" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:01Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3615961" lon="-39.8188935"/>
+ <node id="4610333610" visible="true" version="2" changeset="51818319" timestamp="2017-09-07T16:47:23Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3615700" lon="-39.8194807"/>
+ <node id="4610333612" visible="true" version="2" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3538221" lon="-39.8206027"/>
+ <node id="4610333613" visible="true" version="1" changeset="45197443" timestamp="2017-01-15T19:03:02Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3545192" lon="-39.8204224"/>
+ <node id="4610333615" visible="true" version="2" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3530585" lon="-39.8207815"/>
+ <node id="5088358954" visible="true" version="3" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3646018" lon="-39.8248391"/>
+ <node id="5088358959" visible="true" version="2" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3666215" lon="-39.8261475"/>
+ <node id="5088358961" visible="true" version="4" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3654049" lon="-39.8252680"/>
+ <node id="5088358963" visible="true" version="2" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3650191" lon="-39.8250155"/>
+ <node id="5089690199" visible="true" version="2" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3672229" lon="-39.8265957"/>
+ <node id="5089690205" visible="true" version="2" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3657568" lon="-39.8255020"/>
+ <node id="5089690207" visible="true" version="3" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3651860" lon="-39.8228876"/>
+ <node id="5089690208" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3650131" lon="-39.8230072"/>
+ <node id="5089690209" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648420" lon="-39.8235462"/>
+ <node id="5089690210" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3646277" lon="-39.8241496"/>
+ <node id="5089690211" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3644460" lon="-39.8241559"/>
+ <node id="5089690212" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3642455" lon="-39.8239613"/>
+ <node id="5089690213" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3640136" lon="-39.8238232"/>
+ <node id="5089690214" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3637034" lon="-39.8240115"/>
+ <node id="5089690215" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3635531" lon="-39.8241528"/>
+ <node id="5089690216" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3633588" lon="-39.8241088"/>
+ <node id="5089690217" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3629108" lon="-39.8237416"/>
+ <node id="5089690218" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3625442" lon="-39.8236694"/>
+ <node id="5089690219" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3623468" lon="-39.8234811"/>
+ <node id="5089690220" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3621901" lon="-39.8234435"/>
+ <node id="5089699221" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3614131" lon="-39.8235690"/>
+ <node id="5089699222" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3612439" lon="-39.8237039"/>
+ <node id="5089699223" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3611844" lon="-39.8241841"/>
+ <node id="5089699224" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3611343" lon="-39.8244133"/>
+ <node id="5089699225" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3609964" lon="-39.8243442"/>
+ <node id="5089699227" visible="true" version="1" changeset="51858509" timestamp="2017-09-08T19:07:40Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3598873" lon="-39.8240492"/>
+ <node id="5317040850" visible="true" version="1" changeset="55111629" timestamp="2018-01-02T20:47:14Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3636483" lon="-39.8163545"/>
+ <node id="5317040851" visible="true" version="1" changeset="55111629" timestamp="2018-01-02T20:47:14Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3635428" lon="-39.8162813"/>
+ <node id="5317040852" visible="true" version="1" changeset="55111629" timestamp="2018-01-02T20:47:14Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3628529" lon="-39.8158504"/>
+ <node id="5317040853" visible="true" version="1" changeset="55111629" timestamp="2018-01-02T20:47:14Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3625119" lon="-39.8157528"/>
+ <node id="5317040854" visible="true" version="1" changeset="55111629" timestamp="2018-01-02T20:47:14Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3621061" lon="-39.8157121"/>
+ <node id="5317040855" visible="true" version="1" changeset="55111629" timestamp="2018-01-02T20:47:14Z" user="FrancyskoMarkes" uid="6545502" lat="-3.3610500" lon="-39.8154609"/>
+ <node id="5420704844" visible="true" version="1" changeset="56469382" timestamp="2018-02-18T17:37:21Z" user="narceliodesa" uid="612405" lat="-3.3590190" lon="-39.8230160"/>
+ <node id="5420704845" visible="true" version="1" changeset="56469382" timestamp="2018-02-18T17:37:21Z" user="narceliodesa" uid="612405" lat="-3.3589320" lon="-39.8228570"/>
+ <node id="5420704848" visible="true" version="1" changeset="56469382" timestamp="2018-02-18T17:37:21Z" user="narceliodesa" uid="612405" lat="-3.3567450" lon="-39.8197660"/>
+ <node id="5420704850" visible="true" version="1" changeset="56469382" timestamp="2018-02-18T17:37:21Z" user="narceliodesa" uid="612405" lat="-3.3574530" lon="-39.8211220"/>
+ <node id="5420704851" visible="true" version="1" changeset="56469382" timestamp="2018-02-18T17:37:21Z" user="narceliodesa" uid="612405" lat="-3.3570240" lon="-39.8204160"/>
+ <node id="5420704852" visible="true" version="1" changeset="56469382" timestamp="2018-02-18T17:37:21Z" user="narceliodesa" uid="612405" lat="-3.3587870" lon="-39.8226410"/>
+ <node id="5420704853" visible="true" version="1" changeset="56469382" timestamp="2018-02-18T17:37:21Z" user="narceliodesa" uid="612405" lat="-3.3582820" lon="-39.8222100"/>
+ <node id="5420705047" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3676395" lon="-39.8210325"/>
+ <node id="5420705049" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3671379" lon="-39.8220400"/>
+ <node id="5420705050" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3674800" lon="-39.8214237"/>
+ <node id="5420705051" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659782" lon="-39.8228022"/>
+ <node id="5420903225" visible="true" version="2" changeset="119179973" timestamp="2022-03-31T22:59:23Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621705" lon="-39.7855709"/>
+ <node id="5899739284" visible="true" version="1" changeset="62493812" timestamp="2018-09-11T16:01:53Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3614956" lon="-39.7687054"/>
+ <node id="5899739285" visible="true" version="1" changeset="62493812" timestamp="2018-09-11T16:01:53Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3617206" lon="-39.7732544"/>
+ <node id="5899739286" visible="true" version="1" changeset="62493812" timestamp="2018-09-11T16:01:53Z" user="erickdeoliveiraleal" uid="463504" lat="-3.3619562" lon="-39.7744238"/>
+ <node id="6154410185" visible="true" version="6" changeset="129101454" timestamp="2022-11-18T20:45:40Z" user="Gustavo22Soares" uid="10460642" lat="-3.3613262" lon="-39.8222795"/>
+ <node id="8584255917" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3679993" lon="-39.8210782"/>
+ <node id="8584255918" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3672153" lon="-39.8207187"/>
+ <node id="8584255919" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3666315" lon="-39.8203700"/>
+ <node id="8584255920" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3665779" lon="-39.8203217"/>
+ <node id="8584255921" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3663155" lon="-39.8201769"/>
+ <node id="8584255922" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3660905" lon="-39.8201501"/>
+ <node id="8584255923" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3658656" lon="-39.8200964"/>
+ <node id="8584255924" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3652604" lon="-39.8200964"/>
+ <node id="8584255925" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3640339" lon="-39.8195975"/>
+ <node id="8584255926" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637715" lon="-39.8194526"/>
+ <node id="8584255927" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637286" lon="-39.8193882"/>
+ <node id="8584255928" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637179" lon="-39.8192863"/>
+ <node id="8584255929" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637072" lon="-39.8186157"/>
+ <node id="8584255930" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637286" lon="-39.8178002"/>
+ <node id="8584255931" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637233" lon="-39.8170598"/>
+ <node id="8584255932" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637554" lon="-39.8167272"/>
+ <node id="8584255933" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637447" lon="-39.8164858"/>
+ <node id="8584255946" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3637277" lon="-39.8178356"/>
+ <node id="8584255947" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3647032" lon="-39.8129836"/>
+ <node id="8584255948" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3649442" lon="-39.8124736"/>
+ <node id="8584255949" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3650406" lon="-39.8123288"/>
+ <node id="8584255950" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3640659" lon="-39.8141151"/>
+ <node id="8584255951" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3638468" lon="-39.8144585"/>
+ <node id="8584255952" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3629312" lon="-39.8157567"/>
+ <node id="8584255953" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3647587" lon="-39.8128662"/>
+ <node id="8584255959" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3609801" lon="-39.8145282"/>
+ <node id="8584255960" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3621601" lon="-39.8144853"/>
+ <node id="8584255961" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3623636" lon="-39.8145121"/>
+ <node id="8584255962" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3624386" lon="-39.8148394"/>
+ <node id="8584255963" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3624065" lon="-39.8157422"/>
+ <node id="8584255964" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3616025" lon="-39.8135376"/>
+ <node id="8584255965" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3616454" lon="-39.8119426"/>
+ <node id="8584255966" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3617257" lon="-39.8114169"/>
+ <node id="8584255967" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3617204" lon="-39.8113739"/>
+ <node id="8584255968" visible="true" version="2" changeset="142679641" timestamp="2023-10-16T18:47:30Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622613" lon="-39.8081016"/>
+ <node id="8584255969" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3622773" lon="-39.8079997"/>
+ <node id="8584255970" visible="true" version="2" changeset="142679641" timestamp="2023-10-16T18:47:30Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624085" lon="-39.8073292"/>
+ <node id="8584255971" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3616800" lon="-39.8145028"/>
+ <node id="8584255972" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3617709" lon="-39.8156324"/>
+ <node id="8584255973" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3624949" lon="-39.8144287"/>
+ <node id="8584255974" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3627302" lon="-39.8144118"/>
+ <node id="8584255975" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3628917" lon="-39.8143655"/>
+ <node id="8584255976" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3635720" lon="-39.8148481"/>
+ <node id="8584255977" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3622848" lon="-39.8145017"/>
+ <node id="8584255978" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3620960" lon="-39.8141441"/>
+ <node id="8584255979" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620464" lon="-39.8140114"/>
+ <node id="8584255980" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3617680" lon="-39.8135381"/>
+ <node id="8584255981" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3616093" lon="-39.8132831"/>
+ <node id="8584255982" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3624121" lon="-39.8144813"/>
+ <node id="8584255983" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3623771" lon="-39.8138612"/>
+ <node id="8584255984" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3623303" lon="-39.8136506"/>
+ <node id="8584255985" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3622419" lon="-39.8135661"/>
+ <node id="8584255986" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3621107" lon="-39.8135393"/>
+ <node id="8584255987" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3609408" lon="-39.8135354"/>
+ <node id="8584255994" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3609663" lon="-39.8122048"/>
+ <node id="8584255995" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3609634" lon="-39.8123590"/>
+ <node id="8584255996" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3616334" lon="-39.8123888"/>
+ <node id="8584255997" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3610930" lon="-39.8110164"/>
+ <node id="8584255998" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3617847" lon="-39.8109760"/>
+ <node id="8584256013" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3612904" lon="-39.8097753"/>
+ <node id="8584256014" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3612828" lon="-39.8098228"/>
+ <node id="8584256015" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3619724" lon="-39.8098137"/>
+ <node id="8584256017" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3615549" lon="-39.8081124"/>
+ <node id="8584256018" visible="true" version="2" changeset="142679641" timestamp="2023-10-16T18:47:30Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616957" lon="-39.8072756"/>
+ <node id="8584256028" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3615970" lon="-39.8046953"/>
+ <node id="8584256029" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3613885" lon="-39.8206879"/>
+ <node id="8584256030" visible="true" version="2" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3620979" lon="-39.8208394"/>
+ <node id="8584256031" visible="true" version="2" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3621360" lon="-39.8208588"/>
+ <node id="8584256032" visible="true" version="2" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3621468" lon="-39.8209802"/>
+ <node id="8584256033" visible="true" version="2" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3623221" lon="-39.8216573"/>
+ <node id="8584256034" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3561738" lon="-39.8199478"/>
+ <node id="8584256035" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3576302" lon="-39.8192613"/>
+ <node id="8584256036" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3578122" lon="-39.8192130"/>
+ <node id="8584256037" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3583316" lon="-39.8193203"/>
+ <node id="8584256038" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3590384" lon="-39.8193900"/>
+ <node id="8584256039" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3597506" lon="-39.8195777"/>
+ <node id="8584256040" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083" lat="-3.3614683" lon="-39.8201569"/>
+ <node id="8584371114" visible="true" version="1" changeset="102149966" timestamp="2021-04-01T21:53:00Z" user="mapitero" uid="12653083" lat="-3.3620390" lon="-39.7989499"/>
+ <node id="8584371443" visible="true" version="1" changeset="102149966" timestamp="2021-04-01T21:53:00Z" user="mapitero" uid="12653083" lat="-3.3617388" lon="-39.7917225"/>
+ <node id="8584371477" visible="true" version="1" changeset="102149966" timestamp="2021-04-01T21:53:00Z" user="mapitero" uid="12653083" lat="-3.3613094" lon="-39.7941750"/>
+ <node id="8584371481" visible="true" version="1" changeset="102149966" timestamp="2021-04-01T21:53:00Z" user="mapitero" uid="12653083" lat="-3.3618298" lon="-39.7976725"/>
+ <node id="8584371595" visible="true" version="1" changeset="102149966" timestamp="2021-04-01T21:53:00Z" user="mapitero" uid="12653083" lat="-3.3617703" lon="-39.7735012"/>
+ <node id="8584372035" visible="true" version="1" changeset="102149966" timestamp="2021-04-01T21:53:00Z" user="mapitero" uid="12653083" lat="-3.3616179" lon="-39.7921949"/>
+ <node id="8584372039" visible="true" version="1" changeset="102149966" timestamp="2021-04-01T21:53:00Z" user="mapitero" uid="12653083" lat="-3.3622115" lon="-39.7875448"/>
+ <node id="9469432813" visible="true" version="1" changeset="116931616" timestamp="2022-02-02T18:56:39Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610886" lon="-39.8110440"/>
+ <node id="9469432815" visible="true" version="1" changeset="116931616" timestamp="2022-02-02T18:56:39Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617799" lon="-39.8110056"/>
+ <node id="9469432819" visible="true" version="1" changeset="116931616" timestamp="2022-02-02T18:56:39Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617404" lon="-39.7733527"/>
+ <node id="9627709220" visible="true" version="1" changeset="119180012" timestamp="2022-03-31T23:01:15Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620453" lon="-39.7790573"/>
+ <node id="9627709231" visible="true" version="1" changeset="119180012" timestamp="2022-03-31T23:01:15Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614389" lon="-39.7675875"/>
+ <node id="9719527014" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3632349" lon="-39.8194417"/>
+ <node id="9719527015" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624317" lon="-39.8194095"/>
+ <node id="9719527016" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624745" lon="-39.8192540"/>
+ <node id="9719537817" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625602" lon="-39.8192057"/>
+ <node id="9719537818" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625870" lon="-39.8190662"/>
+ <node id="9719537819" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626405" lon="-39.8190018"/>
+ <node id="9719537820" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626405" lon="-39.8188302"/>
+ <node id="9719537821" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627316" lon="-39.8187658"/>
+ <node id="9719537822" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627583" lon="-39.8186531"/>
+ <node id="9719537823" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628279" lon="-39.8186585"/>
+ <node id="9719537824" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629029" lon="-39.8187121"/>
+ <node id="9719537825" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629083" lon="-39.8188302"/>
+ <node id="9719537826" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629565" lon="-39.8188945"/>
+ <node id="9719537827" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629779" lon="-39.8190018"/>
+ <node id="9719537828" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3630743" lon="-39.8190447"/>
+ <node id="9719537829" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3631493" lon="-39.8191681"/>
+ <node id="9856825305" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3615574" lon="-39.8222827"/>
+ <node id="9856825306" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614660" lon="-39.8222696"/>
+ <node id="9856825307" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614874" lon="-39.8221841"/>
+ <node id="9856825308" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614602" lon="-39.8221781"/>
+ <node id="9856825309" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614993" lon="-39.8219975"/>
+ <node id="9856825310" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3615195" lon="-39.8219987"/>
+ <node id="9856825311" visible="true" version="3" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3615302" lon="-39.8219262"/>
+ <node id="9856825312" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3617828" lon="-39.8219726"/>
+ <node id="9856825313" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3617876" lon="-39.8219441"/>
+ <node id="9856825314" visible="true" version="3" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3618646" lon="-39.8219571"/>
+ <node id="9856825315" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3618089" lon="-39.8222660"/>
+ <node id="9856825316" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3617104" lon="-39.8222506"/>
+ <node id="9856826717" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3617460" lon="-39.8220653"/>
+ <node id="9856826718" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3617187" lon="-39.8220629"/>
+ <node id="9856826719" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3616890" lon="-39.8221924"/>
+ <node id="9856826720" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3616001" lon="-39.8221817"/>
+ <node id="9856826721" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3616286" lon="-39.8220451"/>
+ <node id="9856826722" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3616060" lon="-39.8220427"/>
+ <node id="9856826723" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612781" lon="-39.8228385"/>
+ <node id="9856826724" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612968" lon="-39.8227513"/>
+ <node id="9856826725" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615954" lon="-39.8227929"/>
+ <node id="9856826726" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615807" lon="-39.8228841"/>
+ <node id="9856826727" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613102" lon="-39.8227339"/>
+ <node id="9856826728" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613410" lon="-39.8225850"/>
+ <node id="9856826729" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614334" lon="-39.8225957"/>
+ <node id="9856826730" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614026" lon="-39.8227459"/>
+ <node id="9856826731" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614628" lon="-39.8227553"/>
+ <node id="9856826732" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615566" lon="-39.8227661"/>
+ <node id="9856826733" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615726" lon="-39.8226829"/>
+ <node id="9856826734" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614789" lon="-39.8226695"/>
+ <node id="9856826735" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612901" lon="-39.8228546"/>
+ <node id="9856826736" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612580" lon="-39.8230209"/>
+ <node id="9856826737" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613410" lon="-39.8230303"/>
+ <node id="9856826738" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613731" lon="-39.8228653"/>
+ <node id="9856826739" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612995" lon="-39.8228023">
+  <tag k="name" v="C.V.T"/>
+  <tag k="office" v="government"/>
+ </node>
+ <node id="9946134297" visible="true" version="1" changeset="124752610" timestamp="2022-08-11T00:12:00Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629120" lon="-39.8241240"/>
+ <node id="9946134298" visible="true" version="1" changeset="124752610" timestamp="2022-08-11T00:12:00Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629321" lon="-39.8239618"/>
+ <node id="9946134299" visible="true" version="1" changeset="124752610" timestamp="2022-08-11T00:12:00Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3630110" lon="-39.8239671"/>
+ <node id="9946134300" visible="true" version="2" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629923" lon="-39.8241375"/>
+ <node id="9946185248" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613965" lon="-39.8214213"/>
+ <node id="9946185249" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614125" lon="-39.8212953"/>
+ <node id="9946185250" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617044" lon="-39.8213328"/>
+ <node id="9946185251" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616856" lon="-39.8214616"/>
+ <node id="9946185268" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3592731" lon="-39.8271425"/>
+ <node id="9946185269" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3594445" lon="-39.8265631"/>
+ <node id="9946185270" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601808" lon="-39.8267965"/>
+ <node id="9946185271" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3600095" lon="-39.8273946"/>
+ <node id="9982571522" visible="true" version="2" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629774" lon="-39.8243953"/>
+ <node id="9982571527" visible="true" version="2" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3630250" lon="-39.8244113"/>
+ <node id="9982571529" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3635632" lon="-39.8246186"/>
+ <node id="9982571530" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3634976" lon="-39.8246105"/>
+ <node id="9982571531" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3635283" lon="-39.8244550"/>
+ <node id="9982571533" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619345" lon="-39.8237899"/>
+ <node id="9982571534" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621894" lon="-39.8239003"/>
+ <node id="9982571535" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628801" lon="-39.8241768"/>
+ <node id="9982571536" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647382" lon="-39.8248864"/>
+ <node id="9982571537" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648826" lon="-39.8249469"/>
+ <node id="9982571538" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3652009" lon="-39.8251044"/>
+ <node id="9982571539" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659430" lon="-39.8256657"/>
+ <node id="9982571540" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3662856" lon="-39.8259120"/>
+ <node id="9982571541" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3669383" lon="-39.8263615"/>
+ <node id="9982571542" visible="true" version="1" changeset="125460209" timestamp="2022-08-27T23:46:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3670926" lon="-39.8264739"/>
+ <node id="10200404937" visible="true" version="1" changeset="129101454" timestamp="2022-11-18T20:45:40Z" user="Gustavo22Soares" uid="10460642" lat="-3.3621951" lon="-39.8224457"/>
+ <node id="10200404938" visible="true" version="1" changeset="129101454" timestamp="2022-11-18T20:45:40Z" user="Gustavo22Soares" uid="10460642" lat="-3.3623042" lon="-39.8219325"/>
+ <node id="10200404939" visible="true" version="1" changeset="129101454" timestamp="2022-11-18T20:45:40Z" user="Gustavo22Soares" uid="10460642" lat="-3.3614135" lon="-39.8217955"/>
+ <node id="11189415299" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647909" lon="-39.8235002"/>
+ <node id="11189415300" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647347" lon="-39.8235673"/>
+ <node id="11189415301" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647052" lon="-39.8236397"/>
+ <node id="11189415302" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3646972" lon="-39.8237497"/>
+ <node id="11189415303" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3646919" lon="-39.8238757"/>
+ <node id="11189415304" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3646945" lon="-39.8240071"/>
+ <node id="11189415305" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647133" lon="-39.8240796"/>
+ <node id="11189415306" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647561" lon="-39.8240742"/>
+ <node id="11189415307" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648150" lon="-39.8240581"/>
+ <node id="11189415308" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648873" lon="-39.8240232"/>
+ <node id="11189415309" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649275" lon="-39.8239911"/>
+ <node id="11189415310" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3650346" lon="-39.8240179"/>
+ <node id="11189415311" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649168" lon="-39.8239696"/>
+ <node id="11189415312" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649275" lon="-39.8239401"/>
+ <node id="11189415313" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649194" lon="-39.8239052"/>
+ <node id="11189415314" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648953" lon="-39.8238811"/>
+ <node id="11189415315" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649007" lon="-39.8237497"/>
+ <node id="11189415316" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649302" lon="-39.8237255"/>
+ <node id="11189415317" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649596" lon="-39.8236987"/>
+ <node id="11189415318" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649891" lon="-39.8236611"/>
+ <node id="11189415319" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3650105" lon="-39.8236477"/>
+ <node id="11189415320" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3650346" lon="-39.8236021"/>
+ <node id="11189415321" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3650426" lon="-39.8235646"/>
+ <node id="11189415322" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3650185" lon="-39.8235029"/>
+ <node id="11189415323" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649784" lon="-39.8234868"/>
+ <node id="11189415324" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649061" lon="-39.8234975"/>
+ <node id="11189415325" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648472" lon="-39.8234868"/>
+ <node id="11189415326" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647536" lon="-39.8240223"/>
+ <node id="11189415327" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3666472" lon="-39.8228536"/>
+ <node id="11189416846" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3670668" lon="-39.8206300"/>
+ <node id="11189416854" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3665382" lon="-39.8211256"/>
+ <node id="11189416864" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3664712" lon="-39.8211336"/>
+ <node id="11189416865" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3664149" lon="-39.8211792"/>
+ <node id="11189416866" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3663801" lon="-39.8212436"/>
+ <node id="11189416867" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3663426" lon="-39.8212945"/>
+ <node id="11189416868" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3663078" lon="-39.8213160"/>
+ <node id="11189416869" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3662677" lon="-39.8213241"/>
+ <node id="11189416870" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3662275" lon="-39.8213053"/>
+ <node id="11189416871" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3661713" lon="-39.8212785"/>
+ <node id="11189416872" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3661365" lon="-39.8212892"/>
+ <node id="11189416873" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3661070" lon="-39.8213348"/>
+ <node id="11189416874" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3660749" lon="-39.8213643"/>
+ <node id="11189416875" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659490" lon="-39.8214045"/>
+ <node id="11189416876" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3658687" lon="-39.8214206"/>
+ <node id="11189416877" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3658339" lon="-39.8214206"/>
+ <node id="11189416878" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3657509" lon="-39.8215306"/>
+ <node id="11189417022" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3676691" lon="-39.8209268">
+  <tag k="ford" v="yes"/>
+ </node>
+ <node id="11189417024" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3642364" lon="-39.8139600"/>
+ <node id="11189417025" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3637973" lon="-39.8146681"/>
+ <node id="11189417026" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3639258" lon="-39.8148237"/>
+ <node id="11189417027" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3637920" lon="-39.8151724"/>
+ <node id="11189417028" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3642257" lon="-39.8155532"/>
+ <node id="11189417029" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644239" lon="-39.8153816"/>
+ <node id="11189417030" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644292" lon="-39.8156927"/>
+ <node id="11189417031" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3646059" lon="-39.8156713"/>
+ <node id="11189417032" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647666" lon="-39.8158536"/>
+ <node id="11189417033" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3646702" lon="-39.8160843"/>
+ <node id="11189417034" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649380" lon="-39.8160038"/>
+ <node id="11189417035" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649219" lon="-39.8161541"/>
+ <node id="11189417036" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3650933" lon="-39.8164813"/>
+ <node id="11189417037" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649219" lon="-39.8165886"/>
+ <node id="11189417038" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3651522" lon="-39.8166583"/>
+ <node id="11189417039" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3652164" lon="-39.8162452"/>
+ <node id="11189417040" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3653503" lon="-39.8167066"/>
+ <node id="11189417041" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3655272" lon="-39.8167656"/>
+ <node id="11189417042" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3656075" lon="-39.8166154"/>
+ <node id="11189417043" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3657788" lon="-39.8167388"/>
+ <node id="11189417044" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659823" lon="-39.8166476"/>
+ <node id="11189417045" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3660680" lon="-39.8164545"/>
+ <node id="11189417046" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3660573" lon="-39.8162023"/>
+ <node id="11189417047" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3660573" lon="-39.8160736"/>
+ <node id="11189417048" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3661698" lon="-39.8160629"/>
+ <node id="11189417049" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3662876" lon="-39.8163096"/>
+ <node id="11189417050" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3667910" lon="-39.8164813"/>
+ <node id="11189417051" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3666410" lon="-39.8159878"/>
+ <node id="11189417052" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3668124" lon="-39.8157893"/>
+ <node id="11189417053" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3665875" lon="-39.8154513"/>
+ <node id="11189417054" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3667106" lon="-39.8149471"/>
+ <node id="11189417055" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3665982" lon="-39.8145876"/>
+ <node id="11189417056" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3669570" lon="-39.8137508"/>
+ <node id="11189417057" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3674229" lon="-39.8138420"/>
+ <node id="11189417058" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3677389" lon="-39.8137669"/>
+ <node id="11189417059" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3681298" lon="-39.8137615"/>
+ <node id="11189417060" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3682744" lon="-39.8135684"/>
+ <node id="11189417061" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3678192" lon="-39.8131232"/>
+ <node id="11189417062" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3674711" lon="-39.8130963"/>
+ <node id="11189417063" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3675943" lon="-39.8135362"/>
+ <node id="11189417064" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3673908" lon="-39.8136542"/>
+ <node id="11189417065" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659944" lon="-39.8131589"/>
+ <node id="11189417066" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659783" lon="-39.8133895"/>
+ <node id="11189417067" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3662246" lon="-39.8136309"/>
+ <node id="11189417068" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3662996" lon="-39.8139743"/>
+ <node id="11189417069" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3661497" lon="-39.8141942"/>
+ <node id="11189417070" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3661604" lon="-39.8148755"/>
+ <node id="11189417071" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3660479" lon="-39.8149828"/>
+ <node id="11189417072" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3656891" lon="-39.8148111"/>
+ <node id="11189417073" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3654910" lon="-39.8143659"/>
+ <node id="11189417074" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3652592" lon="-39.8137758"/>
+ <node id="11189417075" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3651467" lon="-39.8135344"/>
+ <node id="11189417076" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648469" lon="-39.8137919"/>
+ <node id="11189417077" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3647719" lon="-39.8139957"/>
+ <node id="11189417078" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3645309" lon="-39.8139689"/>
+ <node id="11189417079" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3645845" lon="-39.8137221"/>
+ <node id="11189417080" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644184" lon="-39.8139099"/>
+ <node id="11189417081" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3611996" lon="-39.8150797"/>
+ <node id="11189417082" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612049" lon="-39.8151548"/>
+ <node id="11189417083" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613816" lon="-39.8151360"/>
+ <node id="11189417084" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613736" lon="-39.8150636"/>
+ <node id="11195013083" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609883" lon="-39.8146844"/>
+ <node id="11195013084" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3607240" lon="-39.8147200"/>
+ <node id="11195013085" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3602152" lon="-39.8147629"/>
+ <node id="11195013086" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599935" lon="-39.8147817"/>
+ <node id="11195013087" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599078" lon="-39.8148031"/>
+ <node id="11195013088" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597873" lon="-39.8148434"/>
+ <node id="11195013089" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597096" lon="-39.8148568"/>
+ <node id="11195013090" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3595088" lon="-39.8148836"/>
+ <node id="11195013091" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3594339" lon="-39.8148997"/>
+ <node id="11195013092" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3593616" lon="-39.8149265"/>
+ <node id="11195013093" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3592893" lon="-39.8149641"/>
+ <node id="11195013094" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3591286" lon="-39.8150687"/>
+ <node id="11195013095" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3588662" lon="-39.8152189"/>
+ <node id="11195013096" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3586868" lon="-39.8153074"/>
+ <node id="11195013097" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3584378" lon="-39.8154415"/>
+ <node id="11195013098" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3580576" lon="-39.8156477"/>
+ <node id="11195013099" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3578621" lon="-39.8156611"/>
+ <node id="11195013100" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3578300" lon="-39.8157710"/>
+ <node id="11195013101" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3579371" lon="-39.8157925"/>
+ <node id="11195013102" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3579719" lon="-39.8156798"/>
+ <node id="11195014473" visible="true" version="1" changeset="141324318" timestamp="2023-09-16T01:11:57Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3663426" lon="-39.8259520"/>
+ <node id="11195020764" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3536019" lon="-39.8209375"/>
+ <node id="11195020765" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3536153" lon="-39.8210448"/>
+ <node id="11195020766" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3537331" lon="-39.8210421"/>
+ <node id="11195020767" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3537197" lon="-39.8209268"/>
+ <node id="11195020768" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3536168" lon="-39.8206508"/>
+ <node id="11195020769" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3537867" lon="-39.8210207"/>
+ <node id="11195055319" visible="true" version="1" changeset="141324336" timestamp="2023-09-16T01:13:10Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613396" lon="-39.8236276"/>
+ <node id="11221454539" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615471" lon="-39.8236169"/>
+ <node id="11221454540" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615645" lon="-39.8235552"/>
+ <node id="11221454541" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616943" lon="-39.8235646"/>
+ <node id="11221454542" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616635" lon="-39.8236491"/>
+ <node id="11221454543" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617278" lon="-39.8236705"/>
+ <node id="11221454544" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616893" lon="-39.8235783"/>
+ <node id="11221454545" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617474" lon="-39.8235923"/>
+ <node id="11221454546" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617310" lon="-39.8236579"/>
+ <node id="11221454547" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617720" lon="-39.8236705"/>
+ <node id="11221454548" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617974" lon="-39.8236075"/>
+ <node id="11221454549" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617666" lon="-39.8236799"/>
+ <node id="11221454550" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618777" lon="-39.8236263"/>
+ <node id="11221454551" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618510" lon="-39.8237014"/>
+ <node id="11221454552" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618938" lon="-39.8237161"/>
+ <node id="11221454553" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619367" lon="-39.8235954"/>
+ <node id="11221454554" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618938" lon="-39.8235880"/>
+ <node id="11221454555" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619406" lon="-39.8237389"/>
+ <node id="11221454556" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619874" lon="-39.8236102"/>
+ <node id="11221454557" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619861" lon="-39.8237590"/>
+ <node id="11221454558" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620597" lon="-39.8237872"/>
+ <node id="11221454559" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620838" lon="-39.8237188"/>
+ <node id="11221454560" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620102" lon="-39.8236920"/>
+ <node id="11221454561" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620544" lon="-39.8238033"/>
+ <node id="11221454562" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621186" lon="-39.8238234"/>
+ <node id="11221454563" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621655" lon="-39.8236973"/>
+ <node id="11221454564" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620986" lon="-39.8236759"/>
+ <node id="11221454565" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621231" lon="-39.8238114"/>
+ <node id="11221454566" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622217" lon="-39.8238422"/>
+ <node id="11221454567" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621722" lon="-39.8236813"/>
+ <node id="11221455155" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627586" lon="-39.8236786"/>
+ <node id="11221455156" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629032" lon="-39.8236772"/>
+ <node id="11221455157" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627907" lon="-39.8236880"/>
+ <node id="11221455158" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628670" lon="-39.8233755"/>
+ <node id="11221455159" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3630190" lon="-39.8234352"/>
+ <node id="11221455160" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627258" lon="-39.8236585"/>
+ <node id="11221455161" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612070" lon="-39.8228640"/>
+ <node id="11221455162" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3611535" lon="-39.8231215"/>
+ <node id="11221455163" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620853" lon="-39.8232797"/>
+ <node id="11221455164" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612134" lon="-39.8228264"/>
+ <node id="11221455165" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613418" lon="-39.8221968"/>
+ <node id="11221455166" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613903" lon="-39.8219239"/>
+ <node id="11221455167" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613824" lon="-39.8219681"/>
+ <node id="11221455168" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613495" lon="-39.8221504"/>
+ <node id="11221456176" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610864" lon="-39.8234509"/>
+ <node id="11221456177" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612109" lon="-39.8234952"/>
+ <node id="11221456178" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612350" lon="-39.8234227"/>
+ <node id="11221456179" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3611091" lon="-39.8233865"/>
+ <node id="11221456180" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612229" lon="-39.8235005"/>
+ <node id="11221456181" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613086" lon="-39.8235300"/>
+ <node id="11221456182" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613247" lon="-39.8234804"/>
+ <node id="11221456183" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3612430" lon="-39.8234523"/>
+ <node id="11221456184" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614385" lon="-39.8233637"/>
+ <node id="11221456185" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613742" lon="-39.8233503"/>
+ <node id="11221456186" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614232" lon="-39.8231673"/>
+ <node id="11221456187" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614898" lon="-39.8231786"/>
+ <node id="11221456188" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614103" lon="-39.8233262">
+  <tag k="amenity" v="place_of_worship"/>
+ </node>
+ <node id="11221456189" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614077" lon="-39.8237325"/>
+ <node id="11221456190" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615094" lon="-39.8237634"/>
+ <node id="11221456191" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615375" lon="-39.8236816"/>
+ <node id="11221456192" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616005" lon="-39.8236990"/>
+ <node id="11221456193" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615692" lon="-39.8237844"/>
+ <node id="11221456194" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3615469" lon="-39.8238452"/>
+ <node id="11221456195" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616205" lon="-39.8238680"/>
+ <node id="11221456196" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616714" lon="-39.8237258"/>
+ <node id="11221456197" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617250" lon="-39.8237419"/>
+ <node id="11221456198" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616888" lon="-39.8238412"/>
+ <node id="11221456199" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3616363" lon="-39.8238240"/>
+ <node id="11221456200" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618240" lon="-39.8237768"/>
+ <node id="11221456201" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617992" lon="-39.8238327"/>
+ <node id="11221456202" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617065" lon="-39.8237925"/>
+ <node id="11221456203" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3617651" lon="-39.8239096"/>
+ <node id="11221456204" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618254" lon="-39.8239332"/>
+ <node id="11221456205" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618803" lon="-39.8238036"/>
+ <node id="11221456206" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3618988" lon="-39.8239592"/>
+ <node id="11221456207" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619578" lon="-39.8238345"/>
+ <node id="11221456208" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620140" lon="-39.8238532"/>
+ <node id="11221456209" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619037" lon="-39.8239489"/>
+ <node id="11221465189" visible="true" version="2" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3614344" lon="-39.8236521"/>
+ <node id="11221465190" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610546" lon="-39.8235279"/>
+ <node id="11221465191" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609957" lon="-39.8235547"/>
+ <node id="11221465192" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610010" lon="-39.8243058"/>
+ <node id="11221465193" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609930" lon="-39.8247215"/>
+ <node id="11221465194" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609823" lon="-39.8251855"/>
+ <node id="11221465195" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609743" lon="-39.8254343"/>
+ <node id="11221465196" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623291" lon="-39.8259573"/>
+ <node id="11221465197" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627416" lon="-39.8261451"/>
+ <node id="11221465198" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3635194" lon="-39.8265125"/>
+ <node id="11221465199" visible="true" version="2" changeset="141795588" timestamp="2023-09-27T00:46:37Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3639812" lon="-39.8267543"/>
+ <node id="11221465201" visible="true" version="2" changeset="141795588" timestamp="2023-09-27T00:46:37Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3640321" lon="-39.8266524"/>
+ <node id="11221465202" visible="true" version="2" changeset="141795588" timestamp="2023-09-27T00:46:37Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3642007" lon="-39.8267435"/>
+ <node id="11221465203" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3643775" lon="-39.8265102"/>
+ <node id="11221465204" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3643319" lon="-39.8265719"/>
+ <node id="11221465205" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3642329" lon="-39.8264994"/>
+ <node id="11221465206" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3642757" lon="-39.8264351"/>
+ <node id="11221465207" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3649103" lon="-39.8257480"/>
+ <node id="11221465208" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648313" lon="-39.8256957"/>
+ <node id="11221465209" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3648702" lon="-39.8256420"/>
+ <node id="11221465212" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3645605" lon="-39.8255034"/>
+ <node id="11221465213" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644440" lon="-39.8254913"/>
+ <node id="11221465214" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644480" lon="-39.8254310"/>
+ <node id="11221465218" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644106" lon="-39.8252432"/>
+ <node id="11221465219" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644119" lon="-39.8251936"/>
+ <node id="11221465220" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644092" lon="-39.8253009"/>
+ <node id="11221465222" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3644735" lon="-39.8253009"/>
+ <node id="11221465223" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3645029" lon="-39.8251959"/>
+ <node id="11221465224" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3645511" lon="-39.8248757"/>
+ <node id="11221465225" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3641133" lon="-39.8246959"/>
+ <node id="11221465226" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3635861" lon="-39.8245047"/>
+ <node id="11221465227" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3635122" lon="-39.8244504"/>
+ <node id="11221465228" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3634801" lon="-39.8245657"/>
+ <node id="11221465229" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3634346" lon="-39.8245523"/>
+ <node id="11221465232" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3633703" lon="-39.8245550"/>
+ <node id="11221465233" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3634292" lon="-39.8245630"/>
+ <node id="11221465235" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3633154" lon="-39.8245295"/>
+ <node id="11221465236" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3633728" lon="-39.8245438"/>
+ <node id="11221476138" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3632445" lon="-39.8245148"/>
+ <node id="11221476141" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3631615" lon="-39.8244584"/>
+ <node id="11221476142" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3632511" lon="-39.8244851"/>
+ <node id="11221476144" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3631186" lon="-39.8244316"/>
+ <node id="11221476145" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3631658" lon="-39.8244387"/>
+ <node id="11221476147" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3630664" lon="-39.8244276"/>
+ <node id="11221476148" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3631053" lon="-39.8244705"/>
+ <node id="11221476149" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3630591" lon="-39.8244531"/>
+ <node id="11221476151" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629299" lon="-39.8243806"/>
+ <node id="11221476153" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628951" lon="-39.8243820"/>
+ <node id="11221476154" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3629272" lon="-39.8243914"/>
+ <node id="11221476156" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628696" lon="-39.8243498"/>
+ <node id="11221476157" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628987" lon="-39.8243564"/>
+ <node id="11221476159" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628107" lon="-39.8243391"/>
+ <node id="11221476161" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627719" lon="-39.8243498"/>
+ <node id="11221476162" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628027" lon="-39.8243538"/>
+ <node id="11221476165" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627558" lon="-39.8242251"/>
+ <node id="11221476166" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627936" lon="-39.8242323"/>
+ <node id="11221476168" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627317" lon="-39.8243029"/>
+ <node id="11221476169" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626768" lon="-39.8242921"/>
+ <node id="11221476177" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628509" lon="-39.8241111"/>
+ <node id="11221476178" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628723" lon="-39.8239622"/>
+ <node id="11221476179" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626809" lon="-39.8239864"/>
+ <node id="11221476180" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626139" lon="-39.8239703"/>
+ <node id="11221476181" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626661" lon="-39.8238469"/>
+ <node id="11221476182" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3627317" lon="-39.8238670"/>
+ <node id="11221476183" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626426" lon="-39.8239025"/>
+ <node id="11221476184" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625697" lon="-39.8238791"/>
+ <node id="11221476185" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625269" lon="-39.8239944"/>
+ <node id="11221476186" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625925" lon="-39.8240172"/>
+ <node id="11221476188" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626126" lon="-39.8242586"/>
+ <node id="11221476189" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3626809" lon="-39.8242704"/>
+ <node id="11221476191" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625367" lon="-39.8242341"/>
+ <node id="11221476193" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624805" lon="-39.8242006"/>
+ <node id="11221476194" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625408" lon="-39.8242163"/>
+ <node id="11221476197" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3625166" lon="-39.8238532"/>
+ <node id="11221476198" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624751" lon="-39.8239672"/>
+ <node id="11221476199" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624269" lon="-39.8239525"/>
+ <node id="11221476200" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624658" lon="-39.8238358"/>
+ <node id="11221476201" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624303" lon="-39.8239424"/>
+ <node id="11221476202" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623787" lon="-39.8239257"/>
+ <node id="11221476203" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624149" lon="-39.8238130"/>
+ <node id="11221476204" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624684" lon="-39.8238278"/>
+ <node id="11221476205" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623024" lon="-39.8238506"/>
+ <node id="11221476206" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622288" lon="-39.8238318"/>
+ <node id="11221476207" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622690" lon="-39.8237138"/>
+ <node id="11221476208" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623399" lon="-39.8237339"/>
+ <node id="11221476210" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623935" lon="-39.8240142"/>
+ <node id="11221476211" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623533" lon="-39.8241711"/>
+ <node id="11221476212" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3624162" lon="-39.8241872"/>
+ <node id="11221476213" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623479" lon="-39.8239981"/>
+ <node id="11221476214" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3623051" lon="-39.8241563"/>
+ <node id="11221476215" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622944" lon="-39.8239753"/>
+ <node id="11221476216" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622475" lon="-39.8241308"/>
+ <node id="11221476217" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622542" lon="-39.8239646"/>
+ <node id="11221476218" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622342" lon="-39.8240356"/>
+ <node id="11221476219" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622741" lon="-39.8240427"/>
+ <node id="11221476220" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622167" lon="-39.8239538"/>
+ <node id="11221476221" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621793" lon="-39.8240611"/>
+ <node id="11221476222" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3622208" lon="-39.8240705"/>
+ <node id="11221476223" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621605" lon="-39.8239324"/>
+ <node id="11221476224" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621137" lon="-39.8240477"/>
+ <node id="11221476225" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3621726" lon="-39.8240705"/>
+ <node id="11221476226" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620963" lon="-39.8239069"/>
+ <node id="11221476227" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620454" lon="-39.8240249"/>
+ <node id="11221476228" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620467" lon="-39.8238827"/>
+ <node id="11221476229" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619985" lon="-39.8239806"/>
+ <node id="11221476230" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620559" lon="-39.8240005"/>
+ <node id="11221476231" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3620092" lon="-39.8238667"/>
+ <node id="11221476232" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619490" lon="-39.8239699"/>
+ <node id="11221476233" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3619918" lon="-39.8239887"/>
+ <node id="11221503431" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3657553" lon="-39.8240438"/>
+ <node id="11221503432" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3658303" lon="-39.8239218"/>
+ <node id="11221503433" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659963" lon="-39.8240237"/>
+ <node id="11221503434" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659146" lon="-39.8241471"/>
+ <node id="11221510240" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3659802" lon="-39.8241243"/>
+ <node id="11221510241" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3660311" lon="-39.8240465"/>
+ <node id="11221510242" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3656161" lon="-39.8237944"/>
+ <node id="11221510243" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3655826" lon="-39.8238601"/>
+ <node id="11221510244" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3655465" lon="-39.8238413"/>
+ <node id="11221510245" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3655813" lon="-39.8237716"/>
+ <node id="11221510246" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3655117" lon="-39.8238279"/>
+ <node id="11221510247" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3655478" lon="-39.8237542"/>
+ <node id="11275721862" visible="true" version="1" changeset="142830927" timestamp="2023-10-19T18:41:13Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3642688" lon="-39.8189208">
+  <tag k="landuse" v="quarry"/>
+ </node>
+ <node id="11666076674" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3585629" lon="-39.8269070"/>
+ <node id="11666076675" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3574534" lon="-39.8264779"/>
+ <node id="11666076676" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3567626" lon="-39.8261989"/>
+ <node id="11666076677" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3561605" lon="-39.8259575"/>
+ <node id="11666076678" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3557856" lon="-39.8258556"/>
+ <node id="11666076679" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3553358" lon="-39.8256947"/>
+ <node id="11666076680" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3545218" lon="-39.8253621"/>
+ <node id="11666076681" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3545485" lon="-39.8252870"/>
+ <node id="11666076682" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3544361" lon="-39.8252548"/>
+ <node id="11666076683" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3542219" lon="-39.8249544"/>
+ <node id="11666076684" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3540237" lon="-39.8245467"/>
+ <node id="11666076685" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3541683" lon="-39.8245091"/>
+ <node id="11666076686" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3541576" lon="-39.8243857"/>
+ <node id="11666076687" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3539916" lon="-39.8244179"/>
+ <node id="11666076688" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3539273" lon="-39.8241980"/>
+ <node id="11666076689" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3540987" lon="-39.8241712"/>
+ <node id="11666076690" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3540344" lon="-39.8238708"/>
+ <node id="11666076691" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3538738" lon="-39.8239083"/>
+ <node id="11666076692" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3533650" lon="-39.8231841"/>
+ <node id="11666076693" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3534293" lon="-39.8231680"/>
+ <node id="11666076694" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3534079" lon="-39.8231036"/>
+ <node id="11666076695" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3533490" lon="-39.8231251"/>
+ <node id="11666076696" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3529634" lon="-39.8222722"/>
+ <node id="11666076697" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3528536" lon="-39.8220303"/>
+ <node id="11666076698" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3530826" lon="-39.8207992"/>
+ <node id="11666076699" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3536007" lon="-39.8206812"/>
+ <node id="11666076700" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3538149" lon="-39.8210138"/>
+ <node id="11666076701" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3536542" lon="-39.8206704"/>
+ <node id="11666076702" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3542647" lon="-39.8205122"/>
+ <node id="11666076703" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3546717" lon="-39.8204022"/>
+ <node id="11666076704" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3551886" lon="-39.8202547"/>
+ <node id="11666076705" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3558731" lon="-39.8200616"/>
+ <node id="11666076706" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3561677" lon="-39.8199704"/>
+ <node id="11666076707" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3562855" lon="-39.8199382"/>
+ <node id="11666076708" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3567728" lon="-39.8196995"/>
+ <node id="11666076709" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3572912" lon="-39.8194526"/>
+ <node id="11666076710" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3575911" lon="-39.8193131"/>
+ <node id="11666076711" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3576767" lon="-39.8192782"/>
+ <node id="11666076712" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3577917" lon="-39.8192434"/>
+ <node id="11666076713" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3578399" lon="-39.8192461"/>
+ <node id="11666076714" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3580140" lon="-39.8192836"/>
+ <node id="11666076715" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3583139" lon="-39.8193399"/>
+ <node id="11666076716" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3584585" lon="-39.8193694"/>
+ <node id="11666076717" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3590261" lon="-39.8194177"/>
+ <node id="11666076718" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3591098" lon="-39.8194338"/>
+ <node id="11666076719" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3598113" lon="-39.8196269"/>
+ <node id="11666076720" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3603238" lon="-39.8198174"/>
+ <node id="11666076721" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3606986" lon="-39.8199568"/>
+ <node id="11666076722" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610555" lon="-39.8200614"/>
+ <node id="11666076723" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610261" lon="-39.8201848"/>
+ <node id="11666076724" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613340" lon="-39.8202787"/>
+ <node id="11666076725" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613768" lon="-39.8203079"/>
+ <node id="11666076726" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3613822" lon="-39.8203804"/>
+ <node id="11666076727" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3611760" lon="-39.8216893"/>
+ <node id="11666076728" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608841" lon="-39.8216276"/>
+ <node id="11666076729" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608547" lon="-39.8218019"/>
+ <node id="11666076730" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610662" lon="-39.8218497"/>
+ <node id="11666076731" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3610421" lon="-39.8219301"/>
+ <node id="11666076732" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608922" lon="-39.8219087"/>
+ <node id="11666076733" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608734" lon="-39.8219811"/>
+ <node id="11666076734" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605441" lon="-39.8219409"/>
+ <node id="11666076735" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605013" lon="-39.8221152"/>
+ <node id="11666076736" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604263" lon="-39.8221045"/>
+ <node id="11666076737" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3603380" lon="-39.8220750"/>
+ <node id="11666076738" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3603514" lon="-39.8220079"/>
+ <node id="11666076739" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3602684" lon="-39.8219918"/>
+ <node id="11666076740" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3602228" lon="-39.8221581"/>
+ <node id="11666076741" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3600863" lon="-39.8221179"/>
+ <node id="11666076742" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601050" lon="-39.8220267"/>
+ <node id="11666076743" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3600622" lon="-39.8220133"/>
+ <node id="11666076744" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3600809" lon="-39.8218738"/>
+ <node id="11666076745" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599845" lon="-39.8218577"/>
+ <node id="11666076746" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599604" lon="-39.8220535"/>
+ <node id="11666076747" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3598721" lon="-39.8220347"/>
+ <node id="11666076748" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3598962" lon="-39.8218175"/>
+ <node id="11666076749" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597891" lon="-39.8217960"/>
+ <node id="11666076750" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597543" lon="-39.8220401"/>
+ <node id="11666076751" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3595472" lon="-39.8220347"/>
+ <node id="11666076752" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3593089" lon="-39.8219972"/>
+ <node id="11666076753" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3588805" lon="-39.8218524"/>
+ <node id="11666076754" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3587520" lon="-39.8218202"/>
+ <node id="11666076755" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3587547" lon="-39.8218845"/>
+ <node id="11666076756" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3588109" lon="-39.8219140"/>
+ <node id="11666076757" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3587788" lon="-39.8219784"/>
+ <node id="11666076758" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3588297" lon="-39.8220187"/>
+ <node id="11666076759" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3588189" lon="-39.8220401"/>
+ <node id="11666076760" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3588832" lon="-39.8220777"/>
+ <node id="11666076761" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3589716" lon="-39.8219596"/>
+ <node id="11666076762" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3590974" lon="-39.8220669"/>
+ <node id="11666076763" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3590787" lon="-39.8221662"/>
+ <node id="11666076764" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3591322" lon="-39.8221823"/>
+ <node id="11666076765" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3591590" lon="-39.8220803"/>
+ <node id="11666076766" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3591858" lon="-39.8220240"/>
+ <node id="11666076767" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3595633" lon="-39.8221340"/>
+ <node id="11666076768" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3595553" lon="-39.8222198"/>
+ <node id="11666076769" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3596169" lon="-39.8222305"/>
+ <node id="11666076770" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3596062" lon="-39.8223217"/>
+ <node id="11666076771" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3596597" lon="-39.8223352"/>
+ <node id="11666076772" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3596785" lon="-39.8222788"/>
+ <node id="11666076773" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597240" lon="-39.8222896"/>
+ <node id="11666076774" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597186" lon="-39.8223834"/>
+ <node id="11666076775" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597561" lon="-39.8223888"/>
+ <node id="11666076776" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597936" lon="-39.8222118"/>
+ <node id="11666076777" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599255" lon="-39.8222520"/>
+ <node id="11666076778" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599068" lon="-39.8223083"/>
+ <node id="11666076779" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599523" lon="-39.8223244"/>
+ <node id="11666076780" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599496" lon="-39.8223512"/>
+ <node id="11666076781" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3600675" lon="-39.8223754"/>
+ <node id="11666076782" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3600621" lon="-39.8224049"/>
+ <node id="11666076783" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601290" lon="-39.8224129"/>
+ <node id="11666076784" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601290" lon="-39.8224371"/>
+ <node id="11666076785" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601772" lon="-39.8224424"/>
+ <node id="11666076786" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601853" lon="-39.8224210"/>
+ <node id="11666076787" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3602442" lon="-39.8224344"/>
+ <node id="11666076788" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3602576" lon="-39.8223405"/>
+ <node id="11666076789" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604560" lon="-39.8223968"/>
+ <node id="11666076790" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604239" lon="-39.8225229"/>
+ <node id="11666076791" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604828" lon="-39.8225363"/>
+ <node id="11666076792" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604774" lon="-39.8225605"/>
+ <node id="11666076793" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605417" lon="-39.8225712"/>
+ <node id="11666076794" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605524" lon="-39.8225470"/>
+ <node id="11666076795" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3606060" lon="-39.8225658"/>
+ <node id="11666076796" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3606167" lon="-39.8225336"/>
+ <node id="11666076797" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3606568" lon="-39.8225497"/>
+ <node id="11666076798" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608206" lon="-39.8225885"/>
+ <node id="11666076799" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605540" lon="-39.8238939"/>
+ <node id="11666076800" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608821" lon="-39.8239873"/>
+ <node id="11666076801" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609108" lon="-39.8244645"/>
+ <node id="11666076802" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601378" lon="-39.8242590"/>
+ <node id="11666076803" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3600684" lon="-39.8244906"/>
+ <node id="11666076804" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601030" lon="-39.8244961"/>
+ <node id="11666076805" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601424" lon="-39.8243876"/>
+ <node id="11666076806" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608097" lon="-39.8245773"/>
+ <node id="11666076807" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3607847" lon="-39.8247094"/>
+ <node id="11666076808" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3609002" lon="-39.8247347"/>
+ <node id="11666076809" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3608850" lon="-39.8249612"/>
+ <node id="11666076810" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604128" lon="-39.8249028"/>
+ <node id="11666076811" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3603426" lon="-39.8252205"/>
+ <node id="11666076812" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599421" lon="-39.8251233"/>
+ <node id="11666076813" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3599178" lon="-39.8252186"/>
+ <node id="11666076814" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3598202" lon="-39.8252152"/>
+ <node id="11666076815" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597779" lon="-39.8254790"/>
+ <node id="11666076816" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3596187" lon="-39.8254607"/>
+ <node id="11666076817" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3595862" lon="-39.8256588"/>
+ <node id="11666076818" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3595094" lon="-39.8256483"/>
+ <node id="11666076819" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3594892" lon="-39.8257766"/>
+ <node id="11666076820" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3596795" lon="-39.8258088"/>
+ <node id="11666076821" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3596954" lon="-39.8257769"/>
+ <node id="11666076822" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597963" lon="-39.8257944"/>
+ <node id="11666076823" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3597949" lon="-39.8258293"/>
+ <node id="11666076824" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601639" lon="-39.8258351"/>
+ <node id="11666076825" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3602332" lon="-39.8257151"/>
+ <node id="11666076826" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3603433" lon="-39.8257215"/>
+ <node id="11666076827" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3603299" lon="-39.8258618"/>
+ <node id="11666076828" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604708" lon="-39.8258936"/>
+ <node id="11666076829" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3606481" lon="-39.8259070"/>
+ <node id="11666076830" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3606364" lon="-39.8259839"/>
+ <node id="11666076831" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605710" lon="-39.8259852"/>
+ <node id="11666076832" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605616" lon="-39.8260082"/>
+ <node id="11666076833" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604868" lon="-39.8260053"/>
+ <node id="11666076834" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604809" lon="-39.8260718"/>
+ <node id="11666076835" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3607471" lon="-39.8260911"/>
+ <node id="11666076836" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3607412" lon="-39.8262452"/>
+ <node id="11666076837" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3607195" lon="-39.8264668"/>
+ <node id="11666076838" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605995" lon="-39.8264563"/>
+ <node id="11666076839" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3605488" lon="-39.8267922"/>
+ <node id="11666076840" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3604005" lon="-39.8267626"/>
+ <node id="11666076841" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3602489" lon="-39.8267537"/>
+ <node id="11666076842" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3601695" lon="-39.8273948"/>
+ <node id="11666099040" visible="true" version="1" changeset="147946376" timestamp="2024-02-26T19:38:50Z" user="Simão Dos Teclados" uid="14516051" lat="-3.3628052" lon="-39.8243421"/>
+ <node id="14259357816" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614207" lon="-39.8221216"/>
+ <node id="14259357817" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3617032" lon="-39.8219016"/>
+ <node id="14259357818" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3617795" lon="-39.8219150"/>
+ <node id="14259357819" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3620392" lon="-39.8220800"/>
+ <node id="14259357820" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3620164" lon="-39.8220411"/>
+ <node id="14259357821" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3618772" lon="-39.8219499"/>
+ <node id="14259357822" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3616349" lon="-39.8218936"/>
+ <node id="14259357823" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3615117" lon="-39.8218882"/>
+ <node id="14259357824" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614461" lon="-39.8218855"/>
+ <node id="14259357825" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3613380" lon="-39.8218333"/>
+ <node id="14259357826" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614009" lon="-39.8218652"/>
+ <node id="14259357827" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614541" lon="-39.8219606"/>
+ <node id="14259357828" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3614421" lon="-39.8220558"/>
+ <node id="14259357829" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3613939" lon="-39.8221967"/>
+ <node id="14259357830" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3613363" lon="-39.8222260"/>
+ <node id="14259357831" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642" lat="-3.3612617" lon="-39.8222609"/>
+ <node id="14265248640" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3621517" lon="-39.8208837"/>
+ <node id="14265248641" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3625493" lon="-39.8216964"/>
+ <node id="14265248642" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3624730" lon="-39.8210447"/>
+ <node id="14265248643" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3624957" lon="-39.8210648"/>
+ <node id="14265248644" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3625024" lon="-39.8210862"/>
+ <node id="14265248645" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3624221" lon="-39.8216710"/>
+ <node id="14265248646" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3617036" lon="-39.8215499"/>
+ <node id="14265248647" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3613091" lon="-39.8212099"/>
+ <node id="14265248648" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3617467" lon="-39.8212706"/>
+ <node id="14265248649" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3617989" lon="-39.8209374"/>
+ <node id="14265248650" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3618304" lon="-39.8208636"/>
+ <node id="14265248651" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3618611" lon="-39.8208314"/>
+ <node id="14265248652" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107" lat="-3.3619207" lon="-39.8208260"/>
+ <way id="425102221" visible="true" version="7" changeset="141324318" timestamp="2023-09-16T01:11:57Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="5089690199"/>
+  <nd ref="9982571542"/>
+  <nd ref="9982571541"/>
+  <nd ref="5088358959"/>
+  <nd ref="11195014473"/>
+  <nd ref="9982571540"/>
+  <nd ref="9982571539"/>
+  <nd ref="5089690205"/>
+  <nd ref="5088358961"/>
+  <nd ref="4243060630"/>
+  <nd ref="9982571538"/>
+  <nd ref="5088358963"/>
+  <nd ref="9982571537"/>
+  <nd ref="9982571536"/>
+  <nd ref="5088358954"/>
+  <nd ref="4244284837"/>
+  <nd ref="4244284838"/>
+  <nd ref="9982571535"/>
+  <nd ref="4244284839"/>
+  <nd ref="9982571534"/>
+  <nd ref="9982571533"/>
+  <nd ref="4244284840"/>
+  <nd ref="4244284841"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Rua Euclídia de Barros Teixeira"/>
+ </way>
+ <way id="425102223" visible="true" version="3" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642">
+  <nd ref="4244284842"/>
+  <nd ref="4244284843"/>
+  <nd ref="14259357831"/>
+  <nd ref="14259357825"/>
+  <nd ref="4244284844"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Rua Martins Teixeira"/>
+ </way>
+ <way id="466165333" visible="true" version="5" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107">
+  <nd ref="4610332180"/>
+  <nd ref="4244284844"/>
+  <nd ref="14265248646"/>
+  <nd ref="4610332181"/>
+  <nd ref="8584256033"/>
+  <nd ref="14265248645"/>
+  <nd ref="14265248644"/>
+  <nd ref="14265248643"/>
+  <nd ref="14265248642"/>
+  <nd ref="8584256032"/>
+  <tag k="highway" v="residential"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="466165336" visible="true" version="3" changeset="53277724" timestamp="2017-10-26T23:42:24Z" user="FrancyskoMarkes" uid="6545502">
+  <nd ref="4610332183"/>
+  <nd ref="4610332182"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="466165342" visible="true" version="3" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="4610333615"/>
+  <nd ref="11195020768"/>
+  <nd ref="4610333612"/>
+  <nd ref="4610333613"/>
+  <nd ref="8584256034"/>
+  <nd ref="8584256035"/>
+  <nd ref="8584256036"/>
+  <nd ref="8584256037"/>
+  <nd ref="8584256038"/>
+  <nd ref="8584256039"/>
+  <nd ref="8584256040"/>
+  <tag k="highway" v="residential"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="522188110" visible="true" version="4" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107">
+  <nd ref="4243060658"/>
+  <nd ref="4243060659"/>
+  <nd ref="4243060660"/>
+  <nd ref="4244284841"/>
+  <nd ref="4244284842"/>
+  <nd ref="4243060661"/>
+  <nd ref="4610332182"/>
+  <nd ref="4243060662"/>
+  <nd ref="4610332180"/>
+  <nd ref="14265248647"/>
+  <nd ref="8584256029"/>
+  <nd ref="8584256040"/>
+  <nd ref="4610333610"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="Rua Martins Teixeira"/>
+ </way>
+ <way id="550495955" visible="true" version="3" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="8584255917"/>
+  <nd ref="11189417022"/>
+  <nd ref="8584255918"/>
+  <nd ref="11189416846"/>
+  <nd ref="8584255919"/>
+  <nd ref="8584255920"/>
+  <nd ref="8584255921"/>
+  <nd ref="8584255922"/>
+  <nd ref="8584255923"/>
+  <nd ref="8584255924"/>
+  <nd ref="8584255925"/>
+  <nd ref="8584255926"/>
+  <nd ref="8584255927"/>
+  <nd ref="8584255928"/>
+  <nd ref="8584255929"/>
+  <nd ref="8584255946"/>
+  <nd ref="8584255930"/>
+  <nd ref="8584255931"/>
+  <nd ref="8584255932"/>
+  <nd ref="8584255933"/>
+  <nd ref="5317040850"/>
+  <nd ref="5317040851"/>
+  <nd ref="5317040852"/>
+  <nd ref="5317040853"/>
+  <nd ref="8584255963"/>
+  <nd ref="5317040854"/>
+  <nd ref="8584255972"/>
+  <nd ref="5317040855"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="924945470" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="5089690207"/>
+  <nd ref="5420705051"/>
+  <nd ref="11189415327"/>
+  <nd ref="5420705049"/>
+  <nd ref="5420705050"/>
+  <nd ref="5420705047"/>
+  <tag k="waterway" v="stream"/>
+ </way>
+ <way id="924945475" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083">
+  <nd ref="5317040852"/>
+  <nd ref="8584255952"/>
+  <nd ref="8584255976"/>
+  <nd ref="8584255951"/>
+  <nd ref="8584255950"/>
+  <nd ref="8584255947"/>
+  <nd ref="8584255953"/>
+  <nd ref="8584255948"/>
+  <nd ref="8584255949"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="924945477" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083">
+  <nd ref="8584255959"/>
+  <nd ref="8584255971"/>
+  <nd ref="8584255960"/>
+  <nd ref="8584255977"/>
+  <nd ref="8584255961"/>
+  <nd ref="8584255962"/>
+  <nd ref="8584255963"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="924945478" visible="true" version="2" changeset="116931616" timestamp="2022-02-02T18:56:39Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="8584255972"/>
+  <nd ref="8584255971"/>
+  <nd ref="8584255964"/>
+  <nd ref="8584255981"/>
+  <nd ref="8584255996"/>
+  <nd ref="8584255965"/>
+  <nd ref="8584255966"/>
+  <nd ref="8584255967"/>
+  <nd ref="9469432815"/>
+  <nd ref="8584255998"/>
+  <nd ref="8584256015"/>
+  <nd ref="8584255968"/>
+  <nd ref="8584255969"/>
+  <nd ref="8584255970"/>
+  <tag k="highway" v="unclassified"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="924945479" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083">
+  <nd ref="8584255961"/>
+  <nd ref="8584255982"/>
+  <nd ref="8584255973"/>
+  <nd ref="8584255974"/>
+  <nd ref="8584255975"/>
+  <nd ref="8584255976"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="driveway"/>
+ </way>
+ <way id="924945480" visible="true" version="2" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="8584255977"/>
+  <nd ref="8584255978"/>
+  <nd ref="8584255979"/>
+  <nd ref="8584255980"/>
+  <nd ref="8584255981"/>
+  <tag k="highway" v="track"/>
+ </way>
+ <way id="924945481" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083">
+  <nd ref="8584255982"/>
+  <nd ref="8584255983"/>
+  <nd ref="8584255984"/>
+  <nd ref="8584255985"/>
+  <nd ref="8584255986"/>
+  <nd ref="8584255980"/>
+  <nd ref="8584255964"/>
+  <nd ref="8584255987"/>
+  <tag k="highway" v="unclassified"/>
+ </way>
+ <way id="924945489" visible="true" version="2" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107">
+  <nd ref="14265248647"/>
+  <nd ref="14265248648"/>
+  <nd ref="14265248649"/>
+  <nd ref="14265248650"/>
+  <nd ref="14265248651"/>
+  <nd ref="14265248652"/>
+  <nd ref="8584256030"/>
+  <nd ref="8584256031"/>
+  <nd ref="14265248640"/>
+  <nd ref="8584256032"/>
+  <nd ref="4610332181"/>
+  <tag k="highway" v="residential"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="924945490" visible="true" version="1" changeset="102148501" timestamp="2021-04-01T20:55:00Z" user="mapitero" uid="12653083">
+  <nd ref="5089699227"/>
+  <nd ref="5420704844"/>
+  <nd ref="5420704845"/>
+  <nd ref="5420704852"/>
+  <nd ref="5420704853"/>
+  <nd ref="5420704850"/>
+  <nd ref="5420704851"/>
+  <nd ref="5420704848"/>
+  <tag k="waterway" v="stream"/>
+ </way>
+ <way id="1028502430" visible="true" version="4" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="4610333610"/>
+  <nd ref="4610333609"/>
+  <nd ref="4610333608"/>
+  <nd ref="5317040855"/>
+  <nd ref="4610333607"/>
+  <nd ref="11195013083"/>
+  <nd ref="8584255959"/>
+  <nd ref="4610333606"/>
+  <nd ref="8584255987"/>
+  <nd ref="8584255995"/>
+  <nd ref="8584255994"/>
+  <nd ref="4610333605"/>
+  <nd ref="9469432813"/>
+  <nd ref="8584255997"/>
+  <nd ref="8584256014"/>
+  <nd ref="8584256013"/>
+  <nd ref="8584256017"/>
+  <nd ref="8584256018"/>
+  <nd ref="4610333604"/>
+  <nd ref="4610333603"/>
+  <nd ref="4610333602"/>
+  <nd ref="4610333601"/>
+  <nd ref="8584256028"/>
+  <nd ref="4610333600"/>
+  <nd ref="4610333599"/>
+  <nd ref="4610333598"/>
+  <nd ref="4610333597"/>
+  <nd ref="4610333596"/>
+  <nd ref="4610333595"/>
+  <nd ref="8584371114"/>
+  <nd ref="4610333594"/>
+  <nd ref="8584371481"/>
+  <nd ref="8584371477"/>
+  <nd ref="4610333593"/>
+  <nd ref="4610333592"/>
+  <nd ref="4610333591"/>
+  <nd ref="8584372035"/>
+  <nd ref="8584371443"/>
+  <nd ref="4610333590"/>
+  <nd ref="4610333589"/>
+  <nd ref="8584372039"/>
+  <nd ref="4610332184"/>
+  <nd ref="4610332188"/>
+  <nd ref="5420903225"/>
+  <nd ref="9627709220"/>
+  <nd ref="5899739286"/>
+  <nd ref="8584371595"/>
+  <nd ref="9469432819"/>
+  <nd ref="5899739285"/>
+  <nd ref="5899739284"/>
+  <nd ref="9627709231"/>
+  <tag k="highway" v="unclassified"/>
+ </way>
+ <way id="1057776454" visible="true" version="1" changeset="120609300" timestamp="2022-05-06T01:06:07Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9719527014"/>
+  <nd ref="9719527015"/>
+  <nd ref="9719527016"/>
+  <nd ref="9719537817"/>
+  <nd ref="9719537818"/>
+  <nd ref="9719537819"/>
+  <nd ref="9719537820"/>
+  <nd ref="9719537821"/>
+  <nd ref="9719537822"/>
+  <nd ref="9719537823"/>
+  <nd ref="9719537824"/>
+  <nd ref="9719537825"/>
+  <nd ref="9719537826"/>
+  <nd ref="9719537827"/>
+  <nd ref="9719537828"/>
+  <nd ref="9719537829"/>
+  <nd ref="9719527014"/>
+  <tag k="natural" v="water"/>
+  <tag k="water" v="lake"/>
+ </way>
+ <way id="1074654062" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9856825305"/>
+  <nd ref="9856825306"/>
+  <nd ref="9856825307"/>
+  <nd ref="9856825308"/>
+  <nd ref="9856825309"/>
+  <nd ref="9856825310"/>
+  <nd ref="9856825311"/>
+  <nd ref="9856825312"/>
+  <nd ref="9856825313"/>
+  <nd ref="9856825314"/>
+  <nd ref="9856825315"/>
+  <nd ref="9856825316"/>
+  <nd ref="9856826717"/>
+  <nd ref="9856826718"/>
+  <nd ref="9856826719"/>
+  <nd ref="9856826720"/>
+  <nd ref="9856826721"/>
+  <nd ref="9856826722"/>
+  <nd ref="9856825305"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="1074654063" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9856826723"/>
+  <nd ref="9856826724"/>
+  <nd ref="9856826725"/>
+  <nd ref="9856826726"/>
+  <nd ref="9856826723"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="1074654064" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9856826727"/>
+  <nd ref="9856826728"/>
+  <nd ref="9856826729"/>
+  <nd ref="9856826730"/>
+  <nd ref="9856826727"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="1074654065" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9856826731"/>
+  <nd ref="9856826732"/>
+  <nd ref="9856826733"/>
+  <nd ref="9856826734"/>
+  <nd ref="9856826731"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="1074654066" visible="true" version="1" changeset="123022548" timestamp="2022-06-29T23:19:49Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9856826735"/>
+  <nd ref="9856826736"/>
+  <nd ref="9856826737"/>
+  <nd ref="9856826738"/>
+  <nd ref="9856826735"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="1085471552" visible="true" version="1" changeset="124752311" timestamp="2022-08-10T23:49:10Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9946185248"/>
+  <nd ref="9946185249"/>
+  <nd ref="9946185250"/>
+  <nd ref="9946185251"/>
+  <nd ref="9946185248"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1085473605" visible="true" version="3" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9946134297"/>
+  <nd ref="9946134298"/>
+  <nd ref="9946134299"/>
+  <nd ref="9946134300"/>
+  <nd ref="9946134297"/>
+  <tag k="addr:city" v="Amontada Ceará"/>
+  <tag k="addr:housenumber" v="586"/>
+  <tag k="addr:postcode" v="62540000"/>
+  <tag k="addr:street" v="Rua Euclídia de Barros Teixeira"/>
+  <tag k="addr:suburb" v="Torre"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1115312529" visible="true" version="3" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642">
+  <nd ref="6154410185"/>
+  <nd ref="10200404937"/>
+  <nd ref="10200404938"/>
+  <nd ref="10200404939"/>
+  <nd ref="14259357826"/>
+  <nd ref="11221455166"/>
+  <nd ref="11221455167"/>
+  <nd ref="11221455168"/>
+  <nd ref="11221455165"/>
+  <nd ref="14259357830"/>
+  <nd ref="6154410185"/>
+  <tag k="addr:postcode" v="62540-000"/>
+  <tag k="addr:street" v="Rua Martins Teixeira"/>
+  <tag k="amenity" v="hospital"/>
+  <tag k="healthcare" v="hospital"/>
+  <tag k="name" v="Hospital Doutor Rigoberto"/>
+  <tag k="name:pt" v="Hospital Doutor Rigoberto Romero de Barros"/>
+  <tag k="opening_hours" v="24/7"/>
+  <tag k="phone" v="+55 88 3636 1934"/>
+ </way>
+ <way id="1207625769" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11189415299"/>
+  <nd ref="11189415300"/>
+  <nd ref="11189415301"/>
+  <nd ref="11189415302"/>
+  <nd ref="11189415303"/>
+  <nd ref="11189415304"/>
+  <nd ref="11189415305"/>
+  <nd ref="11189415306"/>
+  <nd ref="11189415307"/>
+  <nd ref="11189415308"/>
+  <nd ref="11189415309"/>
+  <nd ref="11189415310"/>
+  <nd ref="11189415311"/>
+  <nd ref="11189415312"/>
+  <nd ref="11189415313"/>
+  <nd ref="11189415314"/>
+  <nd ref="11189415315"/>
+  <nd ref="11189415316"/>
+  <nd ref="11189415317"/>
+  <nd ref="11189415318"/>
+  <nd ref="11189415319"/>
+  <nd ref="11189415320"/>
+  <nd ref="11189415321"/>
+  <nd ref="11189415322"/>
+  <nd ref="11189415323"/>
+  <nd ref="11189415324"/>
+  <nd ref="11189415325"/>
+  <nd ref="11189415299"/>
+  <tag k="natural" v="water"/>
+  <tag k="water" v="lake"/>
+ </way>
+ <way id="1207625772" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11189416854"/>
+  <nd ref="11189416864"/>
+  <nd ref="11189416865"/>
+  <nd ref="11189416866"/>
+  <nd ref="11189416867"/>
+  <nd ref="11189416868"/>
+  <nd ref="11189416869"/>
+  <nd ref="11189416870"/>
+  <nd ref="11189416871"/>
+  <nd ref="11189416872"/>
+  <nd ref="11189416873"/>
+  <nd ref="11189416874"/>
+  <nd ref="11189416875"/>
+  <nd ref="11189416876"/>
+  <nd ref="11189416877"/>
+  <nd ref="11189416878"/>
+  <tag k="highway" v="track"/>
+ </way>
+ <way id="1207625784" visible="true" version="2" changeset="142830990" timestamp="2023-10-19T18:43:10Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11189417024"/>
+  <nd ref="11189417025"/>
+  <nd ref="11189417026"/>
+  <nd ref="11189417027"/>
+  <nd ref="11189417028"/>
+  <nd ref="11189417029"/>
+  <nd ref="11189417030"/>
+  <nd ref="11189417031"/>
+  <nd ref="11189417032"/>
+  <nd ref="11189417033"/>
+  <nd ref="11189417034"/>
+  <nd ref="11189417035"/>
+  <nd ref="11189417036"/>
+  <nd ref="11189417037"/>
+  <nd ref="11189417038"/>
+  <nd ref="11189417039"/>
+  <nd ref="11189417040"/>
+  <nd ref="11189417041"/>
+  <nd ref="11189417042"/>
+  <nd ref="11189417043"/>
+  <nd ref="11189417044"/>
+  <nd ref="11189417045"/>
+  <nd ref="11189417046"/>
+  <nd ref="11189417047"/>
+  <nd ref="11189417048"/>
+  <nd ref="11189417049"/>
+  <nd ref="11189417050"/>
+  <nd ref="11189417051"/>
+  <nd ref="11189417052"/>
+  <nd ref="11189417053"/>
+  <nd ref="11189417054"/>
+  <nd ref="11189417055"/>
+  <nd ref="11189417056"/>
+  <nd ref="11189417057"/>
+  <nd ref="11189417058"/>
+  <nd ref="11189417059"/>
+  <nd ref="11189417060"/>
+  <nd ref="11189417061"/>
+  <nd ref="11189417062"/>
+  <nd ref="11189417063"/>
+  <nd ref="11189417064"/>
+  <nd ref="11189417065"/>
+  <nd ref="11189417066"/>
+  <nd ref="11189417067"/>
+  <nd ref="11189417068"/>
+  <nd ref="11189417069"/>
+  <nd ref="11189417070"/>
+  <nd ref="11189417071"/>
+  <nd ref="11189417072"/>
+  <nd ref="11189417073"/>
+  <nd ref="11189417074"/>
+  <nd ref="11189417075"/>
+  <nd ref="11189417076"/>
+  <nd ref="11189417077"/>
+  <nd ref="11189417078"/>
+  <nd ref="11189417079"/>
+  <nd ref="11189417080"/>
+  <nd ref="11189417024"/>
+  <tag k="landuse" v="orchard"/>
+ </way>
+ <way id="1207625785" visible="true" version="1" changeset="141234166" timestamp="2023-09-14T00:55:43Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11189417081"/>
+  <nd ref="11189417082"/>
+  <nd ref="11189417083"/>
+  <nd ref="11189417084"/>
+  <nd ref="11189417081"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1208183165" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11195013083"/>
+  <nd ref="11195013084"/>
+  <nd ref="11195013085"/>
+  <nd ref="11195013086"/>
+  <nd ref="11195013087"/>
+  <nd ref="11195013088"/>
+  <nd ref="11195013089"/>
+  <nd ref="11195013090"/>
+  <nd ref="11195013091"/>
+  <nd ref="11195013092"/>
+  <nd ref="11195013093"/>
+  <nd ref="11195013094"/>
+  <nd ref="11195013095"/>
+  <nd ref="11195013096"/>
+  <nd ref="11195013097"/>
+  <nd ref="11195013098"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="1208183166" visible="true" version="1" changeset="141323592" timestamp="2023-09-16T00:16:12Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11195013099"/>
+  <nd ref="11195013100"/>
+  <nd ref="11195013101"/>
+  <nd ref="11195013102"/>
+  <nd ref="11195013099"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1208186681" visible="true" version="1" changeset="141324336" timestamp="2023-09-16T01:13:10Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="5089690207"/>
+  <nd ref="5089690208"/>
+  <nd ref="5089690209"/>
+  <nd ref="11189415326"/>
+  <nd ref="5089690210"/>
+  <nd ref="5089690211"/>
+  <nd ref="5089690212"/>
+  <nd ref="5089690213"/>
+  <nd ref="5089690214"/>
+  <nd ref="5089690215"/>
+  <nd ref="5089690216"/>
+  <nd ref="5089690217"/>
+  <nd ref="5089690218"/>
+  <nd ref="5089690219"/>
+  <nd ref="5089690220"/>
+  <nd ref="5089699221"/>
+  <tag k="name" v="Riacho do Cunha"/>
+  <tag k="waterway" v="stream"/>
+ </way>
+ <way id="1208186682" visible="true" version="1" changeset="141324336" timestamp="2023-09-16T01:13:10Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="5089699221"/>
+  <nd ref="11195055319"/>
+  <tag k="layer" v="-1"/>
+  <tag k="name" v="Riacho do Cunha"/>
+  <tag k="tunnel" v="culvert"/>
+  <tag k="waterway" v="stream"/>
+ </way>
+ <way id="1211129090" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221455155"/>
+  <nd ref="11221455160"/>
+  <nd ref="11221455158"/>
+  <nd ref="11221455159"/>
+  <nd ref="11221455156"/>
+  <nd ref="11221455157"/>
+  <tag k="barrier" v="wall"/>
+ </way>
+ <way id="1211129091" visible="true" version="2" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221455161"/>
+  <nd ref="11221455162"/>
+  <nd ref="11221456186"/>
+  <nd ref="11221456187"/>
+  <nd ref="11221455163"/>
+  <nd ref="10200404937"/>
+  <nd ref="6154410185"/>
+  <nd ref="11221455164"/>
+  <tag k="barrier" v="wall"/>
+ </way>
+ <way id="1211129092" visible="true" version="2" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642">
+  <nd ref="11221455165"/>
+  <nd ref="14259357830"/>
+  <nd ref="6154410185"/>
+  <nd ref="10200404937"/>
+  <nd ref="10200404938"/>
+  <nd ref="10200404939"/>
+  <nd ref="14259357826"/>
+  <nd ref="11221455166"/>
+  <tag k="barrier" v="wall"/>
+ </way>
+ <way id="1211129093" visible="true" version="1" changeset="141794488" timestamp="2023-09-26T23:07:44Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221455167"/>
+  <nd ref="11221455168"/>
+  <tag k="barrier" v="wall"/>
+ </way>
+ <way id="1211131443" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221465189"/>
+  <nd ref="11221465190"/>
+  <nd ref="11221465191"/>
+  <nd ref="11221465192"/>
+  <nd ref="11221465193"/>
+  <nd ref="11221465194"/>
+  <nd ref="11221465195"/>
+  <nd ref="11221465196"/>
+  <nd ref="11221465197"/>
+  <nd ref="11221465198"/>
+  <nd ref="11221465199"/>
+  <tag k="barrier" v="fence"/>
+ </way>
+ <way id="1211131472" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9946134297"/>
+  <nd ref="11221476177"/>
+  <nd ref="11221476178"/>
+  <nd ref="9946134298"/>
+  <nd ref="9946134297"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131473" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476179"/>
+  <nd ref="11221476180"/>
+  <nd ref="11221476183"/>
+  <nd ref="11221476181"/>
+  <nd ref="11221476182"/>
+  <nd ref="11221476179"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131474" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476183"/>
+  <nd ref="11221476184"/>
+  <nd ref="11221476185"/>
+  <nd ref="11221476186"/>
+  <nd ref="11221476183"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131479" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476197"/>
+  <nd ref="11221476198"/>
+  <nd ref="11221476199"/>
+  <nd ref="11221476201"/>
+  <nd ref="11221476200"/>
+  <nd ref="11221476197"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131480" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476201"/>
+  <nd ref="11221476202"/>
+  <nd ref="11221476203"/>
+  <nd ref="11221476204"/>
+  <nd ref="11221476201"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131481" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476205"/>
+  <nd ref="11221476206"/>
+  <nd ref="11221476207"/>
+  <nd ref="11221476208"/>
+  <nd ref="11221476205"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131483" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476210"/>
+  <nd ref="11221476213"/>
+  <nd ref="11221476214"/>
+  <nd ref="11221476211"/>
+  <nd ref="11221476210"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131484" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476213"/>
+  <nd ref="11221476215"/>
+  <nd ref="11221476219"/>
+  <nd ref="11221476216"/>
+  <nd ref="11221476214"/>
+  <nd ref="11221476213"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131485" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476215"/>
+  <nd ref="11221476217"/>
+  <nd ref="11221476218"/>
+  <nd ref="11221476219"/>
+  <nd ref="11221476215"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131486" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476217"/>
+  <nd ref="11221476220"/>
+  <nd ref="11221476221"/>
+  <nd ref="11221476222"/>
+  <nd ref="11221476217"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131487" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476220"/>
+  <nd ref="11221476223"/>
+  <nd ref="11221476224"/>
+  <nd ref="11221476225"/>
+  <nd ref="11221476220"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131488" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476223"/>
+  <nd ref="11221476226"/>
+  <nd ref="11221476230"/>
+  <nd ref="11221476227"/>
+  <nd ref="11221476224"/>
+  <nd ref="11221476223"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131489" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476226"/>
+  <nd ref="11221476228"/>
+  <nd ref="11221476229"/>
+  <nd ref="11221476230"/>
+  <nd ref="11221476226"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211131490" visible="true" version="1" changeset="141794814" timestamp="2023-09-26T23:34:28Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221476228"/>
+  <nd ref="11221476231"/>
+  <nd ref="11221476232"/>
+  <nd ref="11221476233"/>
+  <nd ref="11221476228"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132300" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456176"/>
+  <nd ref="11221456177"/>
+  <nd ref="11221456178"/>
+  <nd ref="11221456179"/>
+  <nd ref="11221456176"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132301" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456180"/>
+  <nd ref="11221456181"/>
+  <nd ref="11221456182"/>
+  <nd ref="11221456183"/>
+  <nd ref="11221456180"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132302" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456184"/>
+  <nd ref="11221456185"/>
+  <nd ref="11221456186"/>
+  <nd ref="11221456187"/>
+  <nd ref="11221456184"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132303" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221465189"/>
+  <nd ref="11221456189"/>
+  <nd ref="11221456190"/>
+  <nd ref="11221456191"/>
+  <nd ref="11221465189"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132304" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456191"/>
+  <nd ref="11221456192"/>
+  <nd ref="11221456193"/>
+  <nd ref="11221456190"/>
+  <nd ref="11221456191"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132305" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456192"/>
+  <nd ref="11221456193"/>
+  <nd ref="11221456194"/>
+  <nd ref="11221456195"/>
+  <nd ref="11221456199"/>
+  <nd ref="11221456196"/>
+  <nd ref="11221456192"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132306" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456196"/>
+  <nd ref="11221456197"/>
+  <nd ref="11221456202"/>
+  <nd ref="11221456198"/>
+  <nd ref="11221456199"/>
+  <nd ref="11221456196"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132307" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456197"/>
+  <nd ref="11221456200"/>
+  <nd ref="11221456201"/>
+  <nd ref="11221456202"/>
+  <nd ref="11221456197"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132308" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456200"/>
+  <nd ref="11221456201"/>
+  <nd ref="11221456203"/>
+  <nd ref="11221456204"/>
+  <nd ref="11221456205"/>
+  <nd ref="11221456200"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132309" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456205"/>
+  <nd ref="11221456204"/>
+  <nd ref="11221456206"/>
+  <nd ref="11221456209"/>
+  <nd ref="11221456207"/>
+  <nd ref="11221456205"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211132310" visible="true" version="1" changeset="141794898" timestamp="2023-09-26T23:40:26Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221456207"/>
+  <nd ref="11221456208"/>
+  <nd ref="11221476232"/>
+  <nd ref="11221456209"/>
+  <nd ref="11221456207"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134381" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454539"/>
+  <nd ref="11221454540"/>
+  <nd ref="11221454541"/>
+  <nd ref="11221454544"/>
+  <nd ref="11221454542"/>
+  <nd ref="11221454539"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134382" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454542"/>
+  <nd ref="11221454543"/>
+  <nd ref="11221454546"/>
+  <nd ref="11221454545"/>
+  <nd ref="11221454544"/>
+  <nd ref="11221454542"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134383" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454546"/>
+  <nd ref="11221454547"/>
+  <nd ref="11221454548"/>
+  <nd ref="11221454545"/>
+  <nd ref="11221454546"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134384" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454549"/>
+  <nd ref="11221454547"/>
+  <nd ref="11221454548"/>
+  <nd ref="11221454550"/>
+  <nd ref="11221454551"/>
+  <nd ref="11221454549"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134385" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454551"/>
+  <nd ref="11221454552"/>
+  <nd ref="11221454553"/>
+  <nd ref="11221454554"/>
+  <nd ref="11221454550"/>
+  <nd ref="11221454551"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134386" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454552"/>
+  <nd ref="11221454555"/>
+  <nd ref="11221454556"/>
+  <nd ref="11221454553"/>
+  <nd ref="11221454552"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134387" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454557"/>
+  <nd ref="11221454558"/>
+  <nd ref="11221454559"/>
+  <nd ref="11221454560"/>
+  <nd ref="11221454557"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134388" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454558"/>
+  <nd ref="11221454561"/>
+  <nd ref="11221454562"/>
+  <nd ref="11221454565"/>
+  <nd ref="11221454563"/>
+  <nd ref="11221454564"/>
+  <nd ref="11221454559"/>
+  <nd ref="11221454558"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211134389" visible="true" version="1" changeset="141795147" timestamp="2023-09-27T00:03:11Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221454565"/>
+  <nd ref="11221454566"/>
+  <nd ref="11221476206"/>
+  <nd ref="11221476207"/>
+  <nd ref="11221454567"/>
+  <nd ref="11221454563"/>
+  <nd ref="11221454565"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211136112" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221503431"/>
+  <nd ref="11221503432"/>
+  <nd ref="11221503433"/>
+  <nd ref="11221503434"/>
+  <nd ref="11221503431"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211136116" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221510240"/>
+  <nd ref="11221510241"/>
+  <nd ref="11221503433"/>
+  <nd ref="11221503432"/>
+  <nd ref="11221510242"/>
+  <tag k="barrier" v="wall"/>
+ </way>
+ <way id="1211136117" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221510242"/>
+  <nd ref="11221510243"/>
+  <nd ref="11221510244"/>
+  <nd ref="11221510245"/>
+  <nd ref="11221510242"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1211136118" visible="true" version="1" changeset="141795358" timestamp="2023-09-27T00:25:36Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221510244"/>
+  <nd ref="11221510246"/>
+  <nd ref="11221510247"/>
+  <nd ref="11221510245"/>
+  <nd ref="11221510244"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="1254984819" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="9946185268"/>
+  <nd ref="11666076674"/>
+  <nd ref="11666076675"/>
+  <nd ref="11666076676"/>
+  <nd ref="11666076677"/>
+  <nd ref="11666076678"/>
+  <nd ref="11666076679"/>
+  <nd ref="11666076680"/>
+  <nd ref="11666076681"/>
+  <nd ref="11666076682"/>
+  <nd ref="11666076683"/>
+  <nd ref="11666076684"/>
+  <nd ref="11666076685"/>
+  <nd ref="11666076686"/>
+  <nd ref="11666076687"/>
+  <nd ref="11666076688"/>
+  <nd ref="11666076689"/>
+  <nd ref="11666076690"/>
+  <nd ref="11666076691"/>
+  <nd ref="11666076692"/>
+  <nd ref="11666076693"/>
+  <nd ref="11666076694"/>
+  <nd ref="11666076695"/>
+  <nd ref="11666076696"/>
+  <nd ref="11666076697"/>
+  <nd ref="11666076698"/>
+  <nd ref="11666076699"/>
+  <nd ref="11195020767"/>
+  <nd ref="11195020764"/>
+  <nd ref="11195020765"/>
+  <nd ref="11195020766"/>
+  <nd ref="11195020769"/>
+  <nd ref="11666076700"/>
+  <nd ref="11666076701"/>
+  <nd ref="11666076702"/>
+  <nd ref="11666076703"/>
+  <nd ref="11666076704"/>
+  <nd ref="11666076705"/>
+  <nd ref="11666076706"/>
+  <nd ref="11666076707"/>
+  <nd ref="11666076708"/>
+  <nd ref="11666076709"/>
+  <nd ref="11666076710"/>
+  <nd ref="11666076711"/>
+  <nd ref="11666076712"/>
+  <nd ref="11666076713"/>
+  <nd ref="11666076714"/>
+  <nd ref="11666076715"/>
+  <nd ref="11666076716"/>
+  <nd ref="11666076717"/>
+  <nd ref="11666076718"/>
+  <nd ref="11666076719"/>
+  <nd ref="11666076720"/>
+  <nd ref="11666076721"/>
+  <nd ref="11666076722"/>
+  <nd ref="11666076723"/>
+  <nd ref="11666076724"/>
+  <nd ref="11666076725"/>
+  <nd ref="11666076726"/>
+  <nd ref="11666076727"/>
+  <nd ref="11666076728"/>
+  <nd ref="11666076729"/>
+  <nd ref="11666076730"/>
+  <nd ref="11666076731"/>
+  <nd ref="11666076732"/>
+  <nd ref="11666076733"/>
+  <nd ref="11666076734"/>
+  <nd ref="11666076735"/>
+  <nd ref="11666076736"/>
+  <nd ref="11666076737"/>
+  <nd ref="11666076738"/>
+  <nd ref="11666076739"/>
+  <nd ref="11666076740"/>
+  <nd ref="11666076741"/>
+  <nd ref="11666076742"/>
+  <nd ref="11666076743"/>
+  <nd ref="11666076744"/>
+  <nd ref="11666076745"/>
+  <nd ref="11666076746"/>
+  <nd ref="11666076747"/>
+  <nd ref="11666076748"/>
+  <nd ref="11666076749"/>
+  <nd ref="11666076750"/>
+  <nd ref="11666076751"/>
+  <nd ref="11666076752"/>
+  <nd ref="11666076753"/>
+  <nd ref="11666076754"/>
+  <nd ref="11666076755"/>
+  <nd ref="11666076756"/>
+  <nd ref="11666076757"/>
+  <nd ref="11666076758"/>
+  <nd ref="11666076759"/>
+  <nd ref="11666076760"/>
+  <nd ref="11666076761"/>
+  <nd ref="11666076762"/>
+  <nd ref="11666076763"/>
+  <nd ref="11666076764"/>
+  <nd ref="11666076765"/>
+  <nd ref="11666076766"/>
+  <nd ref="11666076767"/>
+  <nd ref="11666076768"/>
+  <nd ref="11666076769"/>
+  <nd ref="11666076770"/>
+  <nd ref="11666076771"/>
+  <nd ref="11666076772"/>
+  <nd ref="11666076773"/>
+  <nd ref="11666076774"/>
+  <nd ref="11666076775"/>
+  <nd ref="11666076776"/>
+  <nd ref="11666076777"/>
+  <nd ref="11666076778"/>
+  <nd ref="11666076779"/>
+  <nd ref="11666076780"/>
+  <nd ref="11666076781"/>
+  <nd ref="11666076782"/>
+  <nd ref="11666076783"/>
+  <nd ref="11666076784"/>
+  <nd ref="11666076785"/>
+  <nd ref="11666076786"/>
+  <nd ref="11666076787"/>
+  <nd ref="11666076788"/>
+  <nd ref="11666076789"/>
+  <nd ref="11666076790"/>
+  <nd ref="11666076791"/>
+  <nd ref="11666076792"/>
+  <nd ref="11666076793"/>
+  <nd ref="11666076794"/>
+  <nd ref="11666076795"/>
+  <nd ref="11666076796"/>
+  <nd ref="11666076797"/>
+  <nd ref="11666076798"/>
+  <nd ref="11666076799"/>
+  <nd ref="11666076800"/>
+  <nd ref="11666076801"/>
+  <nd ref="11666076802"/>
+  <nd ref="11666076803"/>
+  <nd ref="11666076804"/>
+  <nd ref="11666076805"/>
+  <nd ref="11666076806"/>
+  <nd ref="11666076807"/>
+  <nd ref="11666076808"/>
+  <nd ref="11666076809"/>
+  <nd ref="11666076810"/>
+  <nd ref="11666076811"/>
+  <nd ref="11666076812"/>
+  <nd ref="11666076813"/>
+  <nd ref="11666076814"/>
+  <nd ref="11666076815"/>
+  <nd ref="11666076816"/>
+  <nd ref="11666076817"/>
+  <nd ref="11666076818"/>
+  <nd ref="11666076819"/>
+  <nd ref="11666076820"/>
+  <nd ref="11666076821"/>
+  <nd ref="11666076822"/>
+  <nd ref="11666076823"/>
+  <nd ref="11666076824"/>
+  <nd ref="11666076825"/>
+  <nd ref="11666076826"/>
+  <nd ref="11666076827"/>
+  <nd ref="11666076828"/>
+  <nd ref="11666076829"/>
+  <nd ref="11666076830"/>
+  <nd ref="11666076831"/>
+  <nd ref="11666076832"/>
+  <nd ref="11666076833"/>
+  <nd ref="11666076834"/>
+  <nd ref="11666076835"/>
+  <nd ref="11666076836"/>
+  <nd ref="11666076837"/>
+  <nd ref="11666076838"/>
+  <nd ref="11666076839"/>
+  <nd ref="11666076840"/>
+  <nd ref="11666076841"/>
+  <nd ref="11666076842"/>
+  <nd ref="9946185271"/>
+  <nd ref="9946185270"/>
+  <nd ref="9946185269"/>
+  <nd ref="9946185268"/>
+  <tag k="natural" v="wood"/>
+ </way>
+ <way id="1254984823" visible="true" version="1" changeset="147945883" timestamp="2024-02-26T19:21:33Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11195055319"/>
+  <nd ref="5089699222"/>
+  <nd ref="5089699223"/>
+  <nd ref="5089699224"/>
+  <nd ref="5089699225"/>
+  <tag k="name" v="Riacho do Cunha"/>
+  <tag k="waterway" v="stream"/>
+ </way>
+ <way id="1254988074" visible="true" version="1" changeset="147946376" timestamp="2024-02-26T19:38:50Z" user="Simão Dos Teclados" uid="14516051">
+  <nd ref="11221465195"/>
+  <nd ref="11221465196"/>
+  <nd ref="11221465198"/>
+  <nd ref="11221465199"/>
+  <nd ref="11221465201"/>
+  <nd ref="11221465202"/>
+  <nd ref="11221465204"/>
+  <nd ref="11221465205"/>
+  <nd ref="11221465206"/>
+  <nd ref="11221465203"/>
+  <nd ref="11221465207"/>
+  <nd ref="11221465208"/>
+  <nd ref="11221465209"/>
+  <nd ref="11221465212"/>
+  <nd ref="11221465213"/>
+  <nd ref="11221465214"/>
+  <nd ref="11221465222"/>
+  <nd ref="11221465220"/>
+  <nd ref="11221465218"/>
+  <nd ref="11221465219"/>
+  <nd ref="11221465223"/>
+  <nd ref="11221465224"/>
+  <nd ref="11221465225"/>
+  <nd ref="11221465226"/>
+  <nd ref="9982571529"/>
+  <nd ref="9982571530"/>
+  <nd ref="9982571531"/>
+  <nd ref="11221465227"/>
+  <nd ref="11221465228"/>
+  <nd ref="11221465229"/>
+  <nd ref="11221465233"/>
+  <nd ref="11221465232"/>
+  <nd ref="11221465236"/>
+  <nd ref="11221465235"/>
+  <nd ref="11221476138"/>
+  <nd ref="11221476142"/>
+  <nd ref="11221476141"/>
+  <nd ref="11221476145"/>
+  <nd ref="11221476144"/>
+  <nd ref="11221476148"/>
+  <nd ref="11221476149"/>
+  <nd ref="11221476147"/>
+  <nd ref="9982571527"/>
+  <nd ref="9982571522"/>
+  <nd ref="11221476151"/>
+  <nd ref="11221476154"/>
+  <nd ref="11221476153"/>
+  <nd ref="11221476157"/>
+  <nd ref="11221476156"/>
+  <nd ref="11221476159"/>
+  <nd ref="11666099040"/>
+  <nd ref="11221476162"/>
+  <nd ref="11221476161"/>
+  <nd ref="11221476166"/>
+  <nd ref="11221476165"/>
+  <nd ref="11221476168"/>
+  <nd ref="11221476169"/>
+  <nd ref="11221476189"/>
+  <nd ref="11221476188"/>
+  <nd ref="11221476191"/>
+  <nd ref="11221476194"/>
+  <nd ref="11221476193"/>
+  <nd ref="11221476212"/>
+  <nd ref="11221476211"/>
+  <nd ref="11221476214"/>
+  <nd ref="11221476216"/>
+  <nd ref="11221476219"/>
+  <nd ref="11221476218"/>
+  <nd ref="11221476222"/>
+  <nd ref="11221476221"/>
+  <nd ref="11221476225"/>
+  <nd ref="11221476224"/>
+  <nd ref="11221476227"/>
+  <nd ref="11221476230"/>
+  <nd ref="11221476229"/>
+  <nd ref="11221476233"/>
+  <nd ref="11221476232"/>
+  <nd ref="11221456209"/>
+  <nd ref="11221456206"/>
+  <nd ref="11221456204"/>
+  <nd ref="11221456203"/>
+  <nd ref="11221456201"/>
+  <nd ref="11221456202"/>
+  <nd ref="11221456198"/>
+  <nd ref="11221456199"/>
+  <nd ref="11221456195"/>
+  <nd ref="11221456194"/>
+  <nd ref="11221456193"/>
+  <nd ref="11221456189"/>
+  <nd ref="11221465189"/>
+  <nd ref="11221465190"/>
+  <nd ref="11221465191"/>
+  <nd ref="11221465192"/>
+  <nd ref="5089699225"/>
+  <nd ref="11221465193"/>
+  <nd ref="11221465194"/>
+  <nd ref="11221465195"/>
+  <tag k="landuse" v="farmland"/>
+ </way>
+ <way id="1565910961" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642">
+  <nd ref="14259357824"/>
+  <nd ref="14259357823"/>
+  <nd ref="14259357822"/>
+  <nd ref="14259357817"/>
+  <nd ref="14259357818"/>
+  <nd ref="14259357821"/>
+  <nd ref="14259357820"/>
+  <nd ref="14259357819"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="1565910962" visible="true" version="1" changeset="190159346" timestamp="2026-10-07T16:54:02Z" user="LakeTorrens" uid="23310642">
+  <nd ref="14259357831"/>
+  <nd ref="14259357830"/>
+  <nd ref="14259357829"/>
+  <nd ref="14259357816"/>
+  <nd ref="14259357828"/>
+  <nd ref="14259357827"/>
+  <nd ref="14259357824"/>
+  <nd ref="14259357826"/>
+  <nd ref="14259357825"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="1566575488" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107">
+  <nd ref="14265248645"/>
+  <nd ref="14265248641"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="1566575489" visible="true" version="1" changeset="190209556" timestamp="2026-10-08T16:03:37Z" user="NapoRiver" uid="23046107">
+  <nd ref="14265248648"/>
+  <nd ref="14265248646"/>
+  <tag k="highway" v="residential"/>
+ </way>
+</osm>
