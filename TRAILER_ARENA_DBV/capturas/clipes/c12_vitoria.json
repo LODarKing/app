@@ -1,0 +1,21 @@
+{
+ "clipe": "c12_vitoria.mp4",
+ "largura": 1236,
+ "altura": 2744,
+ "dpr": 3,
+ "css": {
+  "w": 412,
+  "h": 915,
+  "dpr": 3
+ },
+ "duracao": 5.933,
+ "toques": [
+  {
+   "t": 1.188,
+   "x": 89.6015625,
+   "y": 644.9479370117188,
+   "rotulo": "dado"
+  }
+ ],
+ "marcas": []
+}

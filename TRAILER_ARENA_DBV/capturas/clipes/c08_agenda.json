@@ -1,0 +1,46 @@
+{
+ "clipe": "c08_agenda.mp4",
+ "largura": 1236,
+ "altura": 2744,
+ "dpr": 3,
+ "css": {
+  "w": 412,
+  "h": 915,
+  "dpr": 3
+ },
+ "duracao": 12.333,
+ "toques": [
+  {
+   "t": 1.291,
+   "x": 205.99739837646484,
+   "y": 880.5,
+   "rotulo": "agenda"
+  },
+  {
+   "t": 3.624,
+   "x": 171.6432342529297,
+   "y": 266.140625,
+   "rotulo": "calendario 2027"
+  },
+  {
+   "t": 8.282,
+   "x": 206,
+   "y": 353.3203125,
+   "rotulo": "janeiro"
+  }
+ ],
+ "marcas": [
+  {
+   "t": 3.108,
+   "rotulo": "agenda do distrito"
+  },
+  {
+   "t": 5.233,
+   "rotulo": "rolar:{\"y0\":3891,\"y1\":4017,\"ms\":700}"
+  },
+  {
+   "t": 8.287,
+   "rotulo": "17 de janeiro"
+  }
+ ]
+}

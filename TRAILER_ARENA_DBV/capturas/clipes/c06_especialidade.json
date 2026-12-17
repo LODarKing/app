@@ -1,0 +1,48 @@
+{
+ "clipe": "c06_especialidade.mp4",
+ "largura": 1236,
+ "altura": 2744,
+ "dpr": 3,
+ "css": {
+  "w": 412,
+  "h": 915,
+  "dpr": 3
+ },
+ "duracao": 31.0,
+ "toques": [
+  {
+   "t": 1.09,
+   "x": 221.69791793823242,
+   "y": 526.9192962646484,
+   "rotulo": "busca"
+  },
+  {
+   "t": 8.439,
+   "x": 206,
+   "y": 421.1067810058594,
+   "rotulo": "AR-050"
+  }
+ ],
+ "marcas": [
+  {
+   "t": 3.993,
+   "rotulo": "resultados"
+  },
+  {
+   "t": 4.001,
+   "rotulo": "rolar:{\"y0\":0,\"y1\":471,\"ms\":800}"
+  },
+  {
+   "t": 12.531,
+   "rotulo": "ficha aberta"
+  },
+  {
+   "t": 12.544,
+   "rotulo": "rolar:{\"y0\":0,\"y1\":3822,\"ms\":2200}"
+  },
+  {
+   "t": 26.959,
+   "rotulo": "requisito 06"
+  }
+ ]
+}

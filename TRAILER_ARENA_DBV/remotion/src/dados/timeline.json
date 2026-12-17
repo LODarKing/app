@@ -1,0 +1,2242 @@
+{
+ "fps": 30,
+ "largura": 1080,
+ "altura": 1920,
+ "duracao": 73.636,
+ "quadros": 2209,
+ "origem_narracao": "estimada",
+ "batidas": [
+  0.0213,
+  0.5493,
+  1.0933,
+  1.6427,
+  2.1973,
+  2.7307,
+  3.2907,
+  3.824,
+  4.368,
+  4.9145,
+  5.456,
+  6.0054,
+  6.5493,
+  7.0933,
+  7.6427,
+  8.1867,
+  8.7307,
+  9.28,
+  9.8187,
+  10.368,
+  10.912,
+  11.4613,
+  12.016,
+  12.5493,
+  13.0933,
+  13.6414,
+  14.1867,
+  14.736,
+  15.2747,
+  15.824,
+  16.368,
+  16.912,
+  17.456,
+  18.0053,
+  18.5493,
+  19.0933,
+  19.6533,
+  20.1867,
+  20.7413,
+  21.28,
+  21.8187,
+  22.3683,
+  22.912,
+  23.44,
+  24.016,
+  24.56,
+  25.1093,
+  25.6533,
+  26.1867,
+  26.7307,
+  27.2747,
+  27.8187,
+  28.3787,
+  28.9227,
+  29.472,
+  30.016,
+  30.5493,
+  31.1093,
+  31.6373,
+  32.1653,
+  32.7307,
+  33.2747,
+  33.808,
+  34.3677,
+  34.912,
+  35.4585,
+  36.004,
+  36.5494,
+  37.0987,
+  37.6373,
+  38.1707,
+  38.736,
+  39.2747,
+  39.822,
+  40.3674,
+  40.9128,
+  41.4667,
+  41.9893,
+  42.5387,
+  43.104,
+  43.648,
+  44.1854,
+  44.7308,
+  45.2763,
+  45.824,
+  46.3733,
+  46.9227,
+  47.472,
+  48.0107,
+  48.528,
+  49.0933,
+  49.6427,
+  50.1973,
+  50.7307,
+  51.2907,
+  51.824,
+  52.368,
+  52.912,
+  53.456,
+  54.0053,
+  54.56,
+  55.0987,
+  55.6533,
+  56.1867,
+  56.7307,
+  57.2757,
+  57.8187,
+  58.3467,
+  58.912,
+  59.4613,
+  60.0053,
+  60.56,
+  61.0933,
+  61.6373,
+  62.1867,
+  62.7307,
+  63.2747,
+  63.8347,
+  64.3787,
+  64.912,
+  65.44,
+  66.0,
+  66.544,
+  67.088,
+  67.648,
+  68.192,
+  68.7093,
+  69.2693,
+  69.8133,
+  70.368,
+  70.9114,
+  71.4568,
+  72.0022,
+  72.5477,
+  73.0931
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 4.9145,
+   "b": 0
+  },
+  {
+   "id": "home",
+   "ini": 4.9145,
+   "fim": 9.28,
+   "b": 9
+  },
+  {
+   "id": "expedicao",
+   "ini": 9.28,
+   "fim": 15.2747,
+   "b": 17
+  },
+  {
+   "id": "duelo",
+   "ini": 15.2747,
+   "fim": 19.0933,
+   "b": 28
+  },
+  {
+   "id": "pontinhos",
+   "ini": 19.0933,
+   "fim": 23.44,
+   "b": 35
+  },
+  {
+   "id": "jornada",
+   "ini": 23.44,
+   "fim": 33.808,
+   "b": 43
+  },
+  {
+   "id": "especialidade",
+   "ini": 33.808,
+   "fim": 41.9893,
+   "b": 62
+  },
+  {
+   "id": "biblioteca",
+   "ini": 41.9893,
+   "fim": 48.528,
+   "b": 77
+  },
+  {
+   "id": "agenda",
+   "ini": 48.528,
+   "fim": 54.0053,
+   "b": 89
+  },
+  {
+   "id": "diretoria",
+   "ini": 54.0053,
+   "fim": 60.0053,
+   "b": 99
+  },
+  {
+   "id": "conquista",
+   "ini": 60.0053,
+   "fim": 64.912,
+   "b": 110
+  },
+  {
+   "id": "final",
+   "ini": 64.912,
+   "fim": 73.636,
+   "b": 119
+  }
+ ],
+ "planos": [
+  {
+   "id": "g_dado",
+   "cena": "gancho",
+   "ini": 0.0,
+   "fim": 1.6427,
+   "clipe": "c02_expedicao_t1",
+   "segs": [
+    {
+     "ini": 0.0,
+     "fim": 1.6427,
+     "src": 2.1831,
+     "vel": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "t": 0.0213,
+     "cx": 206,
+     "cy": 452,
+     "s": 4.3,
+     "rot": -4.0
+    },
+    {
+     "t": 0.5493,
+     "cx": 206,
+     "cy": 462,
+     "s": 3.3,
+     "rot": 0
+    },
+    {
+     "t": 1.6427,
+     "cx": 206,
+     "cy": 462,
+     "s": 3.55,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 2.1831,
+   "vel": 0.85
+  },
+  {
+   "id": "g_peao",
+   "cena": "gancho",
+   "ini": 1.6427,
+   "fim": 2.7307,
+   "clipe": "c02_expedicao_t1",
+   "segs": [
+    {
+     "ini": 1.6427,
+     "fim": 2.7307,
+     "src": 4.95,
+     "vel": 1.1
+    }
+   ],
+   "cam": [
+    {
+     "t": 1.6427,
+     "cx": 190,
+     "cy": 492,
+     "s": 2.95,
+     "rot": 0
+    },
+    {
+     "t": 2.7307,
+     "cx": 150,
+     "cy": 520,
+     "s": 3.15,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 4.95,
+   "vel": 1.1
+  },
+  {
+   "id": "g_pista",
+   "cena": "gancho",
+   "ini": 2.7307,
+   "fim": 3.824,
+   "clipe": "c04_pontinhos",
+   "segs": [
+    {
+     "ini": 2.7307,
+     "fim": 3.824,
+     "src": 1.94,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 2.7307,
+     "cx": 206,
+     "cy": 470,
+     "s": 3.1,
+     "rot": 1.5
+    },
+    {
+     "t": 3.824,
+     "cx": 206,
+     "cy": 480,
+     "s": 3.35,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 1.94,
+   "vel": 1.0
+  },
+  {
+   "id": "g_jornada",
+   "cena": "gancho",
+   "ini": 3.824,
+   "fim": 4.9145,
+   "clipe": "c05_jornada",
+   "segs": [
+    {
+     "ini": 3.824,
+     "fim": 4.9145,
+     "src": 82.05,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 3.824,
+     "cx": 140,
+     "cy": 420,
+     "s": 3.3,
+     "rot": 0
+    },
+    {
+     "t": 4.9145,
+     "cx": 250,
+     "cy": 410,
+     "s": 3.45,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [
+    {
+     "ini": 3.788,
+     "fim": 4.729,
+     "x": 124.33333969116211,
+     "y": 664.828125
+    }
+   ],
+   "borrar": [],
+   "src0": 82.05,
+   "vel": 1.0
+  },
+  {
+   "id": "home",
+   "cena": "home",
+   "ini": 4.9145,
+   "fim": 9.28,
+   "clipe": "c01_home_arena",
+   "segs": [
+    {
+     "ini": 4.9145,
+     "fim": 9.28,
+     "src": 0.0112,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 4.9145,
+     "cx": 206,
+     "cy": 300,
+     "s": 2.75,
+     "rot": 0
+    },
+    {
+     "t": 5.7856,
+     "cx": 206,
+     "cy": 430,
+     "s": 1.42,
+     "rot": -3.0
+    },
+    {
+     "t": 7.1482,
+     "cx": 206,
+     "cy": 430,
+     "s": 1.46,
+     "rot": -3.0
+    },
+    {
+     "t": 7.5878,
+     "cx": 250,
+     "cy": 250,
+     "s": 1.75,
+     "rot": 0
+    },
+    {
+     "t": 7.6971,
+     "cx": 250,
+     "cy": 250,
+     "s": 1.75,
+     "rot": 0
+    },
+    {
+     "t": 8.2411,
+     "cx": 230,
+     "cy": -640,
+     "s": 1.35,
+     "rot": 5.0
+    },
+    {
+     "t": 9.28,
+     "cx": 230,
+     "cy": -800,
+     "s": 1.35,
+     "rot": 5.0
+    }
+   ],
+   "toques": [
+    {
+     "t": 7.0963,
+     "x": 206,
+     "y": 374.828125,
+     "rotulo": "arena"
+    }
+   ],
+   "segurar": [],
+   "borrar": [
+    {
+     "x": 0,
+     "y": 566,
+     "w": 412,
+     "h": 290,
+     "ate": 7.2233
+    }
+   ],
+   "src0": 0.0112,
+   "vel": 1.0
+  },
+  {
+   "id": "e_dado",
+   "cena": "expedicao",
+   "ini": 9.28,
+   "fim": 11.4613,
+   "clipe": "c02_farol1a",
+   "segs": [
+    {
+     "ini": 9.28,
+     "fim": 11.4613,
+     "src": 0.768,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 9.28,
+     "cx": 206,
+     "cy": 470,
+     "s": 1.55,
+     "rot": 2.5
+    },
+    {
+     "t": 10.2581,
+     "cx": 206,
+     "cy": 470,
+     "s": 1.6,
+     "rot": 0
+    },
+    {
+     "t": 10.912,
+     "cx": 206,
+     "cy": 452,
+     "s": 3.0,
+     "rot": 0
+    },
+    {
+     "t": 11.4613,
+     "cx": 206,
+     "cy": 452,
+     "s": 3.1,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 9.69,
+     "x": 89.6015625,
+     "y": 644.9479370117188,
+     "rotulo": "dado"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 0.768,
+   "vel": 1.0
+  },
+  {
+   "id": "e_peao",
+   "cena": "expedicao",
+   "ini": 11.4613,
+   "fim": 12.5493,
+   "clipe": "c02_farol1a",
+   "segs": [
+    {
+     "ini": 11.4613,
+     "fim": 12.5493,
+     "src": 4.2502,
+     "vel": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "t": 11.4613,
+     "cx": 150,
+     "cy": 470,
+     "s": 3.2,
+     "rot": 0
+    },
+    {
+     "t": 12.5493,
+     "cx": 300,
+     "cy": 470,
+     "s": 3.3,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 4.2502,
+   "vel": 0.6
+  },
+  {
+   "id": "e_carta",
+   "cena": "expedicao",
+   "ini": 12.5493,
+   "fim": 14.1867,
+   "clipe": "c02_farol1b",
+   "segs": [
+    {
+     "ini": 12.5493,
+     "fim": 14.1867,
+     "src": 5.0126,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 12.5493,
+     "cx": 206,
+     "cy": 430,
+     "s": 2.45,
+     "rot": 0
+    },
+    {
+     "t": 14.1867,
+     "cx": 206,
+     "cy": 470,
+     "s": 2.75,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 13.9977,
+     "x": 126.44792175292969,
+     "y": 565.0416870117188,
+     "rotulo": "cumpriu"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 5.0126,
+   "vel": 1.0
+  },
+  {
+   "id": "e_selo",
+   "cena": "expedicao",
+   "ini": 14.1867,
+   "fim": 15.2747,
+   "clipe": "c02_farol1b",
+   "segs": [
+    {
+     "ini": 14.1867,
+     "fim": 15.2747,
+     "src": 6.65,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 14.1867,
+     "cx": 207,
+     "cy": 455,
+     "s": 3.2,
+     "rot": 0
+    },
+    {
+     "t": 15.2747,
+     "cx": 207,
+     "cy": 450,
+     "s": 3.5,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 6.65,
+   "vel": 1.0
+  },
+  {
+   "id": "d_pergunta",
+   "cena": "duelo",
+   "ini": 15.2747,
+   "fim": 18.0053,
+   "clipe": "c03_duelo",
+   "segs": [
+    {
+     "ini": 15.2747,
+     "fim": 18.0053,
+     "src": 2.1194,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 15.2747,
+     "cx": 206,
+     "cy": 540,
+     "s": 1.6,
+     "rot": -2.5
+    },
+    {
+     "t": 16.4768,
+     "cx": 206,
+     "cy": 560,
+     "s": 2.25,
+     "rot": 0
+    },
+    {
+     "t": 18.0053,
+     "cx": 206,
+     "cy": 585,
+     "s": 2.45,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 17.7643,
+     "x": 206,
+     "y": 680.3698120117188,
+     "rotulo": "resposta"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 2.1194,
+   "vel": 1.0
+  },
+  {
+   "id": "d_acerto",
+   "cena": "duelo",
+   "ini": 18.0053,
+   "fim": 19.0933,
+   "clipe": "c03_duelo",
+   "segs": [
+    {
+     "ini": 18.0053,
+     "fim": 19.0933,
+     "src": 4.85,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 18.0053,
+     "cx": 206,
+     "cy": 745,
+     "s": 3.0,
+     "rot": 0
+    },
+    {
+     "t": 19.0933,
+     "cx": 206,
+     "cy": 745,
+     "s": 3.15,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 4.85,
+   "vel": 1.0
+  },
+  {
+   "id": "p_pista2",
+   "cena": "pontinhos",
+   "ini": 19.0933,
+   "fim": 20.7413,
+   "clipe": "c04_pontinhos",
+   "segs": [
+    {
+     "ini": 19.0933,
+     "fim": 20.7413,
+     "src": 8.1566,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 19.0933,
+     "cx": 206,
+     "cy": 560,
+     "s": 2.62,
+     "rot": 0
+    },
+    {
+     "t": 20.7413,
+     "cx": 206,
+     "cy": 500,
+     "s": 2.85,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 19.6787,
+     "x": 209,
+     "y": 725.046875,
+     "rotulo": "palpite 1"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 8.1566,
+   "vel": 1.0
+  },
+  {
+   "id": "p_pista3",
+   "cena": "pontinhos",
+   "ini": 20.7413,
+   "fim": 21.8187,
+   "clipe": "c04_pontinhos",
+   "segs": [
+    {
+     "ini": 20.7413,
+     "fim": 21.8187,
+     "src": 14.7113,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 20.7413,
+     "cx": 206,
+     "cy": 470,
+     "s": 3.0,
+     "rot": 0
+    },
+    {
+     "t": 21.8187,
+     "cx": 206,
+     "cy": 470,
+     "s": 3.2,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 20.961,
+     "x": 209,
+     "y": 737.0208740234375,
+     "rotulo": "palpite 2"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 14.7113,
+   "vel": 1.0
+  },
+  {
+   "id": "p_plateia",
+   "cena": "pontinhos",
+   "ini": 21.8187,
+   "fim": 23.44,
+   "clipe": "c04_pontinhos",
+   "segs": [
+    {
+     "ini": 21.8187,
+     "fim": 23.44,
+     "src": 88.7504,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 21.8187,
+     "cx": 206,
+     "cy": 520,
+     "s": 2.4,
+     "rot": 1.5
+    },
+    {
+     "t": 23.44,
+     "cx": 206,
+     "cy": 490,
+     "s": 3.2,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 22.0753,
+     "x": 209,
+     "y": 610.1041870117188,
+     "rotulo": "palpite certo"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 88.7504,
+   "vel": 1.0
+  },
+  {
+   "id": "j_criacao",
+   "cena": "jornada",
+   "ini": 23.44,
+   "fim": 26.1867,
+   "clipe": "c05_jornada",
+   "segs": [
+    {
+     "ini": 23.44,
+     "fim": 26.1867,
+     "src": 0.2828,
+     "vel": 1.75
+    }
+   ],
+   "cam": [
+    {
+     "t": 23.44,
+     "cx": 206,
+     "cy": 330,
+     "s": 2.62,
+     "rot": 0
+    },
+    {
+     "t": 26.1867,
+     "cx": 206,
+     "cy": 320,
+     "s": 2.8,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 23.9601,
+     "x": 377.640625,
+     "y": 142.4479217529297,
+     "rotulo": "sortear"
+    },
+    {
+     "t": 24.7413,
+     "x": 377.640625,
+     "y": 117.94792175292969,
+     "rotulo": "sortear"
+    },
+    {
+     "t": 25.5218,
+     "x": 377.640625,
+     "y": 68.94791984558105,
+     "rotulo": "girar"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 0.2828,
+   "vel": 1.75
+  },
+  {
+   "id": "j_mapa",
+   "cena": "jornada",
+   "ini": 26.1867,
+   "fim": 28.9227,
+   "clipe": "c05_jornada",
+   "segs": [
+    {
+     "ini": 26.1867,
+     "fim": 28.9227,
+     "src": 14.336,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 26.1867,
+     "cx": 206,
+     "cy": 445,
+     "s": 3.1,
+     "rot": 0
+    },
+    {
+     "t": 27.5467,
+     "cx": 200,
+     "cy": 448,
+     "s": 3.25,
+     "rot": 0
+    },
+    {
+     "t": 28.1547,
+     "cx": 206,
+     "cy": 430,
+     "s": 2.5,
+     "rot": 0
+    },
+    {
+     "t": 28.9227,
+     "cx": 206,
+     "cy": 430,
+     "s": 2.5,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 27.9277,
+     "x": 127.59896469116211,
+     "y": 403.4947967529297,
+     "rotulo": "lia"
+    }
+   ],
+   "segurar": [
+    {
+     "ini": 26.4877,
+     "fim": 27.0407,
+     "x": 36.33333492279053,
+     "y": 664.828125
+    }
+   ],
+   "borrar": [],
+   "src0": 14.336,
+   "vel": 1.0
+  },
+  {
+   "id": "j_desafio",
+   "cena": "jornada",
+   "ini": 28.9227,
+   "fim": 30.016,
+   "clipe": "c05_jornada",
+   "segs": [
+    {
+     "ini": 28.9227,
+     "fim": 30.016,
+     "src": 66.6707,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 28.9227,
+     "cx": 206,
+     "cy": 470,
+     "s": 2.5,
+     "rot": 0
+    },
+    {
+     "t": 30.016,
+     "cx": 206,
+     "cy": 470,
+     "s": 2.6,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 29.468,
+     "x": 206,
+     "y": 550.7135620117188,
+     "rotulo": "q3"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 66.6707,
+   "vel": 1.0
+  },
+  {
+   "id": "j_cerimonia",
+   "cena": "jornada",
+   "ini": 30.016,
+   "fim": 31.6373,
+   "clipe": "c05_jornada",
+   "segs": [
+    {
+     "ini": 30.016,
+     "fim": 31.6373,
+     "src": 69.1,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 30.016,
+     "cx": 206,
+     "cy": 410,
+     "s": 2.9,
+     "rot": 0
+    },
+    {
+     "t": 31.6373,
+     "cx": 206,
+     "cy": 420,
+     "s": 3.2,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 29.999,
+     "x": 206,
+     "y": 604.0052490234375,
+     "rotulo": "vestir o lenco"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 69.1,
+   "vel": 1.0
+  },
+  {
+   "id": "j_diario",
+   "cena": "jornada",
+   "ini": 31.6373,
+   "fim": 33.808,
+   "clipe": "c05_jornada",
+   "segs": [
+    {
+     "ini": 31.6373,
+     "fim": 33.808,
+     "src": 103.8,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 31.6373,
+     "cx": 206,
+     "cy": 330,
+     "s": 2.62,
+     "rot": 0
+    },
+    {
+     "t": 33.808,
+     "cx": 206,
+     "cy": 318,
+     "s": 2.82,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 103.8,
+   "vel": 1.0
+  },
+  {
+   "id": "x_busca",
+   "cena": "especialidade",
+   "ini": 33.808,
+   "fim": 36.004,
+   "clipe": "c06_especialidade",
+   "segs": [
+    {
+     "ini": 33.808,
+     "fim": 36.004,
+     "src": 0.5863,
+     "vel": 1.5
+    }
+   ],
+   "cam": [
+    {
+     "t": 33.808,
+     "cx": 206,
+     "cy": 505,
+     "s": 3.1,
+     "rot": 0
+    },
+    {
+     "t": 36.004,
+     "cx": 206,
+     "cy": 515,
+     "s": 3.3,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 34.1438,
+     "x": 221.69791793823242,
+     "y": 526.9192962646484,
+     "rotulo": "busca"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 0.5863,
+   "vel": 1.5
+  },
+  {
+   "id": "x_resultado",
+   "cena": "especialidade",
+   "ini": 36.004,
+   "fim": 37.0987,
+   "clipe": "c06_especialidade",
+   "segs": [
+    {
+     "ini": 36.004,
+     "fim": 37.0987,
+     "src": 7.6749,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 36.004,
+     "cx": 206,
+     "cy": 450,
+     "s": 2.62,
+     "rot": 0
+    },
+    {
+     "t": 37.0987,
+     "cx": 206,
+     "cy": 440,
+     "s": 2.8,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 36.7681,
+     "x": 206,
+     "y": 421.1067810058594,
+     "rotulo": "AR-050"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 7.6749,
+   "vel": 1.0
+  },
+  {
+   "id": "x_ficha",
+   "cena": "especialidade",
+   "ini": 37.0987,
+   "fim": 38.736,
+   "clipe": "c06_especialidade",
+   "segs": [
+    {
+     "ini": 37.0987,
+     "fim": 38.736,
+     "src": 9.7307,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 37.0987,
+     "cx": 206,
+     "cy": 330,
+     "s": 2.62,
+     "rot": 0
+    },
+    {
+     "t": 38.736,
+     "cx": 206,
+     "cy": 300,
+     "s": 2.8,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 9.7307,
+   "vel": 1.0
+  },
+  {
+   "id": "x_requisito",
+   "cena": "especialidade",
+   "ini": 38.736,
+   "fim": 41.9893,
+   "clipe": "c06_especialidade",
+   "segs": [
+    {
+     "ini": 38.736,
+     "fim": 41.9893,
+     "src": 27.2,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 38.736,
+     "cx": 206,
+     "cy": 322,
+     "s": 2.62,
+     "rot": 0
+    },
+    {
+     "t": 41.9893,
+     "cx": 206,
+     "cy": 318,
+     "s": 2.78,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 27.2,
+   "vel": 1.0
+  },
+  {
+   "id": "l_grade",
+   "cena": "biblioteca",
+   "ini": 41.9893,
+   "fim": 43.648,
+   "clipe": "c07_biblioteca",
+   "segs": [
+    {
+     "ini": 41.9893,
+     "fim": 43.648,
+     "src": 13.0077,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 41.9893,
+     "cx": 206,
+     "cy": 380,
+     "s": 1.95,
+     "rot": 0
+    },
+    {
+     "t": 43.648,
+     "cx": 206,
+     "cy": 420,
+     "s": 2.1,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 43.3166,
+     "x": 165.04427337646484,
+     "y": 539.1614990234375,
+     "rotulo": "detalhes amigo"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 13.0077,
+   "vel": 1.0
+  },
+  {
+   "id": "l_caderno",
+   "cena": "biblioteca",
+   "ini": 43.648,
+   "fim": 45.2763,
+   "clipe": "c07_biblioteca",
+   "segs": [
+    {
+     "ini": 43.648,
+     "fim": 45.2763,
+     "src": 16.2,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 43.648,
+     "cx": 206,
+     "cy": 380,
+     "s": 2.4,
+     "rot": 0
+    },
+    {
+     "t": 45.2763,
+     "cx": 206,
+     "cy": 400,
+     "s": 2.6,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 16.2,
+   "vel": 1.0
+  },
+  {
+   "id": "l_curso",
+   "cena": "biblioteca",
+   "ini": 45.2763,
+   "fim": 46.9227,
+   "clipe": "c07_biblioteca",
+   "segs": [
+    {
+     "ini": 45.2763,
+     "fim": 46.9227,
+     "src": 28.3,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 45.2763,
+     "cx": 206,
+     "cy": 330,
+     "s": 2.62,
+     "rot": 0
+    },
+    {
+     "t": 46.9227,
+     "cx": 206,
+     "cy": 360,
+     "s": 2.8,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 28.3,
+   "vel": 1.0
+  },
+  {
+   "id": "l_lab",
+   "cena": "biblioteca",
+   "ini": 46.9227,
+   "fim": 48.528,
+   "clipe": "c07_biblioteca",
+   "segs": [
+    {
+     "ini": 46.9227,
+     "fim": 48.528,
+     "src": 52.6613,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 46.9227,
+     "cx": 206,
+     "cy": 420,
+     "s": 2.5,
+     "rot": 0
+    },
+    {
+     "t": 48.528,
+     "cx": 206,
+     "cy": 470,
+     "s": 2.75,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 47.7454,
+     "x": 138.4661521911621,
+     "y": 377.38543701171875,
+     "rotulo": "area firme"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 52.6613,
+   "vel": 1.0
+  },
+  {
+   "id": "a_agenda",
+   "cena": "agenda",
+   "ini": 48.528,
+   "fim": 51.2907,
+   "clipe": "c08_agenda",
+   "segs": [
+    {
+     "ini": 48.528,
+     "fim": 51.2907,
+     "src": 7.2752,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 48.528,
+     "cx": 206,
+     "cy": 300,
+     "s": 2.2,
+     "rot": 0
+    },
+    {
+     "t": 49.5328,
+     "cx": 206,
+     "cy": 330,
+     "s": 2.3,
+     "rot": 0
+    },
+    {
+     "t": 50.1973,
+     "cx": 206,
+     "cy": 432,
+     "s": 3.0,
+     "rot": 0
+    },
+    {
+     "t": 51.2907,
+     "cx": 206,
+     "cy": 432,
+     "s": 3.1,
+     "rot": 0
+    }
+   ],
+   "toques": [
+    {
+     "t": 49.5348,
+     "x": 206,
+     "y": 353.3203125,
+     "rotulo": "janeiro"
+    }
+   ],
+   "segurar": [],
+   "borrar": [],
+   "src0": 7.2752,
+   "vel": 1.0
+  },
+  {
+   "id": "a_clubes",
+   "cena": "agenda",
+   "ini": 51.2907,
+   "fim": 54.0053,
+   "clipe": "c09_clubes",
+   "segs": [
+    {
+     "ini": 51.2907,
+     "fim": 54.0053,
+     "src": 6.6,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 51.2907,
+     "cx": 206,
+     "cy": 400,
+     "s": 1.7,
+     "rot": 0
+    },
+    {
+     "t": 54.0053,
+     "cx": 206,
+     "cy": 400,
+     "s": 1.7,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 6.6,
+   "vel": 1.0
+  },
+  {
+   "id": "k_dado",
+   "cena": "conquista",
+   "ini": 60.0053,
+   "fim": 61.0933,
+   "clipe": "c12_final",
+   "segs": [
+    {
+     "ini": 60.0053,
+     "fim": 61.0933,
+     "src": 1.7453,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 60.0053,
+     "cx": 206,
+     "cy": 460,
+     "s": 3.0,
+     "rot": 0
+    },
+    {
+     "t": 61.0933,
+     "cx": 206,
+     "cy": 460,
+     "s": 3.2,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 1.7453,
+   "vel": 1.0
+  },
+  {
+   "id": "k_chegada",
+   "cena": "conquista",
+   "ini": 61.0933,
+   "fim": 63.0027,
+   "clipe": "c12_final",
+   "segs": [
+    {
+     "ini": 61.0933,
+     "fim": 62.3332,
+     "src": 4.0878,
+     "vel": 1.3
+    },
+    {
+     "ini": 62.3332,
+     "fim": 63.0027,
+     "still": "quadros/c12_final_5.70.jpg"
+    }
+   ],
+   "cam": [
+    {
+     "t": 61.0933,
+     "cx": 120,
+     "cy": 250,
+     "s": 3.2,
+     "rot": 0
+    },
+    {
+     "t": 61.8571,
+     "cx": 120,
+     "cy": 250,
+     "s": 3.3,
+     "rot": 0
+    },
+    {
+     "t": 62.2955,
+     "cx": 206,
+     "cy": 520,
+     "s": 2.8,
+     "rot": 0
+    },
+    {
+     "t": 63.0027,
+     "cx": 206,
+     "cy": 525,
+     "s": 2.9,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 4.0878,
+   "vel": 1.3
+  },
+  {
+   "id": "k_vitoria",
+   "cena": "conquista",
+   "ini": 63.0027,
+   "fim": 64.912,
+   "clipe": "c12_comemoracao",
+   "segs": [
+    {
+     "ini": 63.0027,
+     "fim": 64.912,
+     "src": 1.05,
+     "vel": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 63.0027,
+     "cx": 206,
+     "cy": 520,
+     "s": 2.2,
+     "rot": 0
+    },
+    {
+     "t": 63.6667,
+     "cx": 206,
+     "cy": 470,
+     "s": 2.7,
+     "rot": 0
+    },
+    {
+     "t": 65.176,
+     "cx": 206,
+     "cy": 465,
+     "s": 2.85,
+     "rot": 0
+    }
+   ],
+   "toques": [],
+   "segurar": [],
+   "borrar": [],
+   "src0": 1.05,
+   "vel": 1.0
+  }
+ ],
+ "diretoria": [
+  {
+   "id": "r_comunidade",
+   "clipe": "c10_comunidade",
+   "src": 2.7,
+   "vel": 1.0,
+   "ini": 54.0053
+  },
+  {
+   "id": "r_central",
+   "clipe": "c11_central",
+   "src": 0.3,
+   "vel": 1.0,
+   "ini": 56.7307
+  }
+ ],
+ "marcos": {
+  "arena_toque": 7.0933,
+  "arena_brasao": 7.6427,
+  "arena_titulo": 8.1867,
+  "selo_sai": 14.736,
+  "lenco_abre": 22.912,
+  "lenco_cobre": 23.44,
+  "lenco_sai": 24.016,
+  "clubes_b0": 95,
+  "comunidade_texto": 54.56,
+  "central_entra": 56.7307,
+  "final_palavras": [
+   66.0,
+   66.544,
+   67.088
+  ],
+  "final_url": 68.192,
+  "final_lancamento": 69.2693,
+  "minis": [
+   {
+    "img": "quadros/c02_expedicao_t1_2.95.jpg",
+    "cx": 206,
+    "cy": 460
+   },
+   {
+    "img": "quadros/c04_pontinhos_3.10.jpg",
+    "cx": 206,
+    "cy": 490
+   },
+   {
+    "img": "quadros/c05_jornada_82.70.jpg",
+    "cx": 215,
+    "cy": 410
+   }
+  ],
+  "clubes": [
+   51.824,
+   52.096,
+   52.368,
+   52.64
+  ]
+ },
+ "legendas": [
+  {
+   "ini": 0.37,
+   "texto": "Sua unidade topa o desafio?",
+   "fim": 3.045,
+   "linhas": [
+    "Sua unidade topa o desafio?"
+   ]
+  },
+  {
+   "ini": 3.085,
+   "texto": "Então prepara o dado, chama a galera",
+   "fim": 6.118,
+   "linhas": [
+    "Então prepara o dado,",
+    "chama a galera"
+   ]
+  },
+  {
+   "ini": 6.158,
+   "texto": "e vem pra Arena DBV.",
+   "fim": 8.998,
+   "linhas": [
+    "e vem pra Arena DBV."
+   ]
+  },
+  {
+   "ini": 9.038,
+   "texto": "Na Expedição Amontada, cada casa traz um desafio",
+   "fim": 12.87,
+   "linhas": [
+    "Na Expedição Amontada,",
+    "cada casa traz um desafio"
+   ]
+  },
+  {
+   "ini": 12.91,
+   "texto": "no caminho até Icaraí.",
+   "fim": 15.303,
+   "linhas": [
+    "no caminho até Icaraí."
+   ]
+  },
+  {
+   "ini": 15.343,
+   "texto": "No Bíblia em Duelo, sua unidade joga junto.",
+   "fim": 19.18,
+   "linhas": [
+    "No Bíblia em Duelo,",
+    "sua unidade joga junto."
+   ]
+  },
+  {
+   "ini": 19.22,
+   "texto": "No Pontinhos, cada pista faz você repensar o palpite.",
+   "fim": 23.472,
+   "linhas": [
+    "No Pontinhos, cada pista",
+    "faz você repensar o palpite."
+   ]
+  },
+  {
+   "ini": 23.512,
+   "texto": "E na Jornada do Lenço, você cria seu personagem,",
+   "fim": 27.158,
+   "linhas": [
+    "E na Jornada do Lenço,",
+    "você cria seu personagem,"
+   ]
+  },
+  {
+   "ini": 27.198,
+   "texto": "explora uma Amontada em pixel art",
+   "fim": 29.838,
+   "linhas": [
+    "explora uma Amontada",
+    "em pixel art"
+   ]
+  },
+  {
+   "ini": 29.878,
+   "texto": "e encara missões do lenço à classe de Guia.",
+   "fim": 33.933,
+   "linhas": [
+    "e encara missões do lenço",
+    "à classe de Guia."
+   ]
+  },
+  {
+   "ini": 33.973,
+   "texto": "Quer se preparar pra próxima reunião?",
+   "fim": 36.678,
+   "linhas": [
+    "Quer se preparar",
+    "pra próxima reunião?"
+   ]
+  },
+  {
+   "ini": 36.718,
+   "texto": "Procure uma especialidade",
+   "fim": 38.884,
+   "linhas": [
+    "Procure uma especialidade"
+   ]
+  },
+  {
+   "ini": 38.924,
+   "texto": "e leia os requisitos direto no site.",
+   "fim": 41.984,
+   "linhas": [
+    "e leia os requisitos",
+    "direto no site."
+   ]
+  },
+  {
+   "ini": 42.024,
+   "texto": "Na biblioteca, estão os cadernos das classes",
+   "fim": 45.056,
+   "linhas": [
+    "Na biblioteca,",
+    "estão os cadernos das classes"
+   ]
+  },
+  {
+   "ini": 45.096,
+   "texto": "e os cursos pra aprender no seu ritmo.",
+   "fim": 48.544,
+   "linhas": [
+    "e os cursos pra",
+    "aprender no seu ritmo."
+   ]
+  },
+  {
+   "ini": 48.584,
+   "texto": "Você também pode acompanhar a agenda",
+   "fim": 51.416,
+   "linhas": [
+    "Você também pode",
+    "acompanhar a agenda"
+   ]
+  },
+  {
+   "ini": 51.456,
+   "texto": "e conhecer os quatro clubes.",
+   "fim": 53.687,
+   "linhas": [
+    "e conhecer os quatro clubes."
+   ]
+  },
+  {
+   "ini": 53.727,
+   "texto": "E a diretoria tem um espaço próprio",
+   "fim": 56.589,
+   "linhas": [
+    "E a diretoria tem",
+    "um espaço próprio"
+   ]
+  },
+  {
+   "ini": 56.629,
+   "texto": "pra se preparar e trocar experiências.",
+   "fim": 60.209,
+   "linhas": [
+    "pra se preparar",
+    "e trocar experiências."
+   ]
+  },
+  {
+   "ini": 60.249,
+   "texto": "Esse é o site dos Desbravadores",
+   "fim": 62.697,
+   "linhas": [
+    "Esse é o site",
+    "dos Desbravadores"
+   ]
+  },
+  {
+   "ini": 62.737,
+   "texto": "do Distrito de Amontada.",
+   "fim": 64.938,
+   "linhas": [
+    "do Distrito de Amontada."
+   ]
+  },
+  {
+   "ini": 64.978,
+   "texto": "Escolha seu primeiro desafio e vem jogar!",
+   "fim": 69.13,
+   "linhas": [
+    "Escolha seu primeiro",
+    "desafio e vem jogar!"
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "tipo": "dado_rolar",
+   "ganho": 0.8
+  },
+  {
+   "t": 0.5493,
+   "tipo": "dado_baque",
+   "ganho": 1.0
+  },
+  {
+   "t": 1.7813,
+   "tipo": "passo",
+   "ganho": 0.5
+  },
+  {
+   "t": 2.0587,
+   "tipo": "passo",
+   "ganho": 0.5
+  },
+  {
+   "t": 2.464,
+   "tipo": "passo",
+   "ganho": 0.5
+  },
+  {
+   "t": 3.2907,
+   "tipo": "pista",
+   "ganho": 0.9
+  },
+  {
+   "t": 4.5945,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 7.0933,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 8.96,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 9.684,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 10.292,
+   "tipo": "dado_rolar",
+   "ganho": 0.8
+  },
+  {
+   "t": 10.912,
+   "tipo": "dado_baque",
+   "ganho": 1.0
+  },
+  {
+   "t": 11.7386,
+   "tipo": "passo",
+   "ganho": 0.5
+  },
+  {
+   "t": 12.416,
+   "tipo": "passo",
+   "ganho": 0.5
+  },
+  {
+   "t": 14.0504,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 14.1867,
+   "tipo": "selo",
+   "ganho": 1.0
+  },
+  {
+   "t": 14.9547,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 17.7306,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 18.0053,
+   "tipo": "acerto",
+   "ganho": 0.9
+  },
+  {
+   "t": 18.7733,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 19.6533,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 20.1867,
+   "tipo": "pista",
+   "ganho": 0.9
+  },
+  {
+   "t": 21.0106,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 21.28,
+   "tipo": "pista",
+   "ganho": 0.9
+  },
+  {
+   "t": 22.0935,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 22.3683,
+   "tipo": "acerto",
+   "ganho": 0.9
+  },
+  {
+   "t": 22.912,
+   "tipo": "lenco",
+   "ganho": 0.9
+  },
+  {
+   "t": 24.016,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 24.6973,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 25.5173,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 27.9587,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 29.472,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 30.016,
+   "tipo": "selo",
+   "ganho": 0.7
+  },
+  {
+   "t": 33.488,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 34.0879,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 36.824,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 41.6693,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 43.376,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 47.7413,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 48.208,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 49.5053,
+   "tipo": "toque",
+   "ganho": 0.55
+  },
+  {
+   "t": 51.824,
+   "tipo": "brasao",
+   "ganho": 0.7
+  },
+  {
+   "t": 52.096,
+   "tipo": "brasao",
+   "ganho": 0.7
+  },
+  {
+   "t": 52.368,
+   "tipo": "brasao",
+   "ganho": 0.7
+  },
+  {
+   "t": 52.64,
+   "tipo": "brasao",
+   "ganho": 0.7
+  },
+  {
+   "t": 53.6853,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 59.6853,
+   "tipo": "salto",
+   "ganho": 0.45
+  },
+  {
+   "t": 59.94,
+   "tipo": "dado_rolar",
+   "ganho": 0.8
+  },
+  {
+   "t": 60.56,
+   "tipo": "dado_baque",
+   "ganho": 1.0
+  },
+  {
+   "t": 61.2293,
+   "tipo": "passo",
+   "ganho": 0.5
+  },
+  {
+   "t": 61.6373,
+   "tipo": "passo",
+   "ganho": 0.5
+  },
+  {
+   "t": 63.0027,
+   "tipo": "fogos",
+   "ganho": 0.35
+  },
+  {
+   "t": 63.2747,
+   "tipo": "fogos",
+   "ganho": 0.35
+  },
+  {
+   "t": 63.5547,
+   "tipo": "fogos",
+   "ganho": 0.35
+  },
+  {
+   "t": 63.8347,
+   "tipo": "fogos",
+   "ganho": 0.35
+  },
+  {
+   "t": 64.1067,
+   "tipo": "fogos",
+   "ganho": 0.35
+  },
+  {
+   "t": 64.3787,
+   "tipo": "fogos",
+   "ganho": 0.35
+  },
+  {
+   "t": 64.912,
+   "tipo": "final",
+   "ganho": 1.0
+  },
+  {
+   "t": 69.8133,
+   "tipo": "passo",
+   "ganho": 0.45
+  },
+  {
+   "t": 70.368,
+   "tipo": "passo",
+   "ganho": 0.45
+  },
+  {
+   "t": 70.9114,
+   "tipo": "passo",
+   "ganho": 0.45
+  },
+  {
+   "t": 71.4568,
+   "tipo": "passo",
+   "ganho": 0.45
+  },
+  {
+   "t": 72.0022,
+   "tipo": "passo",
+   "ganho": 0.45
+  },
+  {
+   "t": 72.5477,
+   "tipo": "passo",
+   "ganho": 0.45
+  },
+  {
+   "t": 73.0931,
+   "tipo": "passo",
+   "ganho": 0.45
+  }
+ ],
+ "palavras": [
+  {
+   "texto": "Sua",
+   "ini": 0.45,
+   "fim": 0.642
+  },
+  {
+   "texto": "unidade",
+   "ini": 0.672,
+   "fim": 1.442
+  },
+  {
+   "texto": "topa",
+   "ini": 1.472,
+   "fim": 1.856
+  },
+  {
+   "texto": "o",
+   "ini": 1.886,
+   "fim": 2.078
+  },
+  {
+   "texto": "desafio?",
+   "ini": 2.108,
+   "fim": 2.685
+  }
+ ]
+}

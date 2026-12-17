@@ -60,3 +60,21 @@ NOS_AMARRAS_EPISODIO/audio/*.wav
 NOS_AMARRAS_EPISODIO/narracao/
 NOS_AMARRAS_EPISODIO/node_modules/
 NOS_AMARRAS_EPISODIO/*.mp3
+# Trailer Arena DBV: capturas brutas, cópias de trabalho, quadros de conferência, áudio e vídeos regeneráveis
+TRAILER_ARENA_DBV/capturas/explorar/
+TRAILER_ARENA_DBV/capturas/mapa/
+TRAILER_ARENA_DBV/capturas/clipes/*/
+TRAILER_ARENA_DBV/capturas/clipes/*.mp4
+TRAILER_ARENA_DBV/remotion/public/clipes/
+TRAILER_ARENA_DBV/remotion/public/quadros/
+TRAILER_ARENA_DBV/remotion/public/audio/
+TRAILER_ARENA_DBV/remotion/node_modules/
+TRAILER_ARENA_DBV/revisao/folha/
+TRAILER_ARENA_DBV/revisao/quadros/
+TRAILER_ARENA_DBV/revisao/tiras/
+TRAILER_ARENA_DBV/revisao/*.mp4
+TRAILER_ARENA_DBV/revisao/*.log
+TRAILER_ARENA_DBV/audio/*.wav
+TRAILER_ARENA_DBV/audio/*.mp3
+TRAILER_ARENA_DBV/entregas/*.mp4
+TRAILER_ARENA_DBV/entregas/*.wav

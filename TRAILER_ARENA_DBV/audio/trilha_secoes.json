@@ -1,0 +1,14 @@
+{
+ "bpm_composto": 110.0,
+ "secoes_batida": {
+  "arena": 13,
+  "jogos": 17,
+  "rpg": 43,
+  "aprender": 62,
+  "distrito": 89,
+  "conquista": 110,
+  "final": 119
+ },
+ "fim_batida": 129,
+ "duracao": 73.636
+}
