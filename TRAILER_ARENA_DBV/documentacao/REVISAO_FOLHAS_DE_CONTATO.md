@@ -53,3 +53,24 @@ pista 2 em 9,25 s, pista 3 em 15,25 s, "A plateia acertou!" em 89,3 s e a cerim�
 A locução da ElevenLabs está bloqueada (falta `ELEVENLABS_VOICE_ID`). Por isso, a sincronia foi calibrada pela narração **estimada**
 (`audio/narracao_estimada.json`). Com a voz real, rodar `ferramentas/narrar.py` e refazer trilha, linha do tempo, efeitos e mixagem
 reencaixa tudo automaticamente, porque cenas e acertos são ancorados em palavras e batidas, não em segundos fixos.
+
+## 5ª passada: com a locução real (arquivo da ElevenLabs entregue pelo usuário)
+
+A voz real tem 44,8 s, contra ~68 s da estimada. Cada frase foi encaixada na palavra-âncora que a montagem já usava
+(`ferramentas/encaixar_locucao.py`), e as cenas, os planos e os marcos ficaram idênticos aos da 4ª passada.
+Folha de contato refeita (135 quadros) e conferida:
+
+| Critério | Nota | Observação |
+|---|---|---|
+| Gancho nos 2 primeiros segundos | 9 | A pergunta é falada de 0,45 a 1,98 s, junto com o "5" do dado e o título palavra por palavra |
+| Leitura em tela de celular | 9 | As legendas seguem a voz real; o objetivo da Jornada, o requisito 06 e os nomes dos clubes ficam livres |
+| Qualidade do movimento | 8 | Sem mudança desde a 4ª passada |
+| Variedade | 8 | Sem mudança |
+| Fidelidade à marca | 8 | Sem mudança |
+| Sincronia do som | 9 | "Arena DBV" cai no toque e no brasão; "leia os requisitos" cai quando o requisito 06 entra; "quatro clubes" vem logo antes dos brasões |
+
+Ajustes desta passada:
+1. **Bordas das palavras:** o reconhecedor punha o começo da frase dentro da pausa anterior (até 0,5 s cedo).
+   Agora as bordas seguem as 13 pausas medidas no áudio, e legenda e ducking entram com a voz.
+2. **Efeitos sob a voz:** com a fala, os efeitos ficavam só ~6 dB abaixo da voz. Agora cedem 4 dB enquanto há fala, e o baque do dado não cobre sílaba.
+3. **Voz:** passa-altas de 80 Hz e compressão leve. O limitador final atua em só 0,03% das amostras, em transientes curtíssimos.

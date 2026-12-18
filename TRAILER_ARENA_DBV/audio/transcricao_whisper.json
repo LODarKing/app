@@ -1,0 +1,864 @@
+{
+ "modelo": "large-v3",
+ "duracao": 44.826125,
+ "palavras": [
+  {
+   "texto": "Sua",
+   "inicio": 0.0,
+   "fim": 0.2,
+   "prob": 0.959
+  },
+  {
+   "texto": "unidade",
+   "inicio": 0.2,
+   "fim": 0.58,
+   "prob": 0.997
+  },
+  {
+   "texto": "topa",
+   "inicio": 0.58,
+   "fim": 0.98,
+   "prob": 0.998
+  },
+  {
+   "texto": "o",
+   "inicio": 0.98,
+   "fim": 1.0,
+   "prob": 0.999
+  },
+  {
+   "texto": "desafio?",
+   "inicio": 1.0,
+   "fim": 1.42,
+   "prob": 0.999
+  },
+  {
+   "texto": "Então,",
+   "inicio": 1.68,
+   "fim": 2.2,
+   "prob": 0.998
+  },
+  {
+   "texto": "prepara",
+   "inicio": 2.28,
+   "fim": 2.76,
+   "prob": 0.958
+  },
+  {
+   "texto": "o",
+   "inicio": 2.76,
+   "fim": 2.8,
+   "prob": 0.995
+  },
+  {
+   "texto": "dado,",
+   "inicio": 2.8,
+   "fim": 3.0,
+   "prob": 0.998
+  },
+  {
+   "texto": "chama",
+   "inicio": 3.14,
+   "fim": 3.4,
+   "prob": 0.995
+  },
+  {
+   "texto": "a",
+   "inicio": 3.4,
+   "fim": 3.52,
+   "prob": 0.996
+  },
+  {
+   "texto": "galera",
+   "inicio": 3.52,
+   "fim": 3.86,
+   "prob": 0.999
+  },
+  {
+   "texto": "e",
+   "inicio": 3.86,
+   "fim": 4.08,
+   "prob": 0.958
+  },
+  {
+   "texto": "vem",
+   "inicio": 4.08,
+   "fim": 4.38,
+   "prob": 0.937
+  },
+  {
+   "texto": "pra",
+   "inicio": 4.38,
+   "fim": 4.56,
+   "prob": 0.592
+  },
+  {
+   "texto": "Arena",
+   "inicio": 4.56,
+   "fim": 4.8,
+   "prob": 0.961
+  },
+  {
+   "texto": "DBV!",
+   "inicio": 4.8,
+   "fim": 5.5,
+   "prob": 0.953
+  },
+  {
+   "texto": "Na",
+   "inicio": 5.7,
+   "fim": 5.96,
+   "prob": 0.996
+  },
+  {
+   "texto": "Expedição",
+   "inicio": 5.96,
+   "fim": 6.52,
+   "prob": 0.934
+  },
+  {
+   "texto": "Amontada,",
+   "inicio": 6.52,
+   "fim": 6.94,
+   "prob": 0.893
+  },
+  {
+   "texto": "cada",
+   "inicio": 7.08,
+   "fim": 7.28,
+   "prob": 0.998
+  },
+  {
+   "texto": "casa",
+   "inicio": 7.28,
+   "fim": 7.58,
+   "prob": 0.997
+  },
+  {
+   "texto": "traz",
+   "inicio": 7.58,
+   "fim": 7.84,
+   "prob": 0.999
+  },
+  {
+   "texto": "um",
+   "inicio": 7.84,
+   "fim": 8.02,
+   "prob": 1.0
+  },
+  {
+   "texto": "desafio",
+   "inicio": 8.02,
+   "fim": 8.48,
+   "prob": 0.999
+  },
+  {
+   "texto": "no",
+   "inicio": 8.48,
+   "fim": 8.56,
+   "prob": 0.997
+  },
+  {
+   "texto": "caminho",
+   "inicio": 8.56,
+   "fim": 8.82,
+   "prob": 0.999
+  },
+  {
+   "texto": "até",
+   "inicio": 8.82,
+   "fim": 9.06,
+   "prob": 0.999
+  },
+  {
+   "texto": "Icaraí.",
+   "inicio": 9.06,
+   "fim": 9.54,
+   "prob": 0.935
+  },
+  {
+   "texto": "No",
+   "inicio": 9.6,
+   "fim": 9.9,
+   "prob": 0.999
+  },
+  {
+   "texto": "Bíblia",
+   "inicio": 9.9,
+   "fim": 10.24,
+   "prob": 0.987
+  },
+  {
+   "texto": "em",
+   "inicio": 10.24,
+   "fim": 10.34,
+   "prob": 0.992
+  },
+  {
+   "texto": "Duelo,",
+   "inicio": 10.34,
+   "fim": 10.7,
+   "prob": 0.996
+  },
+  {
+   "texto": "sua",
+   "inicio": 10.72,
+   "fim": 10.92,
+   "prob": 0.999
+  },
+  {
+   "texto": "unidade",
+   "inicio": 10.92,
+   "fim": 11.3,
+   "prob": 1.0
+  },
+  {
+   "texto": "joga",
+   "inicio": 11.3,
+   "fim": 11.74,
+   "prob": 1.0
+  },
+  {
+   "texto": "junto.",
+   "inicio": 11.74,
+   "fim": 11.94,
+   "prob": 0.999
+  },
+  {
+   "texto": "No",
+   "inicio": 12.14,
+   "fim": 12.42,
+   "prob": 0.999
+  },
+  {
+   "texto": "Pontinhos,",
+   "inicio": 12.42,
+   "fim": 12.9,
+   "prob": 0.998
+  },
+  {
+   "texto": "cada",
+   "inicio": 13.02,
+   "fim": 13.22,
+   "prob": 1.0
+  },
+  {
+   "texto": "pista",
+   "inicio": 13.22,
+   "fim": 13.54,
+   "prob": 1.0
+  },
+  {
+   "texto": "faz",
+   "inicio": 13.54,
+   "fim": 13.82,
+   "prob": 0.999
+  },
+  {
+   "texto": "você",
+   "inicio": 13.82,
+   "fim": 14.08,
+   "prob": 1.0
+  },
+  {
+   "texto": "repensar",
+   "inicio": 14.08,
+   "fim": 14.68,
+   "prob": 1.0
+  },
+  {
+   "texto": "o",
+   "inicio": 14.68,
+   "fim": 14.76,
+   "prob": 1.0
+  },
+  {
+   "texto": "palpite.",
+   "inicio": 14.76,
+   "fim": 15.12,
+   "prob": 0.999
+  },
+  {
+   "texto": "E",
+   "inicio": 15.26,
+   "fim": 15.54,
+   "prob": 0.998
+  },
+  {
+   "texto": "na",
+   "inicio": 15.54,
+   "fim": 15.64,
+   "prob": 0.997
+  },
+  {
+   "texto": "Jornada",
+   "inicio": 15.64,
+   "fim": 16.16,
+   "prob": 1.0
+  },
+  {
+   "texto": "do",
+   "inicio": 16.16,
+   "fim": 16.28,
+   "prob": 1.0
+  },
+  {
+   "texto": "Lenço,",
+   "inicio": 16.28,
+   "fim": 16.54,
+   "prob": 0.998
+  },
+  {
+   "texto": "você",
+   "inicio": 16.64,
+   "fim": 16.92,
+   "prob": 1.0
+  },
+  {
+   "texto": "cria",
+   "inicio": 16.92,
+   "fim": 17.22,
+   "prob": 1.0
+  },
+  {
+   "texto": "seu",
+   "inicio": 17.22,
+   "fim": 17.34,
+   "prob": 0.999
+  },
+  {
+   "texto": "personagem,",
+   "inicio": 17.34,
+   "fim": 17.76,
+   "prob": 1.0
+  },
+  {
+   "texto": "explora",
+   "inicio": 18.02,
+   "fim": 18.46,
+   "prob": 0.999
+  },
+  {
+   "texto": "uma",
+   "inicio": 18.46,
+   "fim": 18.58,
+   "prob": 0.997
+  },
+  {
+   "texto": "amontada",
+   "inicio": 18.58,
+   "fim": 19.0,
+   "prob": 0.946
+  },
+  {
+   "texto": "em",
+   "inicio": 19.0,
+   "fim": 19.14,
+   "prob": 1.0
+  },
+  {
+   "texto": "pixel",
+   "inicio": 19.14,
+   "fim": 19.4,
+   "prob": 0.952
+  },
+  {
+   "texto": "art",
+   "inicio": 19.4,
+   "fim": 19.66,
+   "prob": 0.932
+  },
+  {
+   "texto": "e",
+   "inicio": 19.66,
+   "fim": 19.88,
+   "prob": 0.985
+  },
+  {
+   "texto": "encara",
+   "inicio": 19.88,
+   "fim": 20.18,
+   "prob": 0.998
+  },
+  {
+   "texto": "missões",
+   "inicio": 20.18,
+   "fim": 20.64,
+   "prob": 0.734
+  },
+  {
+   "texto": "do",
+   "inicio": 20.64,
+   "fim": 20.78,
+   "prob": 0.999
+  },
+  {
+   "texto": "lenço",
+   "inicio": 20.78,
+   "fim": 21.1,
+   "prob": 0.969
+  },
+  {
+   "texto": "à",
+   "inicio": 21.1,
+   "fim": 21.22,
+   "prob": 0.982
+  },
+  {
+   "texto": "classe",
+   "inicio": 21.22,
+   "fim": 21.52,
+   "prob": 0.998
+  },
+  {
+   "texto": "de",
+   "inicio": 21.52,
+   "fim": 21.7,
+   "prob": 1.0
+  },
+  {
+   "texto": "guia.",
+   "inicio": 21.7,
+   "fim": 21.88,
+   "prob": 0.993
+  },
+  {
+   "texto": "Quer",
+   "inicio": 22.06,
+   "fim": 22.38,
+   "prob": 1.0
+  },
+  {
+   "texto": "se",
+   "inicio": 22.38,
+   "fim": 22.5,
+   "prob": 1.0
+  },
+  {
+   "texto": "preparar",
+   "inicio": 22.5,
+   "fim": 22.98,
+   "prob": 1.0
+  },
+  {
+   "texto": "para",
+   "inicio": 22.98,
+   "fim": 23.08,
+   "prob": 0.623
+  },
+  {
+   "texto": "a",
+   "inicio": 23.08,
+   "fim": 23.16,
+   "prob": 1.0
+  },
+  {
+   "texto": "próxima",
+   "inicio": 23.16,
+   "fim": 23.42,
+   "prob": 1.0
+  },
+  {
+   "texto": "reunião?",
+   "inicio": 23.42,
+   "fim": 23.82,
+   "prob": 1.0
+  },
+  {
+   "texto": "Procure",
+   "inicio": 24.0,
+   "fim": 24.46,
+   "prob": 0.999
+  },
+  {
+   "texto": "uma",
+   "inicio": 24.46,
+   "fim": 24.58,
+   "prob": 1.0
+  },
+  {
+   "texto": "especialidade",
+   "inicio": 24.58,
+   "fim": 25.2,
+   "prob": 0.997
+  },
+  {
+   "texto": "e",
+   "inicio": 25.2,
+   "fim": 25.5,
+   "prob": 0.999
+  },
+  {
+   "texto": "leia",
+   "inicio": 25.5,
+   "fim": 25.74,
+   "prob": 1.0
+  },
+  {
+   "texto": "os",
+   "inicio": 25.74,
+   "fim": 25.82,
+   "prob": 1.0
+  },
+  {
+   "texto": "requisitos",
+   "inicio": 25.82,
+   "fim": 26.34,
+   "prob": 1.0
+  },
+  {
+   "texto": "direto",
+   "inicio": 26.34,
+   "fim": 26.8,
+   "prob": 1.0
+  },
+  {
+   "texto": "no",
+   "inicio": 26.8,
+   "fim": 26.9,
+   "prob": 0.999
+  },
+  {
+   "texto": "site.",
+   "inicio": 26.9,
+   "fim": 27.1,
+   "prob": 1.0
+  },
+  {
+   "texto": "Na",
+   "inicio": 27.1,
+   "fim": 27.62,
+   "prob": 0.875
+  },
+  {
+   "texto": "biblioteca",
+   "inicio": 27.62,
+   "fim": 28.3,
+   "prob": 0.964
+  },
+  {
+   "texto": "estão",
+   "inicio": 28.3,
+   "fim": 28.6,
+   "prob": 0.625
+  },
+  {
+   "texto": "os",
+   "inicio": 28.6,
+   "fim": 28.76,
+   "prob": 0.996
+  },
+  {
+   "texto": "cadernos",
+   "inicio": 28.76,
+   "fim": 29.26,
+   "prob": 0.999
+  },
+  {
+   "texto": "das",
+   "inicio": 29.26,
+   "fim": 29.36,
+   "prob": 0.997
+  },
+  {
+   "texto": "classes",
+   "inicio": 29.36,
+   "fim": 29.72,
+   "prob": 0.996
+  },
+  {
+   "texto": "e",
+   "inicio": 29.72,
+   "fim": 29.94,
+   "prob": 0.984
+  },
+  {
+   "texto": "os",
+   "inicio": 29.94,
+   "fim": 30.06,
+   "prob": 0.997
+  },
+  {
+   "texto": "cursos",
+   "inicio": 30.06,
+   "fim": 30.48,
+   "prob": 1.0
+  },
+  {
+   "texto": "para",
+   "inicio": 30.48,
+   "fim": 30.58,
+   "prob": 0.894
+  },
+  {
+   "texto": "aprender",
+   "inicio": 30.58,
+   "fim": 30.94,
+   "prob": 0.997
+  },
+  {
+   "texto": "no",
+   "inicio": 30.94,
+   "fim": 31.16,
+   "prob": 0.997
+  },
+  {
+   "texto": "seu",
+   "inicio": 31.16,
+   "fim": 31.36,
+   "prob": 1.0
+  },
+  {
+   "texto": "ritmo.",
+   "inicio": 31.36,
+   "fim": 31.72,
+   "prob": 1.0
+  },
+  {
+   "texto": "Você",
+   "inicio": 31.76,
+   "fim": 32.12,
+   "prob": 0.999
+  },
+  {
+   "texto": "também",
+   "inicio": 32.12,
+   "fim": 32.34,
+   "prob": 0.998
+  },
+  {
+   "texto": "pode",
+   "inicio": 32.34,
+   "fim": 32.64,
+   "prob": 0.999
+  },
+  {
+   "texto": "acompanhar",
+   "inicio": 32.64,
+   "fim": 33.14,
+   "prob": 1.0
+  },
+  {
+   "texto": "a",
+   "inicio": 33.14,
+   "fim": 33.24,
+   "prob": 0.998
+  },
+  {
+   "texto": "agenda",
+   "inicio": 33.24,
+   "fim": 33.5,
+   "prob": 0.982
+  },
+  {
+   "texto": "e",
+   "inicio": 33.5,
+   "fim": 33.7,
+   "prob": 0.997
+  },
+  {
+   "texto": "conhecer",
+   "inicio": 33.7,
+   "fim": 34.04,
+   "prob": 1.0
+  },
+  {
+   "texto": "os",
+   "inicio": 34.04,
+   "fim": 34.28,
+   "prob": 0.999
+  },
+  {
+   "texto": "quatro",
+   "inicio": 34.28,
+   "fim": 34.5,
+   "prob": 0.914
+  },
+  {
+   "texto": "clubes.",
+   "inicio": 34.5,
+   "fim": 34.98,
+   "prob": 0.996
+  },
+  {
+   "texto": "E",
+   "inicio": 35.0,
+   "fim": 35.26,
+   "prob": 0.994
+  },
+  {
+   "texto": "a",
+   "inicio": 35.26,
+   "fim": 35.36,
+   "prob": 0.999
+  },
+  {
+   "texto": "diretoria",
+   "inicio": 35.36,
+   "fim": 35.8,
+   "prob": 0.996
+  },
+  {
+   "texto": "tem",
+   "inicio": 35.8,
+   "fim": 36.02,
+   "prob": 0.999
+  },
+  {
+   "texto": "um",
+   "inicio": 36.02,
+   "fim": 36.12,
+   "prob": 0.985
+  },
+  {
+   "texto": "espaço",
+   "inicio": 36.12,
+   "fim": 36.34,
+   "prob": 0.999
+  },
+  {
+   "texto": "próprio",
+   "inicio": 36.34,
+   "fim": 36.74,
+   "prob": 0.998
+  },
+  {
+   "texto": "para",
+   "inicio": 36.74,
+   "fim": 37.02,
+   "prob": 0.966
+  },
+  {
+   "texto": "se",
+   "inicio": 37.02,
+   "fim": 37.16,
+   "prob": 0.999
+  },
+  {
+   "texto": "preparar",
+   "inicio": 37.16,
+   "fim": 37.68,
+   "prob": 1.0
+  },
+  {
+   "texto": "e",
+   "inicio": 37.68,
+   "fim": 37.76,
+   "prob": 0.999
+  },
+  {
+   "texto": "trocar",
+   "inicio": 37.76,
+   "fim": 38.1,
+   "prob": 1.0
+  },
+  {
+   "texto": "experiências.",
+   "inicio": 38.1,
+   "fim": 38.7,
+   "prob": 1.0
+  },
+  {
+   "texto": "Esse",
+   "inicio": 38.86,
+   "fim": 39.26,
+   "prob": 0.944
+  },
+  {
+   "texto": "é",
+   "inicio": 39.26,
+   "fim": 39.46,
+   "prob": 0.999
+  },
+  {
+   "texto": "o",
+   "inicio": 39.46,
+   "fim": 39.56,
+   "prob": 0.999
+  },
+  {
+   "texto": "site",
+   "inicio": 39.56,
+   "fim": 39.86,
+   "prob": 0.995
+  },
+  {
+   "texto": "dos",
+   "inicio": 39.86,
+   "fim": 40.08,
+   "prob": 0.997
+  },
+  {
+   "texto": "desbravadores",
+   "inicio": 40.08,
+   "fim": 40.72,
+   "prob": 0.909
+  },
+  {
+   "texto": "do",
+   "inicio": 40.72,
+   "fim": 40.94,
+   "prob": 0.999
+  },
+  {
+   "texto": "Distrito",
+   "inicio": 40.94,
+   "fim": 41.38,
+   "prob": 0.961
+  },
+  {
+   "texto": "de",
+   "inicio": 41.38,
+   "fim": 41.48,
+   "prob": 0.997
+  },
+  {
+   "texto": "Amontada.",
+   "inicio": 41.48,
+   "fim": 41.86,
+   "prob": 0.997
+  },
+  {
+   "texto": "Escolha",
+   "inicio": 42.16,
+   "fim": 42.68,
+   "prob": 0.999
+  },
+  {
+   "texto": "seu",
+   "inicio": 42.68,
+   "fim": 42.82,
+   "prob": 0.996
+  },
+  {
+   "texto": "primeiro",
+   "inicio": 42.82,
+   "fim": 43.14,
+   "prob": 0.998
+  },
+  {
+   "texto": "desafio",
+   "inicio": 43.14,
+   "fim": 43.8,
+   "prob": 1.0
+  },
+  {
+   "texto": "e",
+   "inicio": 43.8,
+   "fim": 43.9,
+   "prob": 0.995
+  },
+  {
+   "texto": "vem",
+   "inicio": 43.9,
+   "fim": 44.16,
+   "prob": 0.981
+  },
+  {
+   "texto": "jogar!",
+   "inicio": 44.16,
+   "fim": 44.34,
+   "prob": 0.999
+  }
+ ]
+}

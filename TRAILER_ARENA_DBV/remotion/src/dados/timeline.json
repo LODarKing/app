@@ -4,7 +4,7 @@
  "altura": 1920,
  "duracao": 73.636,
  "quadros": 2209,
- "origem_narracao": "estimada",
+ "origem_narracao": "elevenlabs (arquivo do usuário)",
  "batidas": [
   0.0213,
   0.5493,
@@ -1695,22 +1695,22 @@
   {
    "ini": 0.37,
    "texto": "Sua unidade topa o desafio?",
-   "fim": 3.045,
+   "fim": 3.18,
    "linhas": [
     "Sua unidade topa o desafio?"
    ]
   },
   {
-   "ini": 3.085,
+   "ini": 4.275,
    "texto": "Então prepara o dado, chama a galera",
-   "fim": 6.118,
+   "fim": 6.085,
    "linhas": [
     "Então prepara o dado,",
     "chama a galera"
    ]
   },
   {
-   "ini": 6.158,
+   "ini": 6.125,
    "texto": "e vem pra Arena DBV.",
    "fim": 8.998,
    "linhas": [
@@ -1720,16 +1720,16 @@
   {
    "ini": 9.038,
    "texto": "Na Expedição Amontada, cada casa traz um desafio",
-   "fim": 12.87,
+   "fim": 11.538,
    "linhas": [
     "Na Expedição Amontada,",
     "cada casa traz um desafio"
    ]
   },
   {
-   "ini": 12.91,
+   "ini": 11.578,
    "texto": "no caminho até Icaraí.",
-   "fim": 15.303,
+   "fim": 13.988,
    "linhas": [
     "no caminho até Icaraí."
    ]
@@ -1737,7 +1737,7 @@
   {
    "ini": 15.343,
    "texto": "No Bíblia em Duelo, sua unidade joga junto.",
-   "fim": 19.18,
+   "fim": 18.883,
    "linhas": [
     "No Bíblia em Duelo,",
     "sua unidade joga junto."
@@ -1746,34 +1746,34 @@
   {
    "ini": 19.22,
    "texto": "No Pontinhos, cada pista faz você repensar o palpite.",
-   "fim": 23.472,
+   "fim": 23.37,
    "linhas": [
     "No Pontinhos, cada pista",
     "faz você repensar o palpite."
    ]
   },
   {
-   "ini": 23.512,
+   "ini": 23.856,
    "texto": "E na Jornada do Lenço, você cria seu personagem,",
-   "fim": 27.158,
+   "fim": 26.296,
    "linhas": [
     "E na Jornada do Lenço,",
     "você cria seu personagem,"
    ]
   },
   {
-   "ini": 27.198,
+   "ini": 26.336,
    "texto": "explora uma Amontada em pixel art",
-   "fim": 29.838,
+   "fim": 27.936,
    "linhas": [
     "explora uma Amontada",
     "em pixel art"
    ]
   },
   {
-   "ini": 29.878,
+   "ini": 27.976,
    "texto": "e encara missões do lenço à classe de Guia.",
-   "fim": 33.933,
+   "fim": 31.596,
    "linhas": [
     "e encara missões do lenço",
     "à classe de Guia."
@@ -1791,15 +1791,15 @@
   {
    "ini": 36.718,
    "texto": "Procure uma especialidade",
-   "fim": 38.884,
+   "fim": 37.658,
    "linhas": [
     "Procure uma especialidade"
    ]
   },
   {
-   "ini": 38.924,
+   "ini": 37.698,
    "texto": "e leia os requisitos direto no site.",
-   "fim": 41.984,
+   "fim": 41.068,
    "linhas": [
     "e leia os requisitos",
     "direto no site."
@@ -1808,16 +1808,16 @@
   {
    "ini": 42.024,
    "texto": "Na biblioteca, estão os cadernos das classes",
-   "fim": 45.056,
+   "fim": 44.084,
    "linhas": [
     "Na biblioteca,",
     "estão os cadernos das classes"
    ]
   },
   {
-   "ini": 45.096,
+   "ini": 44.124,
    "texto": "e os cursos pra aprender no seu ritmo.",
-   "fim": 48.544,
+   "fim": 47.464,
    "linhas": [
     "e os cursos pra",
     "aprender no seu ritmo."
@@ -1826,16 +1826,16 @@
   {
    "ini": 48.584,
    "texto": "Você também pode acompanhar a agenda",
-   "fim": 51.416,
+   "fim": 50.054,
    "linhas": [
     "Você também pode",
     "acompanhar a agenda"
    ]
   },
   {
-   "ini": 51.456,
+   "ini": 50.094,
    "texto": "e conhecer os quatro clubes.",
-   "fim": 53.687,
+   "fim": 52.894,
    "linhas": [
     "e conhecer os quatro clubes."
    ]
@@ -1843,16 +1843,16 @@
   {
    "ini": 53.727,
    "texto": "E a diretoria tem um espaço próprio",
-   "fim": 56.589,
+   "fim": 55.167,
    "linhas": [
     "E a diretoria tem",
     "um espaço próprio"
    ]
   },
   {
-   "ini": 56.629,
+   "ini": 55.207,
    "texto": "pra se preparar e trocar experiências.",
-   "fim": 60.209,
+   "fim": 58.567,
    "linhas": [
     "pra se preparar",
     "e trocar experiências."
@@ -1861,16 +1861,16 @@
   {
    "ini": 60.249,
    "texto": "Esse é o site dos Desbravadores",
-   "fim": 62.697,
+   "fim": 61.829,
    "linhas": [
     "Esse é o site",
     "dos Desbravadores"
    ]
   },
   {
-   "ini": 62.737,
+   "ini": 61.869,
    "texto": "do Distrito de Amontada.",
-   "fim": 64.938,
+   "fim": 64.449,
    "linhas": [
     "do Distrito de Amontada."
    ]
@@ -1878,7 +1878,7 @@
   {
    "ini": 64.978,
    "texto": "Escolha seu primeiro desafio e vem jogar!",
-   "fim": 69.13,
+   "fim": 68.278,
    "linhas": [
     "Escolha seu primeiro",
     "desafio e vem jogar!"
@@ -2216,27 +2216,27 @@
   {
    "texto": "Sua",
    "ini": 0.45,
-   "fim": 0.642
+   "fim": 0.65
   },
   {
    "texto": "unidade",
-   "ini": 0.672,
-   "fim": 1.442
+   "ini": 0.65,
+   "fim": 1.03
   },
   {
    "texto": "topa",
-   "ini": 1.472,
-   "fim": 1.856
+   "ini": 1.03,
+   "fim": 1.43
   },
   {
    "texto": "o",
-   "ini": 1.886,
-   "fim": 2.078
+   "ini": 1.43,
+   "fim": 1.499
   },
   {
    "texto": "desafio?",
-   "ini": 2.108,
-   "fim": 2.685
+   "ini": 1.499,
+   "fim": 1.98
   }
  ]
 }

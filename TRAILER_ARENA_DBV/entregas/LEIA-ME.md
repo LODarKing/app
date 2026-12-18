@@ -8,42 +8,46 @@ Tem 73,6 s, 1080 × 1920, 30 fps, H.264 (yuv420p, CRF 16) e AAC.
 
 | Entrega | Arquivo | Status |
 |---|---|---|
-| MP4 de pré-lançamento (com "Lançamento oficial · 17 de janeiro de 2027" só no cartão final) | `entregas/trailer_arena_dbv_prelancamento.mp4` | pronto, **sem locução** (ver bloqueio) |
-| MP4 do dia do lançamento (só a URL e o convite) | `entregas/trailer_arena_dbv_lancamento.mp4` | pronto, **sem locução** |
-| Legendas | `entregas/legendas.srt` | pronto, com tempos **estimados** (refeitos automaticamente com a voz real) |
+| MP4 de pré-lançamento (com "Lançamento oficial · 17 de janeiro de 2027" só no cartão final) | `entregas/trailer_arena_dbv_prelancamento.mp4` | pronto, com locução |
+| MP4 do dia do lançamento (só a URL e o convite) | `entregas/trailer_arena_dbv_lancamento.mp4` | pronto, com locução |
+| Legendas | `entregas/legendas.srt` | pronto, nos tempos da voz real |
 | Capa vertical "Conheça a Arena DBV" | `entregas/capa_conheca_arena_dbv.png` (+ `.jpg`) | pronto |
 | Prévia editável | `remotion/` (`npm run studio`) | pronta |
-| Locução separada | `audio/narracao.wav` | **bloqueada** |
+| Locução separada | `entregas/locucao_sincronizada.wav` (48 kHz, 24 bits, mono, na linha do tempo do vídeo) | pronta |
 
 Os MP4 e WAV ficam fora do git porque são grandes e podem ser gerados de novo. Eles estão na pasta `entregas/` desta máquina.
 
-## Bloqueio: voz da ElevenLabs
+## Locução
 
-O briefing pede a voz aprovada em `ELEVENLABS_VOICE_ID` e a chave só em `ELEVENLABS_API_KEY`.
-**Nenhuma das duas variáveis está definida neste ambiente.** Como manda o briefing, não escolhi outra voz, não troquei de serviço
-e não contratei plano. A conexão com a ElevenLabs está ativa neste ambiente; o que falta é a voz aprovada.
+A locução é o arquivo gerado pelo usuário na ElevenLabs (`audio/narracao_original.mp3`, 44,8 s). Ela traz o texto aprovado completo.
+Conferi isso transcrevendo o áudio sem dar o texto ao reconhecedor: as 144 palavras batem.
+As únicas diferenças são de grafia do reconhecedor ("para" por "pra", "DBV" por "Dê Bê Vê").
 
-Enquanto isso, o filme inteiro (cenas, cortes, legendas, efeitos e trilha) foi calibrado por uma narração **estimada**.
-Ela tem as 144 palavras do texto aprovado, num ritmo de leitura calmo, e está em `audio/narracao_estimada.json`.
-A fala termina em ~67,9 s e sobra o cartão final.
+- **Alinhamento:** a API da ElevenLabs não aceitou a credencial deste ambiente para o alinhamento forçado.
+  Por isso, as palavras foram alinhadas localmente (`ferramentas/transcrever.py`, faster-whisper large-v3, e `ferramentas/alinhar_locucao.py`).
+  Depois, as bordas foram refinadas pelas 13 pausas medidas no próprio áudio: cada frase começa quando a voz volta.
+- **Encaixe (`ferramentas/encaixar_locucao.py`):** a leitura real é bem mais rápida que a estimada (~68 s).
+  Em vez de acelerar ou esticar a voz, ou de espremer o trailer abaixo de 65 s, cada frase entra no instante em que a montagem espera a palavra-âncora dela.
+  Por exemplo, "Na Expedição" entra no corte da Expedição, e "Arena DBV" no toque, quando o brasão voa.
+  A velocidade da fala é a original. A sobra de cada frase vira respiro de música e efeitos: o selo, as pistas, a cerimônia do lenço.
+  Os cortes entre frases caem no ponto mais silencioso de cada pausa, com rampas de 12 ms, e nenhuma emenda estala.
+- **Tratamento:** passa-altas de 80 Hz e compressão leve (2,5:1) só na voz.
+  A música abaixa 9 dB sob a fala e os efeitos 4 dB; nos respiros, os dois voltam. A voz fica cerca de 15 dB acima da música.
+- Como as cenas e os acertos são ancorados nas mesmas palavras, a montagem revisada se manteve: as cenas, os planos e os marcos ficaram idênticos.
 
-Para concluir com a voz real, defina `ELEVENLABS_VOICE_ID` (e `ELEVENLABS_API_KEY` se não houver o conector) e rode:
+Para trocar a locução no futuro: substitua `audio/narracao_original.mp3` e rode:
 
 ```bash
 cd TRAILER_ARENA_DBV
-python3 ferramentas/narrar.py --amostra     # "Amontada", "Icaraí", "Dê Bê Vê": ouvir audio/amostra_pronuncia.mp3 e aprovar
-python3 ferramentas/narrar.py --completa    # gera uma vez e reaproveita: audio/narracao.wav + narracao_alinhamento.json
-python3 ferramentas/trilha.py               # seções da trilha e beats.json medidos de novo
-python3 ferramentas/timeline.py             # cenas ancoradas nas palavras reais, legendas e SRT
-python3 ferramentas/sfx.py                  # efeitos na grade de batidas
-python3 ferramentas/mix.py                  # voz à frente, música abaixa sob a fala, −14 LUFS
+ffmpeg -y -i audio/narracao_original.mp3 -ar 48000 -ac 1 -c:a pcm_f32le audio/narracao_original.wav
+ffmpeg -y -i audio/narracao_original.mp3 -ar 16000 -ac 1 /tmp/n16.wav
+/tmp/venv_asr/bin/python ferramentas/transcrever.py /tmp/n16.wav audio/transcricao_whisper.json
+python3 ferramentas/alinhar_locucao.py audio/transcricao_whisper.json   # para se a fala não bater com o texto aprovado
+python3 ferramentas/encaixar_locucao.py
+python3 ferramentas/trilha.py && python3 ferramentas/timeline.py && python3 ferramentas/sfx.py && python3 ferramentas/mix.py
 cd remotion && node render.mjs --folha && cd .. && python3 ferramentas/folha.py   # olhar a folha de contato
 cd remotion && node render.mjs && node render.mjs --lancamento
 ```
-
-O texto da locução é exatamente o do briefing (`audio/narracao_texto.json`). "Dê Bê Vê" vai escrito assim para a voz;
-na tela e no SRT, aparece como "DBV". Se a fala real ficar mais longa que 73 s, a montagem encurta: o último plano de cada cena
-absorve a diferença. A leitura não é acelerada.
 
 ## Montagem (cenas ancoradas nas palavras e na grade de batidas)
 
@@ -88,21 +92,24 @@ Eles nunca se sobrepõem à interface como se fossem botões do site.
   Também produz 32 planos com sincronia de clipe (ex.: o "5" do dado cai exatamente na batida 1), as legendas (até 2 linhas) e os efeitos.
   Saídas: `remotion/src/dados/timeline.json` e `entregas/legendas.srt`.
 - `ferramentas/sfx.py`: efeitos curtos sintetizados (dado, passos, pista, selo, acerto, lenço, brasão, fogos), com ruído mulberry32 por semente.
-- `ferramentas/mix.py`: trilha + efeitos + voz, com ducking pelas palavras, −14 LUFS e pico verdadeiro de −1,4 dBTP.
+- `ferramentas/mix.py`: trilha + efeitos + voz, com ducking pelas palavras, −14 LUFS e pico verdadeiro de −1,4 dBTP. Também grava a locução separada.
 - `remotion/`: composição. O quadro é uma função pura do tempo: não há estado entre quadros, nem transições CSS, e o ruído usa semente.
   Comandos: `node render.mjs` (pré-lançamento), `--lancamento`, `--capa`, `--folha` (1 quadro por batida) e `--previa`.
 
-## Verificação feita antes da entrega (17/12/2026)
+## Verificação feita antes da entrega (18/12/2026, com a locução real)
 
 - **Formato (os dois MP4):** 1080 × 1920, 30 fps, 2209 quadros (73,64 s), H.264 High `yuv420p` (faixa tv, bt709), CRF 16, AAC-LC 48 kHz estéreo 192 kbps.
-- **Áudio:** −14,1 LUFS integrado e pico verdadeiro de −1,1 dBTP depois da codificação AAC (a mixagem sai do `mix.py` com −14,00 LUFS e −1,40 dBTP).
-  A trilha abre leve no gancho, cresce nos jogos e no RPG, dá um respiro em "aprender" e sobe no cartão final, com pico de −10,9 LUFS de curto prazo.
+- **Áudio:** −14,0 LUFS integrado, LRA 3,9 LU e pico verdadeiro de −1,3 dBTP no MP4.
+  A voz fica no lugar exato: atraso de 0,0 ms medido por correlação em quatro trechos do filme.
+  A música abaixa sob a fala, volta nos respiros e sobe no cartão final.
 - **Imagem:** nenhum trecho congelado ≥ 1,2 s (freezedetect) e nenhum quadro preto (blackdetect).
-  O filme inteiro foi assistido em tiras de 3 quadros/s (`revisao/assistir/`). Com isso, três problemas foram achados e corrigidos (ver `documentacao/REVISAO_FOLHAS_DE_CONTATO.md`).
-- **Sem som:** as legendas cobrem 100% da narração. Os jogos, a ficha, a agenda e os clubes ficam legíveis na própria tela.
-- **Com som:** os acertos (dado, selo, pistas, acertos, lenço, brasões, fogos, saltos do selo final) caem na grade de batidas medida e no instante real do clipe.
-  A sincronia com a **voz** só pode ser conferida com a locução real (ver bloqueio).
+  O filme inteiro foi assistido em tiras de 3 quadros/s (`revisao/assistir/`), com as legendas novas.
+- **Sem som:** as legendas cobrem 100% da narração e entram com a voz real. Os jogos, a ficha, a agenda e os clubes ficam legíveis na própria tela.
+- **Com som:** cada frase entra no seu corte; por exemplo, "Arena DBV" cai no toque e no brasão, e "leia os requisitos" quando o requisito 06 aparece.
+  Os acertos (dado, selo, pistas, acertos, lenço, brasões, fogos, saltos do selo final) caem na grade de batidas e no instante real do clipe.
+  As 12 emendas entre frases não têm salto de amostra.
+- **Conteúdo da fala:** a transcrição feita sem dar o texto ao reconhecedor bate com as 144 palavras aprovadas.
 - **Grafia** conferida nas legendas, no SRT e nos textos de tela: Edwardo Schimidt, Capitão Bates, Navegadores de Cristo, Galileus, Icaraí, Amontada, DBV, Jornada do Lenço, Bíblia em Duelo.
-  O SRT reproduz palavra por palavra o texto aprovado, com "DBV" no lugar de "Dê Bê Vê", em 22 legendas de até 2 linhas (≤ 30 caracteres por linha), sem sobreposição.
-- **URL:** https://desbravadores.amontada.chatgpt.site respondeu 200 em 17/12/2026.
+  O SRT reproduz palavra por palavra o texto aprovado, com "DBV" no lugar de "Dê Bê Vê", em 22 legendas de até 2 linhas, sem sobreposição.
+- **URL:** https://desbravadores.amontada.chatgpt.site respondeu 200.
 - **Versão do lançamento:** o cartão final mostra só "Entre. Jogue. Aprenda." e a URL. A de pré-lançamento acrescenta "Lançamento oficial · 17 de janeiro de 2027", só no cartão final.

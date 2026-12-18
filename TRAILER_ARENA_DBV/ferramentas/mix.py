@@ -46,6 +46,29 @@ def suavizar(env, ataque, soltura, bloco=24):
     return np.interp(np.arange(len(env)), np.arange(nb) * bloco + bloco / 2, out)
 
 
+def comprimir_voz(v, razao=2.5, ataque=0.008, soltura=0.12, bloco=240):
+    """Compressor leve só na voz (detector RMS de 5 ms, limiar na mediana da fala + 2 dB) e passa-altas de 80 Hz.
+    Reduz o fator de crista para a voz ficar estável no celular e o limitador final quase não agir."""
+    from scipy.signal import butter, sosfilt
+    v = sosfilt(butter(2, 80, 'highpass', fs=SR, output='sos'), v)
+    nb = len(v) // bloco
+    rms = np.sqrt(np.mean(v[:nb * bloco].reshape(nb, bloco) ** 2, axis=1) + 1e-12)
+    lv = 20 * np.log10(rms)
+    fala = lv > lv.max() - 40
+    if not fala.any():
+        return v
+    thr = np.median(lv[fala]) + 2
+    alvo = -np.maximum(0, lv - thr) * (1 - 1 / razao)
+    a, r = np.exp(-1 / (ataque * SR / bloco)), np.exp(-1 / (soltura * SR / bloco))
+    g = np.empty(nb); y = 0.0
+    for i, t in enumerate(alvo):
+        c = a if t < y else r
+        y = c * y + (1 - c) * t
+        g[i] = y
+    gs = np.interp(np.arange(len(v)), np.arange(nb) * bloco + bloco / 2, g)
+    return v * 10 ** (gs / 20)
+
+
 def limitar(x, teto_db):
     from scipy.ndimage import minimum_filter1d
     teto = 10 ** (teto_db / 20)
@@ -78,6 +101,8 @@ def main():
     if tem_voz:
         voz = ler(voz_p)[:n]
         voz = np.pad(voz, ((0, n - len(voz)), (0, 0)))
+        vc = comprimir_voz(voz[:, 0])
+        voz = np.stack([vc, vc], axis=1)
         pal = json.load(open(os.path.join(RAIZ, 'audio', 'narracao_alinhamento.json'), encoding='utf-8'))['palavras']
         alvo = np.ones(n)
         baixo = 10 ** (-9 / 20)
@@ -98,11 +123,15 @@ def main():
             else:
                 i += 1
         ganho_mus = suavizar(alvo, 0.12, 0.35)
+        # efeitos também cedem sob a voz, menos que a música (−4 dB): o baque do dado não cobre sílaba
+        ganho_ef = 1 - (1 - ganho_mus) * (1 - 10 ** (-4 / 20)) / (1 - baixo)
         voz_g = 10 ** (1.5 / 20)
     else:
         voz = np.zeros((n, 2))
         voz_g = 0.0
-    mix = trilha * ganho_mus[:, None] * 0.9 + efeitos * 0.8 + voz * voz_g
+        ganho_ef = np.ones(n)
+    mix = trilha * ganho_mus[:, None] * 0.9 + efeitos * ganho_ef[:, None] * 0.8 + voz * voz_g
+    bruto = mix.copy()
     med = pyln.Meter(SR)
     # normaliza para -14 LUFS e passa num limitador com antecipação (pico verdadeiro por sobreamostragem 4x);
     # repete o ajuste fino porque o limitador tira um pouco de volume dos picos
@@ -117,6 +146,14 @@ def main():
     mix[-f:] *= np.linspace(1, 0, f)[:, None]
     destino = os.path.join(RAIZ, 'audio', 'mix.wav')
     sf.write(destino, mix.astype(np.float32), SR, subtype='PCM_24')
+    if tem_voz:
+        # locução separada, já na linha do tempo do vídeo e no mesmo nível em que entra na mixagem
+        g = np.sqrt(np.mean(mix ** 2) / max(np.mean(bruto ** 2), 1e-12))
+        loc = limitar((voz * voz_g * g), TETO_DBTP - 0.4)[:, 0].astype(np.float32)
+        os.makedirs(os.path.join(RAIZ, 'entregas'), exist_ok=True)
+        sf.write(os.path.join(RAIZ, 'entregas', 'locucao_sincronizada.wav'), loc, SR, subtype='PCM_24')
+        print(f'locução separada: entregas/locucao_sincronizada.wav ({med.integrated_loudness(np.stack([loc, loc], 1)):.1f} LUFS, '
+              f'pico {20 * np.log10(np.abs(loc).max() + 1e-12):.1f} dBFS)')
     os.makedirs(os.path.join(RAIZ, 'remotion', 'public', 'audio'), exist_ok=True)
     shutil.copy(destino, os.path.join(RAIZ, 'remotion', 'public', 'audio', 'mix.wav'))
     print(f"mix: {'com locução + ducking' if tem_voz else 'SEM locução (voz bloqueada): trilha + efeitos'} | "
