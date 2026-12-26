@@ -4,7 +4,8 @@ os.makedirs('assets/q',exist_ok=True)
 B=60/128
 # id:(arquivo, inicio na fonte, duracao no filme, velocidade antes/depois, ponto da virada)
 C={'s1':('src/jogo_b.mp4',6.06,4*B),'s2':('src/jogo_b.mp4',10.95,4*B),'s3':('src/jogo_b.mp4',16.75,4*B),
- 'p1':('src/jogo_b.mp4',2.9,4*B),'p2':('src/jogo_b.mp4',24.4,3*B),'p3':('src/jogo_a.mov',2.0,2*B)}
+ 'p1':('src/jogo_b.mp4',2.9,4*B),'p2':('src/jogo_b.mp4',24.4,3*B),'p3':('src/jogo_a.mov',2.0,2*B),
+ 'p4':('src/jogo_b.mp4',26.2,4*B),'p5':('src/jogo_b.mp4',1.3,4*B)}
 info={}
 for k,(f,t0,d) in C.items():
     d=d+0.1
