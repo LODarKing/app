@@ -17,7 +17,7 @@ if (a[0] === '--sheet' || a[0] === '--stills') {
   await Promise.all(Array.from({ length: NP }, async (_, k) => { const p = await abre(), ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:v', 'libx264', '-crf', '16', '-preset', 'fast', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-threads', '2', `out/seg${k}.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] }), fim = new Promise((r, j) => ff.on('close', (c) => c ? j(new Error('ffmpeg ' + c)) : r()));
     for (let f = k * per; f < Math.min(N, k * per + per); f++) if (!ff.stdin.write(await pega(p, f / FPS))) await new Promise((r) => ff.stdin.once('drain', r)); ff.stdin.end(); await fim; }));
   fs.writeFileSync('out/lista.txt', Array.from({ length: NP }, (_, k) => `file 'seg${k}.mp4'`).join('\n'));
-  execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'out/lista.txt', '-i', 'audio/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-t', String(TL.dur), '-movflags', '+faststart', 'CAVALGADA_DO_EVANDRO_STORY.mp4']);
+  execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'out/lista.txt', '-i', 'audio/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-t', String(TL.dur), '-movflags', '+faststart', 'CAVALGADA_DO_EVANDRO_OBRIGADO.mp4']);
   console.log(N, 'quadros em', Math.round((Date.now() - t0) / 1000), 's');
 }
 await br.close();

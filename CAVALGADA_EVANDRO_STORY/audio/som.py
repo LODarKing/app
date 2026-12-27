@@ -1,7 +1,7 @@
 # Baião sintetizado (zabumba, triângulo, sanfona, baixo) + cascos e batidas de carimbo. -14 LUFS. Gera mix.wav e beats.json (medido).
 import numpy as np, soundfile as sf, pyloudnorm as pl, json
 from scipy.signal import butter,sosfilt,fftconvolve
-SR=48000; B=60/128; s16=B/4; D=18.75; N=int(D*SR); rng=np.random.default_rng(7)
+SR=48000; B=60/128; s16=B/4; D=15.0; N=int(D*SR); rng=np.random.default_rng(7)
 bus={k:np.zeros((N+SR,2)) for k in('perc','mus','sfx')}
 def bp(x,lo,hi,o=2):
     if lo and hi: return sosfilt(butter(o,[lo,hi],'band',fs=SR,output='sos'),x)
@@ -30,22 +30,20 @@ def sanf(m,d,g=1):
     x=bp(x,260,5200,1); e=np.minimum(1,t/.012)*np.minimum(1,np.maximum(0,(d+.05-t)/.05))*(.82+.18*np.exp(-t*10)); return x*e*g*.2
 def baixo(m,d): t=T(d); f=440*2**((m-69)/12); return np.tanh(1.5*(np.sin(2*np.pi*f*t)+.35*np.sin(4*np.pi*f*t)))*np.minimum(1,t/.005)*np.exp(-t*3.2)*np.minimum(1,(d-t)/.02)
 G,C,Dm=(43,[55,59,62,65]),(48,[55,60,64,67]),(50,[57,60,62,66])
-prog=[G,G,C,G,C,G,Dm,C,G,G]
+prog=[G,G,C,G,Dm,C,G,G]
 mel=[ # (semicolcheia, nota, duração) por compasso
  [(0,74,2),(2,74,1),(3,77,2),(5,74,1),(6,71,2),(8,74,2),(10,71,1),(11,69,2),(13,71,1),(14,67,2)],
  [(0,67,2),(2,71,1),(3,74,2),(5,77,1),(6,76,2),(8,74,3),(11,71,1),(12,74,2),(14,77,2)],
  [(0,79,3),(3,76,3),(6,72,2),(8,76,2),(10,74,1),(11,72,2),(13,74,1),(14,76,2)],
  [(0,77,3),(3,74,3),(6,71,2),(8,74,2),(10,71,1),(11,69,2),(13,71,1),(14,67,2)],
- [(0,79,2),(2,76,1),(3,79,2),(5,81,1),(6,79,2),(8,76,3),(11,72,1),(12,76,2),(14,72,2)],
- [(0,74,3),(3,71,3),(6,67,2),(8,71,2),(10,74,1),(11,77,2),(13,76,1),(14,74,2)],
  [(0,69,2),(2,72,1),(3,74,3),(6,78,2),(8,81,3),(11,78,1),(12,74,2),(14,76,2)],
  [(0,79,3),(3,76,3),(6,72,2),(8,76,1),(9,77,1),(10,79,1),(11,76,2),(13,74,1),(14,72,2)],
  [(0,74,2),(2,74,1),(3,77,2),(5,74,1),(6,71,2),(8,74,2),(10,71,1),(11,69,2),(13,71,1),(14,67,2)],
  [(0,67,2),(2,71,1),(3,74,2),(5,77,1),(6,79,2)]]
-for b in range(10):
+for b in range(8):
     t0=b*4*B; r,ch=prog[b]
     for h in range(2):
-        if b==9 and h==1: break
+        if b==7 and h==1: break
         th=t0+h*2*B
         for s,v in((0,1),(3,.8),(6,.55)): put('perc',zab(),th+s*s16,.85*v)
         for s in(2,4,7): put('perc',baca(),th+s*s16,.5 if s==4 else .28,.15)
@@ -55,7 +53,7 @@ for b in range(10):
     for s,m,d in mel[b]: put('mus',sanf(m,d*s16*.92),t0+s*s16,1.25,-.12)
 # final seco: tchan-tchan
 for s,g in((8,.9),(11,.8),(14,1.1)):
-    t=9*4*B+s*s16; put('perc',zab(),t,g); [put('mus',sanf(m,s16*(1.2 if s<14 else 1.7),.75),t,1) for m in(55,59,62,67,71,74)]; put('mus',baixo(43,.3),t,.5); put('perc',tri(1),t,.15)
+    t=7*4*B+s*s16; put('perc',zab(),t,g); [put('mus',sanf(m,s16*(1.2 if s<14 else 1.7),.75),t,1) for m in(55,59,62,67,71,74)]; put('mus',baixo(43,.3),t,.5); put('perc',tri(1),t,.15)
 # acertos da imagem
 hits=json.load(open('audio/acertos.json'))
 for h in hits:
@@ -78,7 +76,7 @@ sf.write('audio/mix.wav',y,SR,subtype='PCM_24'); print('LUFS',round(m.integrated
 # mede as batidas: ataque (fluxo espectral) mais forte a ±60 ms da grade
 mono=y.mean(1); H=240; W=1024; F=np.abs(np.array([np.fft.rfft(mono[i:i+W]*np.hanning(W)) for i in range(0,N-W,H)])); fl=np.maximum(0,np.diff(np.log1p(F*3),axis=0)).sum(1); tt=(np.arange(len(fl))*H+H+W*.75)/SR
 be=[]
-for k in range(40):
+for k in range(32):
     g=k*B; w=(tt>g-.06)&(tt<g+.06); be.append(round(float(tt[w][np.argmax(fl[w])]),3) if k else 0.0)
-err=np.array(be)-np.arange(40)*B; print('desvio das batidas: máx',round(np.abs(err).max()*1000),'ms')
-json.dump({'bpm':128,'beats':be,'grade':[round(k*B,5) for k in range(40)]},open('audio/beats.json','w'))
+err=np.array(be)-np.arange(32)*B; print('desvio das batidas: máx',round(np.abs(err).max()*1000),'ms')
+json.dump({'bpm':128,'beats':be,'grade':[round(k*B,5) for k in range(32)]},open('audio/beats.json','w'))
