@@ -60,3 +60,8 @@ NOS_AMARRAS_EPISODIO/audio/*.wav
 NOS_AMARRAS_EPISODIO/narracao/
 NOS_AMARRAS_EPISODIO/node_modules/
 NOS_AMARRAS_EPISODIO/*.mp3
+# Cavalgada do Evandro: imagens de pessoas, quadros e renders ficam fora do git
+CAVALGADA_EVANDRO_STORY/assets/
+CAVALGADA_EVANDRO_STORY/out/
+CAVALGADA_EVANDRO_STORY/*.mp4
+CAVALGADA_EVANDRO_STORY/audio/*.wav
