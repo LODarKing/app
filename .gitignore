@@ -60,3 +60,9 @@ NOS_AMARRAS_EPISODIO/audio/*.wav
 NOS_AMARRAS_EPISODIO/narracao/
 NOS_AMARRAS_EPISODIO/node_modules/
 NOS_AMARRAS_EPISODIO/*.mp3
+# CECS cadernos 2027: vídeo, quadros de conferência e mixagens regeneráveis
+CECS_CADERNOS_2027/out/
+CECS_CADERNOS_2027/*.mp4
+CECS_CADERNOS_2027/audio/*.wav
+CECS_CADERNOS_2027/narracao/*.wav
+CECS_CADERNOS_2027/node_modules/

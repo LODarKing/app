@@ -1,0 +1,457 @@
+[
+{
+"t": 0.125,
+"evento": "mascote",
+"desvio_ms": 5.3
+},
+{
+"t": 0.5,
+"evento": "atencao",
+"desvio_ms": 5.3
+},
+{
+"t": 1.0,
+"evento": "familias",
+"desvio_ms": 5.4
+},
+{
+"t": 2.0,
+"evento": "regua",
+"desvio_ms": 5.4
+},
+{
+"t": 2.0,
+"evento": "regua",
+"desvio_ms": 5.4
+},
+{
+"t": 2.5,
+"evento": "cadernos1",
+"desvio_ms": 5.5
+},
+{
+"t": 2.75,
+"evento": "cadernos1",
+"desvio_ms": 5.5
+},
+{
+"t": 3.25,
+"evento": "copo",
+"desvio_ms": 5.5
+},
+{
+"t": 3.5,
+"evento": "copo",
+"desvio_ms": 5.5
+},
+{
+"t": 3.625,
+"evento": "copo",
+"desvio_ms": 5.5
+},
+{
+"t": 3.625,
+"evento": "folhas1",
+"desvio_ms": 5.5
+},
+{
+"t": 3.75,
+"evento": "copo",
+"desvio_ms": 5.5
+},
+{
+"t": 3.75,
+"evento": "folhas1",
+"desvio_ms": 5.5
+},
+{
+"t": 4.25,
+"evento": "qual",
+"desvio_ms": 5.6
+},
+{
+"t": 4.625,
+"evento": "certo",
+"desvio_ms": 5.6
+},
+{
+"t": 5.125,
+"evento": "para2027",
+"desvio_ms": 5.6
+},
+{
+"t": 6.0,
+"evento": "mergulho",
+"desvio_ms": 5.7
+},
+{
+"t": 6.625,
+"evento": "chega",
+"desvio_ms": 5.7
+},
+{
+"t": 7.5,
+"evento": "pousa",
+"desvio_ms": 5.8
+},
+{
+"t": 9.125,
+"evento": "titulo2",
+"desvio_ms": 5.9
+},
+{
+"t": 9.375,
+"evento": "titulo2",
+"desvio_ms": 5.9
+},
+{
+"t": 9.875,
+"evento": "padrao2",
+"desvio_ms": 5.9
+},
+{
+"t": 10.25,
+"evento": "ok2",
+"desvio_ms": 5.9
+},
+{
+"t": 11.25,
+"evento": "abre2",
+"desvio_ms": 6.0
+},
+{
+"t": 11.625,
+"evento": "folheia",
+"desvio_ms": 6.0
+},
+{
+"t": 11.75,
+"evento": "folheia",
+"desvio_ms": 6.0
+},
+{
+"t": 11.875,
+"evento": "folheia",
+"desvio_ms": 6.0
+},
+{
+"t": 12.0,
+"evento": "folheia",
+"desvio_ms": 6.0
+},
+{
+"t": 12.125,
+"evento": "folheia",
+"desvio_ms": 6.0
+},
+{
+"t": 12.5,
+"evento": "pagina",
+"desvio_ms": 6.1
+},
+{
+"t": 13.25,
+"evento": "titulo3",
+"desvio_ms": 6.1
+},
+{
+"t": 14.0,
+"evento": "dupla",
+"desvio_ms": 6.2
+},
+{
+"t": 15.0,
+"evento": "desce",
+"desvio_ms": 6.2
+},
+{
+"t": 15.625,
+"evento": "pousaA",
+"desvio_ms": 6.2
+},
+{
+"t": 15.625,
+"evento": "pousaA",
+"desvio_ms": 6.2
+},
+{
+"t": 15.875,
+"evento": "pousaB",
+"desvio_ms": 6.3
+},
+{
+"t": 15.875,
+"evento": "pousaB",
+"desvio_ms": 6.3
+},
+{
+"t": 16.125,
+"evento": "ok3",
+"desvio_ms": 6.3
+},
+{
+"t": 17.375,
+"evento": "nao3",
+"desvio_ms": 6.4
+},
+{
+"t": 17.75,
+"evento": "vaiMenor",
+"desvio_ms": 6.4
+},
+{
+"t": 19.25,
+"evento": "sobra",
+"desvio_ms": 6.5
+},
+{
+"t": 19.625,
+"evento": "setas",
+"desvio_ms": 6.5
+},
+{
+"t": 19.75,
+"evento": "setas",
+"desvio_ms": 6.5
+},
+{
+"t": 20.375,
+"evento": "fecha",
+"desvio_ms": 6.5
+},
+{
+"t": 20.875,
+"evento": "bate",
+"desvio_ms": 6.6
+},
+{
+"t": 21.25,
+"evento": "rasga",
+"desvio_ms": 6.6
+},
+{
+"t": 22.125,
+"evento": "amassa",
+"desvio_ms": 6.6
+},
+{
+"t": 22.875,
+"evento": "abreQuadro",
+"desvio_ms": 6.7
+},
+{
+"t": 23.5,
+"evento": "mergulho4",
+"desvio_ms": 6.7
+},
+{
+"t": 24.375,
+"evento": "pers",
+"desvio_ms": 6.8
+},
+{
+"t": 25.75,
+"evento": "pode",
+"desvio_ms": 6.9
+},
+{
+"t": 26.0,
+"evento": "pode",
+"desvio_ms": 6.9
+},
+{
+"t": 26.125,
+"evento": "capa1",
+"desvio_ms": 6.9
+},
+{
+"t": 27.375,
+"evento": "capa2",
+"desvio_ms": 7.0
+},
+{
+"t": 28.25,
+"evento": "capa3",
+"desvio_ms": 7.0
+},
+{
+"t": 29.125,
+"evento": "capa4",
+"desvio_ms": 7.1
+},
+{
+"t": 29.25,
+"evento": "capa4",
+"desvio_ms": 7.1
+},
+{
+"t": 30.375,
+"evento": "menor4",
+"desvio_ms": 7.1
+},
+{
+"t": 31.125,
+"evento": "dimin",
+"desvio_ms": 7.2
+},
+{
+"t": 31.125,
+"evento": "dimin",
+"desvio_ms": 7.2
+},
+{
+"t": 31.75,
+"evento": "nao4",
+"desvio_ms": 7.2
+},
+{
+"t": 31.75,
+"evento": "nao4",
+"desvio_ms": 7.2
+},
+{
+"t": 32.25,
+"evento": "sai4",
+"desvio_ms": 7.3
+},
+{
+"t": 32.5,
+"evento": "sai4",
+"desvio_ms": 7.3
+},
+{
+"t": 32.875,
+"evento": "reguaPassa",
+"desvio_ms": 7.3
+},
+{
+"t": 33.5,
+"evento": "mochila",
+"desvio_ms": 7.3
+},
+{
+"t": 35.0,
+"evento": "guarda1",
+"desvio_ms": 7.4
+},
+{
+"t": 35.0,
+"evento": "guarda1",
+"desvio_ms": 7.4
+},
+{
+"t": 35.875,
+"evento": "guarda2",
+"desvio_ms": 7.5
+},
+{
+"t": 35.875,
+"evento": "guarda2",
+"desvio_ms": 7.5
+},
+{
+"t": 36.875,
+"evento": "guarda3",
+"desvio_ms": 7.5
+},
+{
+"t": 36.875,
+"evento": "guarda3",
+"desvio_ms": 7.5
+},
+{
+"t": 37.75,
+"evento": "guarda4",
+"desvio_ms": 7.6
+},
+{
+"t": 37.75,
+"evento": "guarda4",
+"desvio_ms": 7.6
+},
+{
+"t": 38.375,
+"evento": "fechaMochila",
+"desvio_ms": 7.6
+},
+{
+"t": 38.5,
+"evento": "fechaMochila",
+"desvio_ms": 7.6
+},
+{
+"t": 39.25,
+"evento": "agradece",
+"desvio_ms": 7.7
+},
+{
+"t": 40.25,
+"evento": "compreensao",
+"desvio_ms": 7.7
+},
+{
+"t": 41.125,
+"evento": "nucleo",
+"desvio_ms": 7.8
+},
+{
+"t": 41.25,
+"evento": "nucleo",
+"desvio_ms": 7.8
+},
+{
+"t": 42.25,
+"evento": "vinheta",
+"desvio_ms": 7.9
+},
+{
+"t": 42.625,
+"evento": "disco",
+"desvio_ms": 7.9
+},
+{
+"t": 43.0,
+"evento": "anel",
+"desvio_ms": 7.9
+},
+{
+"t": 43.375,
+"evento": "letras",
+"desvio_ms": 7.9
+},
+{
+"t": 43.5,
+"evento": "letras",
+"desvio_ms": 7.9
+},
+{
+"t": 43.625,
+"evento": "letras",
+"desvio_ms": 7.9
+},
+{
+"t": 43.75,
+"evento": "letras",
+"desvio_ms": 8.0
+},
+{
+"t": 43.875,
+"evento": "fita",
+"desvio_ms": 8.0
+},
+{
+"t": 44.125,
+"evento": "faixa",
+"desvio_ms": 8.0
+},
+{
+"t": 44.5,
+"evento": "logo",
+"desvio_ms": 8.0
+},
+{
+"t": 44.5,
+"evento": "logo",
+"desvio_ms": 8.0
+}
+]
