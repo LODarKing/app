@@ -21,7 +21,7 @@ Notas de 1 a 5 (emoção / qualidade / relevância). Timecodes em mm:ss.
 | 15 | 00:48.40–00:51.73 | `e851540a-0fa2682d6dee4839ac56d62bcbf10e2b.mp4` | 00:28.97–00:31.10 | 58% | Grupo com Paulo no palco "Do infantil até a universidade" | futuro | 4/4/4 | Que 2027 seja um ano de ainda mais bênçãos para todas as famílias, |
 | 16 | 00:51.73–00:53.40 | `e851540a-0fa2682d6dee4839ac56d62bcbf10e2b.mp4` | 00:34.50–00:35.54 | 56% | Paulo com moradoras e uma criança | famílias | 4/3/5 | Que 2027 seja um ano de ainda mais bênçãos para todas as famílias, |
 | 17 | 00:53.40–00:56.73 | `6479dd3b-copy_22CF651D-1E4F-48A7-9C53-102C22837CC7.mp4` | 00:28.57–00:31.53 | 83% | Ciclistas passando pelo letreiro de Amontada | município | 4/5/5 | para o nosso querido município |
-| 18 | 00:56.73–00:59.23 | `507b1784-9b64a19c18f246c493195f49dca8434e.mp4` | 00:04.22–00:06.72 | 92% | Equipe da gestão na quadra inaugurada | gestão | 3/3/5 | e para a nossa gestão. |
+| 18 | 00:56.73–00:59.23 | `507b1784-9b64a19c18f246c493195f49dca8434e.mp4` | 00:03.97–00:06.47 | 92% | Equipe da gestão na quadra inaugurada | gestão | 3/3/5 | e para a nossa gestão. |
 | 19 | 00:59.23–01:00.90 | `e851540a-0fa2682d6dee4839ac56d62bcbf10e2b.mp4` | 00:14.30–00:16.80 | 100% | Corte da fita na unidade de saúde | saúde | 4/4/5 | Que não nos faltem saúde, fé, união e sabedoria |
 | 20 | 01:00.90–01:02.56 | `6479dd3b-copy_22CF651D-1E4F-48A7-9C53-102C22837CC7.mp4` | 00:07.77–00:09.20 | 76% | Comunidade diante do painel de Nossa Senhora | fé | 4/4/5 | Que não nos faltem saúde, fé, união e sabedoria |
 | 21 | 01:02.56–01:04.23 | `6b6088a0-5b9beb3c8b46495abfea54630eb6dc04.mp4` | 00:42.32–00:44.30 | 100% | Multidão acenando, câmera se afasta | união | 5/4/5 | Que não nos faltem saúde, fé, união e sabedoria |
