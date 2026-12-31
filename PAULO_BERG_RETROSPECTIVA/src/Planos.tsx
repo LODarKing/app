@@ -25,8 +25,8 @@ const Selfie: React.FC<{n: number}> = ({n}) => {
 
 /** foto final: abre do casal pra familia inteira e depois se aproxima bem devagar */
 const Final: React.FC<{n: number}> = ({n}) => {
-  const f = useCurrentFrame(), abre = rampa(f, 0, q(95.5) - q(88), vaivem), chega = rampa(f, q(95.5) - q(88), n, (x) => x * x * (3 - 2 * x));
-  const z = 1.13 - 0.13 * abre + 0.035 * chega;
+  const f = useCurrentFrame(), abre = rampa(f, 0, q(95.5) - q(88), vaivem), chega = rampa(f, q(92.5) - q(88), n, (x) => (x < .2 ? x * x / .36 : (x - .1) / .9));
+  const z = 1.13 - 0.13 * abre + 0.06 * chega;       // a aproximacao comeca antes de a abertura acabar: a foto nunca para
   return <AbsoluteFill style={{overflow: 'hidden', background: '#1a1410'}}>
     <Img src={staticFile('fotos/familia_final.jpg')} style={{position: 'absolute', width: 1080, top: -52, transform: `scale(${z})`, transformOrigin: '46% 21%'}} />
   </AbsoluteFill>;

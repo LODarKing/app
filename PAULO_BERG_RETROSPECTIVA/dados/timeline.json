@@ -39,17 +39,17 @@
   {"id":"t07","em":32.2,"sai":35.6,"pos":"baixo","anim":"mascara", "linhas":["ao longo dessa","caminhada."]},
   {"id":"t08","em":37.0,"sai":41.8,"pos":"baixo","anim":"mascara", "linhas":["Ao lado da minha *esposa*",["e das minhas *filhas,*",39.0]]},
   {"id":"t09","em":42.4,"sai":47.6,"pos":"alto", "anim":"palavras","linhas":["encontro a força,","o amor e a inspiração"]},
-  {"id":"t10","em":48.2,"sai":50.8,"pos":"baixo","anim":"mascara", "linhas":["para seguir em frente,"],"escala":1.15},
+  {"id":"t10","em":48.2,"sai":50.7,"pos":"baixo","anim":"mascara", "linhas":["para seguir em frente,"],"escala":1.15},
   {"id":"t11","em":51.2,"sai":57.7,"pos":"baixo","anim":"palavras","linhas":["sempre acreditando que","os melhores momentos",["ainda estão por vir.",54.0]]},
   {"id":"t12","em":58.2,"sai":63.7,"pos":"baixo","anim":"mascara", "linhas":["Que 2027 seja um ano","de ainda mais *bênçãos*",["para todas as famílias,",61.0]]},
   {"id":"t13","em":64.1,"sai":67.7,"pos":"alto", "anim":"palavras","linhas":["para o nosso querido","município"]},
   {"id":"t14","em":68.1,"sai":70.7,"pos":"alto", "anim":"mascara", "linhas":["e para a nossa gestão."],"escala":1.12},
-  {"id":"t15","em":71.0,"sai":79.7,"pos":"alto", "anim":"mascara", "linhas":["Que não nos faltem",["*saúde,*",71.9],["*fé,*",73.0],["*união*",75.0],["*e sabedoria*",77.0]],"fluxo":"grade"},
-  {"id":"t16","em":80.1,"sai":84.9,"pos":"baixo","anim":"palavras","linhas":["para continuar","trabalhando pelo bem","de *nossa gente.*"]},
+  {"id":"t15","em":71.0,"sai":79.2,"pos":"alto", "anim":"mascara", "linhas":["Que não nos faltem",["*saúde,*",71.9],["*fé,*",73.0],["*união*",75.0],["*e sabedoria*",77.0]],"fluxo":"grade"},
+  {"id":"t16","em":80.1,"sai":84.6,"pos":"baixo","anim":"palavras","linhas":["para continuar","trabalhando pelo bem","de *nossa gente.*"]},
   {"id":"t17","em":85.1,"sai":88.2,"pos":"baixo", "anim":"mascara", "linhas":["Seguimos com o coração","cheio de *esperança*"]},
-  {"id":"t18","em":88.6,"sai":92.4,"pos":"final","anim":"mascara", "linhas":["e a certeza de que,","com Deus à frente,"]},
-  {"id":"t19","em":92.7,"sai":95.8,"pos":"final","anim":"mascara", "linhas":["teremos muitos motivos","para *agradecer.*"]},
-  {"id":"t20","em":96.0,"sai":99.2,"pos":"final","anim":"palavras","linhas":["*Feliz 2027!*"],"escala":1.45},
+  {"id":"t18","em":88.6,"sai":92.35,"pos":"final","anim":"mascara", "linhas":["e a certeza de que,","com Deus à frente,"]},
+  {"id":"t19","em":92.7,"sai":95.4,"pos":"final","anim":"mascara", "linhas":["teremos muitos motivos","para *agradecer.*"]},
+  {"id":"t20","em":96.0,"sai":99.1,"pos":"final","anim":"palavras","linhas":["*Feliz 2027!*"],"escala":1.45},
   {"id":"t21","em":99.6,"sai":105.8,"pos":"final","anim":"mascara","linhas":["Que seja um ano de paz,","prosperidade e grandes","realizações para todos nós!"],"escala":0.96}
  ]
 }

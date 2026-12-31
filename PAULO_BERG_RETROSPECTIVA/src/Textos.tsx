@@ -27,8 +27,9 @@ const Palavra: React.FC<{w: string; d: boolean; k: number; f: number; anim: stri
   } else if (anim === 'palavras') {
     const t = rampa(f, ini, ini + 22); st = {opacity: rampa(f, ini, ini + 12, (x) => x), transform: `translateY(${26 * (1 - t)}px)`};
   } else {
-    const t = rampa(f, ini, ini + 24); st = {transform: `translateY(${118 * (1 - t)}%)`};
+    const t = rampa(f, ini, ini + 24); st = {transform: `translateY(${150 * (1 - t)}%)`};
   }
+  if (f <= ini) st.visibility = 'hidden';        // nada de pedaco de letra vazando antes da hora
   const miolo = <span style={{display: 'inline-block', ...base, ...st}}>{w}</span>;
   return anim === 'mascara' && !d
     ? <span style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'bottom', padding: '0.06em 0.05em 0.2em', margin: '-0.06em -0.05em -0.2em', filter: 'drop-shadow(0 2px 14px rgba(10,6,2,.62))'}}>{miolo}</span>
