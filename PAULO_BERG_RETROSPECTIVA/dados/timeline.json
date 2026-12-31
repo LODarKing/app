@@ -2,9 +2,9 @@
  "_leia": "Tudo em BATIDAS da trilha (dados/beats.json; 1 batida = 0,833 s). planos: 'em' = batida do corte de entrada; 'trans' = corte | fusao | varre-esq | varre-dir | luz, com 'dur' em quadros; 'ini' = segundos pulados no inicio do clipe; zoom = [de, ate]; foco = ponto do zoom em %.",
  "fps": 30, "duracao_s": 92.0,
  "planos": [
-  {"em":-1,  "clipe":"p01_crianca",   "zoom":[1.0,1.05],"foco":[35,25]},
-  {"em":6,   "clipe":"p02_menina",    "trans":"fusao","dur":14,"zoom":[1.02,1.05],"foco":[70,35]},
-  {"em":8,   "clipe":"p03_sorriso",   "trans":"corte","zoom":[1.0,1.04],"foco":[45,25]},
+  {"em":-1,  "clipe":"p01_sorriso",   "zoom":[1.0,1.05],"foco":[45,25]},
+  {"em":5,   "clipe":"p02_abracados", "trans":"fusao","dur":14,"zoom":[1.0,1.04],"foco":[60,30]},
+  {"em":8,   "clipe":"p03_moradoras", "trans":"corte","zoom":[1.0,1.04],"foco":[50,25]},
   {"em":11,  "clipe":"p04_igreja",    "trans":"fusao","dur":18,"zoom":[1.0,1.05],"foco":[55,25]},
   {"em":16,  "clipe":"p05_abraco",    "trans":"corte","zoom":[1.0,1.04],"foco":[60,40]},
   {"em":19,  "clipe":"p06_multidao",  "trans":"varre-dir","dur":16,"zoom":[1.0,1.03],"foco":[50,65]},

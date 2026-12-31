@@ -1,9 +1,9 @@
 {
  "_leia": "in/out em segundos no arquivo original; vel = velocidade (1 = normal, 0.7 = camera lenta); crop = [x, y, altura] em px do original (largura sai em 9:16); marca = posicao do @ gravado a limpar; cor = ajustes por clipe",
  "clipes": [
-  {"id":"p01_crianca",   "src":"10.mp4","in":8.93,"out":13.2, "vel":0.78,"crop":[0,0,1280],  "estab":0.6,"cor":{"sat":0.83,"temp":0.0,"gama":1.03}},
-  {"id":"p02_menina",    "src":"06.mp4","in":2.97,"out":4.28, "vel":0.66,"crop":[97,0,1108], "marca":"dir","cor":{"sat":0.95}},
-  {"id":"p03_sorriso",   "src":"02.mp4","in":57.75,"out":59.6,"vel":0.64,"crop":[60,0,1108], "marca":"dir","cor":{"sat":0.95,"gama":1.08}},
+  {"id":"p01_sorriso",   "src":"02.mp4","in":57.05,"out":59.65,"vel":0.57,"crop":[60,0,1108], "marca":"dir","cor":{"sat":0.95,"gama":1.08}},
+  {"id":"p02_abracados", "src":"06.mp4","in":31.20,"out":32.80,"vel":0.57,"crop":[60,100,1080],"marca":"esq","cor":{"sat":0.95,"gama":1.05,"temp":0.03}},
+  {"id":"p03_moradoras", "src":"06.mp4","in":32.92,"out":34.42,"vel":0.53,"crop":[180,90,960],"marca":"esq","cor":{"sat":0.95,"gama":1.03}},
   {"id":"p04_igreja",    "src":"07.mp4","in":0.0, "out":2.93, "vel":0.64,"crop":[0,0,1136],  "cor":{"sat":0.80,"azul":0.78,"temp":0.03}},
   {"id":"p05_abraco",    "src":"07.mp4","in":9.27,"out":11.0, "vel":0.61,"crop":[81,60,1080],"cor":{"sat":0.82,"azul":0.75,"temp":0.04}},
   {"id":"p06_multidao",  "src":"06.mp4","in":21.8,"out":26.0, "vel":0.93,"crop":[30,0,1108], "marca":"dir","cor":{"sat":0.95,"gama":0.92}},

@@ -4,9 +4,9 @@ Notas de 1 a 5 (emoção / qualidade / relevância). Timecodes em mm:ss.
 
 | # | No filme | Arquivo | Trecho | Vel. | Cena | Tema | Notas | Texto na tela |
 |--|--|--|--|--|--|--|--|--|
-| 1 | 00:00.00–00:05.08 | `643e6380-IMG_8176.mp4` | 00:08.93–00:13.20 | 78% | Paulo sorri com uma criança no colo | acolhimento | 5/4/5 | Ao chegarmos ao fim de mais um ano, / meu coração é de gratidão. |
-| 2 | 00:05.08–00:06.74 | `e851540a-0fa2682d6dee4839ac56d62bcbf10e2b.mp4` | 00:02.97–00:04.28 | 66% | Paulo se curva pra cumprimentar uma menina | acolhimento | 5/4/5 | meu coração é de gratidão. |
-| 3 | 00:06.74–00:09.24 | `91e48859-f33d352c57ad4ad0b03f5493e9d9d827.mp4` | 00:57.75–00:59.60 | 64% | Sorriso aberto pra câmera, cesta nos braços | solidariedade | 5/4/5 | meu coração é de gratidão. |
+| 1 | 00:00.00–00:04.25 | `91e48859-f33d352c57ad4ad0b03f5493e9d9d827.mp4` | 00:57.05–00:59.65 | 57% | Sorriso aberto e joinha pra câmera, cesta nos braços | gratidão | 5/4/5 | Ao chegarmos ao fim de mais um ano, |
+| 2 | 00:04.25–00:06.74 | `e851540a-0fa2682d6dee4839ac56d62bcbf10e2b.mp4` | 00:31.20–00:32.80 | 57% | Paulo abraçado com moradores à noite | comunidade | 5/3/5 | meu coração é de gratidão. |
+| 3 | 00:06.74–00:09.24 | `e851540a-0fa2682d6dee4839ac56d62bcbf10e2b.mp4` | 00:32.92–00:34.42 | 53% | Paulo com moradoras diante das luzinhas | comunidade | 4/4/5 | meu coração é de gratidão. |
 | 4 | 00:09.24–00:13.41 | `6479dd3b-copy_22CF651D-1E4F-48A7-9C53-102C22837CC7.mp4` | 00:00.00–00:02.93 | 64% | Fachada azul da igreja contra o céu | fé | 4/5/5 | Gratidão a Deus, à minha família, |
 | 5 | 00:13.41–00:15.91 | `6479dd3b-copy_22CF651D-1E4F-48A7-9C53-102C22837CC7.mp4` | 00:09.27–00:11.00 | 61% | Aperto de mão que vira abraço | amizade | 5/5/5 | aos amigos |
 | 6 | 00:15.91–00:20.07 | `e851540a-0fa2682d6dee4839ac56d62bcbf10e2b.mp4` | 00:21.80–00:26.00 | 93% | Multidão acenando pra câmera, Paulo entre as pessoas | comunidade | 5/4/5 | e a cada pessoa que esteve ao nosso lado, |
@@ -33,6 +33,8 @@ Notas de 1 a 5 (emoção / qualidade / relevância). Timecodes em mm:ss.
 
 ## Assistido e não usado
 
+- **IMG_8176.mp4 (criança no colo)**: retirado da abertura a pedido.
+- **e851540a… 00:02–00:04 (menina na rua)**: retirado junto com o anterior.
 - **8ce48e85… (Ceará por Elas)**: legendas gravadas por cima das pessoas em quase todo o vídeo e Paulo no canto; o recorte necessário deixaria a imagem ruim.
 - **IMG_8197.mov**: Paulo falando num encontro; bom, mas parecido com IMG_8200, que mostra a comunidade.
 - **IMG_8081.mp4 e IMG_8079.mov**: mesmo passeio de barco de IMG_8080, que tem o gesto mais forte.
