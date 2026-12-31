@@ -1,0 +1,13 @@
+# mídia pessoal e exportações: o repositório é público, nada disso sobe
+originais/
+public/clipes/
+public/fotos/
+public/audio/
+trilha/
+entrega/*.mp4
+entrega/*.png
+entrega/*.wav
+entrega/*.mp3
+entrega/*.zip
+node_modules/
+out/

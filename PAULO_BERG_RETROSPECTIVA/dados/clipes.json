@@ -1,0 +1,29 @@
+{
+ "_leia": "in/out em segundos no arquivo original; vel = velocidade (1 = normal, 0.7 = camera lenta); crop = [x, y, altura] em px do original (largura sai em 9:16); marca = posicao do @ gravado a limpar; cor = ajustes por clipe",
+ "clipes": [
+  {"id":"p01_crianca",   "src":"10.mp4","in":8.93,"out":13.2, "vel":0.78,"crop":[0,0,1280],  "estab":0.6,"cor":{"sat":0.83,"temp":0.0,"gama":1.03}},
+  {"id":"p02_menina",    "src":"06.mp4","in":2.97,"out":4.28, "vel":0.66,"crop":[97,0,1108], "marca":"dir","cor":{"sat":0.95}},
+  {"id":"p03_sorriso",   "src":"02.mp4","in":57.75,"out":59.6,"vel":0.64,"crop":[60,0,1108], "marca":"dir","cor":{"sat":0.95,"gama":1.08}},
+  {"id":"p04_igreja",    "src":"07.mp4","in":0.0, "out":2.93, "vel":0.64,"crop":[0,0,1136],  "cor":{"sat":0.80,"azul":0.78,"temp":0.03}},
+  {"id":"p05_abraco",    "src":"07.mp4","in":9.27,"out":11.0, "vel":0.61,"crop":[81,60,1080],"cor":{"sat":0.82,"azul":0.75,"temp":0.04}},
+  {"id":"p06_multidao",  "src":"06.mp4","in":21.8,"out":26.0, "vel":0.93,"crop":[30,0,1108], "marca":"dir","cor":{"sat":0.95,"gama":0.92}},
+  {"id":"p07_menino",    "src":"07.mp4","in":11.07,"out":11.97,"vel":0.52,"crop":[60,0,1136],"cor":{"sat":0.82,"azul":0.78,"temp":0.03}},
+  {"id":"p08_obra",      "src":"06.mp4","in":10.07,"out":11.13,"vel":0.60,"crop":[60,0,1108],"marca":"esq","cor":{"sat":0.95,"gama":0.92}},
+  {"id":"p09_conquista", "src":"07.mp4","in":52.77,"out":56.27,"vel":0.97,"crop":[40,0,1136],"cor":{"sat":0.85,"azul":0.80,"temp":0.03}},
+  {"id":"p10_caminhada", "src":"07.mp4","in":13.65,"out":17.6, "vel":1.0,"crop":[60,0,1136],"cor":{"sat":0.90,"azul":0.80,"temp":0.04,"gama":0.82}},
+  {"id":"p12_frente",    "src":"07.mp4","in":26.75,"out":28.5, "vel":0.56,"crop":[0,60,1080],"cor":{"sat":0.90,"azul":0.82,"temp":0.03}},
+  {"id":"p13_horizonte", "src":"13.mov","in":3.0,"out":5.7,   "vel":0.73,"crop":[0,0,1280],"estab":0.8,"cor":{"sat":0.80,"gama":1.06,"temp":-0.035}},
+  {"id":"p14_riso",      "src":"07.mp4","in":57.1,"out":59.2,  "vel":0.75,"crop":[45,230,900],"cor":{"sat":0.85,"azul":0.76,"temp":0.04}},
+  {"id":"p15_formatura", "src":"06.mp4","in":28.97,"out":31.1, "vel":0.58,"crop":[60,60,1040],"marca":"esq","cor":{"sat":0.92,"gama":0.90}},
+  {"id":"p16_familias",  "src":"06.mp4","in":34.5,"out":35.54, "vel":0.56,"crop":[30,260,1000],"marca":"esq","cor":{"sat":0.95,"gama":0.86}},
+  {"id":"p17_amontada",  "src":"07.mp4","in":28.57,"out":31.53,"vel":0.83,"crop":[0,0,1136],"cor":{"sat":0.88,"temp":0.02}},
+  {"id":"p18_gestao",    "src":"03.mp4","in":3.95,"out":6.45,  "vel":0.92,"crop":[30,0,1200],"marca":"flavio","cor":{"sat":0.95,"gama":0.92,"temp":0.03}},
+  {"id":"p19_saude",     "src":"06.mp4","in":14.3,"out":16.8,  "vel":1.0,"crop":[0,170,930],"marca":"esq","cor":{"sat":0.95,"gama":0.86,"temp":0.03}},
+  {"id":"p20_fe",        "src":"07.mp4","in":7.77,"out":9.2,   "vel":0.76,"crop":[60,120,1010],"cor":{"sat":0.85,"azul":0.76,"temp":0.04}},
+  {"id":"p21_uniao",     "src":"04.mp4","in":41.97,"out":44.3, "vel":1.0,"crop":[30,0,1108],"marca":"dir","cor":{"sat":0.95,"gama":0.86}},
+  {"id":"p22_sabedoria", "src":"08.mov","in":1.45,"out":3.6,   "vel":0.78,"crop":[0,0,1280],"estab":0.7,"cor":{"sat":0.88,"gama":1.05}},
+  {"id":"p23_trabalho",  "src":"01.mp4","in":18.12,"out":20.2, "vel":0.80,"crop":[60,0,1108],"marca":"dir","cor":{"sat":0.90,"gama":0.92}},
+  {"id":"p24_nossagente","src":"06.mp4","in":27.2,"out":28.9,  "vel":0.66,"crop":[97,0,1108],"marca":"esq","cor":{"sat":0.92}},
+  {"id":"p25_esperanca", "src":"07.mp4","in":43.3,"out":45.55, "vel":0.62,"crop":[30,60,1076],"cor":{"sat":0.90,"azul":0.82,"temp":0.05,"gama":0.92}}
+ ]
+}

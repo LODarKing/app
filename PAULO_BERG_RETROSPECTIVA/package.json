@@ -1,0 +1,25 @@
+{
+  "name": "paulo-berg-retrospectiva",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "prep": "python3 scripts/preparar_clipes.py",
+    "beats": "python3 scripts/medir_batidas.py",
+    "contato": "node render.mjs --contato",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.3",
+    "@remotion/bundler": "^4.0.553",
+    "@remotion/cli": "^4.0.553",
+    "@remotion/media": "^4.0.553",
+    "@remotion/renderer": "^4.0.553",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.553",
+    "typescript": "^7.1.2"
+  }
+}
